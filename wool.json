@@ -1,5 +1,5 @@
 {
-  "count": 1156,
+  "count": 1161,
   "items": [
     {
       "author": "Lovislexus",
@@ -1289,6 +1289,17 @@
       "value": "每天1000页免费转 Markdown，PDF/Word/图片都能转，超量只降优先级"
     },
     {
+      "author": "NodeSeek官方频道",
+      "category": "订阅优惠",
+      "expiry_date": "2026-12-01",
+      "id": 1208,
+      "notes": "87分（来源24/可验证24/价值17/时效13/风险9），值得马上看。本轮核实重开Maple AI官网黑五区已复核。官网确认：Pro原价$20、黑五$10/月共2个月（码MAPLE50，之后恢复$20/月，仅限刷卡）；Max $100/月首月+$100奖励额度（$300额度/$100）；截止11-30太平洋时间23:59（北京时间12-01 15:59），每账户限一次奖励，奖励额度永不过期。NodeSeek原帖被bot墙拦截未打开（冷却至11-29 07:45 UTC）。",
+      "score": 87,
+      "title": "Maple AI黑五：Pro前两月$10/月，Max首月$100拿$300额度",
+      "url": "https://t.me/nodeseekc/1040756",
+      "value": "Pro前两月$10/月（码MAPLE50）；Max首月$100得$300额度，截止12-01"
+    },
+    {
       "author": "BlockInsight214",
       "category": "免费额度",
       "expiry_date": "2026-12-08",
@@ -1707,17 +1718,6 @@
       "value": "免费 10 亿决策 tokens（约 42 美元），免绑卡，API 可用"
     },
     {
-      "author": "NodeSeek官方频道",
-      "category": "订阅优惠",
-      "expiry_date": "2026-12-01",
-      "id": 1208,
-      "notes": "87分（来源24/可验证24/价值17/时效13/风险9），值得马上看。本轮核实重开Maple AI官网黑五区已复核。官网确认：Pro原价$20、黑五$10/月共2个月（码MAPLE50，之后恢复$20/月，仅限刷卡）；Max $100/月首月+$100奖励额度（$300额度/$100）；截止11-30太平洋时间23:59（北京时间12-01 15:59），每账户限一次奖励，奖励额度永不过期。NodeSeek原帖被bot墙拦截未打开（冷却至11-29 07:45 UTC）。",
-      "score": 87,
-      "title": "Maple AI黑五：Pro前两月$10/月，Max首月$100拿$300额度",
-      "url": "https://t.me/nodeseekc/1040756",
-      "value": "Pro前两月$10/月（码MAPLE50）；Max首月$100得$300额度，截止12-01"
-    },
-    {
       "author": "白嫖福利推送",
       "category": "软件工具",
       "expiry_date": "2026-11-30",
@@ -1964,7 +1964,7 @@
       "category": "免费额度",
       "expiry_date": null,
       "id": 1142,
-      "notes": "85分（来源28/可验证20/价值15/时效13/风险9）。核心免费证实（2026-11-28独立浏览器核实）：TokenPlus模型页 teleai/xing4.1-preview:free，发布2026/11/23，上下文1M、最大输出128K，输入/输出/缓存均为¥0/M tok，标签“限时免费”但无具体截止。两处未证实：帖称“送10亿Tokens”在TokenPlus全站未找到，该数字实为讯飞星火X2.6的活动（2026-10-22发布、有效期31天），与本活动无关；285B/17B参数规模官网未出现。85+二审：本轮核实即为报前复核（官方页面刚核实）。来源：X @Lovislexus；TG白嫖福利推送/NodeSeek论坛同题合并。 补充（2026-11-29 00:40轮，yedabinbinah同题帖）：帖称模型是下等马、Token有效期30天、领取截止北京时间2026-12-15。",
+      "notes": "85分（来源28/可验证20/价值15/时效13/风险9）。核心免费证实（2026-11-28独立浏览器核实）：TokenPlus模型页 teleai/xing4.1-preview:free，发布2026/11/23，上下文1M、最大输出128K，输入/输出/缓存均为¥0/M tok，标签“限时免费”但无具体截止。两处未证实：帖称“送10亿Tokens”在TokenPlus全站未找到，该数字实为讯飞星火X2.6的活动（2026-10-22发布、有效期31天），与本活动无关；285B/17B参数规模官网未出现。85+二审：本轮核实即为报前复核（官方页面刚核实）。来源：X @Lovislexus；TG白嫖福利推送/NodeSeek论坛同题合并。补充（2026-11-29 00:40轮，yedabinbinah同题帖）：帖称模型是下等马、Token有效期30天、领取截止北京时间2026-12-15。",
       "score": 85,
       "title": "中国电信 Xing4.1-Preview TokenPlus 限时免费调用（1M上下文）",
       "url": "https://x.com/Lovislexus/status/2126329398412640741",
@@ -2778,7 +2778,7 @@
       "category": "免费额度",
       "expiry_date": "2026-11-30",
       "id": 849,
-      "notes": "84分（来源27/可验证21/价值16/时效14/风险6）。9to5Google 11-23与BlockBeats证实：Google为庆祝Antigravity上线一周年，全员重置各模型额度（本月第三次重置）；付费Pro用户现可用Gemini 4 Carbon（此前仅Ultra）；Argon与3.8 Flash将于11-30离开Antigravity。注意：帖称“免费用户都能用Hydrogen”与官方页面11-23核查不符——PlanYield核查显示Hydrogen在Antigravity仅限付费Pro/Ultra/企业档，谷歌公告原文是“Hydrogen will be available to all users as promised”，可能分批上线，以客户端实际为准。",
+      "notes": "84分（来源27/可验证21/价值16/时效14/风险6）。9to5Google 11-23与BlockBeats证实：Google为庆祝Antigravity上线一周年，全员重置各模型额度（本月第三次重置）；付费Pro用户现可用Gemini 4 Carbon（此前仅Ultra）；Argon与3.8 Flash将于11-30离开Antigravity。注意：帖称“免费用户都能用Hydrogen”与官方页面11-23核查不符——PlanYield核查显示Hydrogen在Antigravity仅限付费Pro/Ultra/企业档，谷歌公告原文是“Hydrogen will be available to all users as promised”，可能分批上线，以客户端实际为准。补充（2026-11-29 02:40轮，KOF97AI同题帖）：GitHub Issue #1890用户控制变量实测，1.5.17起自定义Agent每token消耗周配额与5小时配额约为1.5.16的4.001倍，默认Agent不变；官方协作者回复定性为有意为之（自定义Agent按更高费率计费），未写出精确4倍数字；结论针对Antigravity CLI的agy acp --agent场景。来源：https://github.com/google-antigravity/antigravity-cli/issues/1890",
       "score": 84,
       "title": "Antigravity全员重置额度：Pro可用Carbon，Argon/3.8 Flash 11-30下线",
       "url": "https://x.com/mjjwiki/status/2124986133859930431",
@@ -2987,7 +2987,7 @@
       "category": "订阅优惠",
       "expiry_date": null,
       "id": 1072,
-      "notes": "活动真实：官方活动页+细则确认 1 个月 Ultra = 20,000 Credits（$200 value），X 帖“价值$200”与 TG 转发“1 个月 Ultra”是同一福利。门槛严：GitHub 账号至少 2 年、近 90 天公开开源活动、须满足任一贡献指标（维护仓库合计 1000+ stars / 100+ 依赖仓库 / 30+ 开源包 / 月 5 万+包下载 / 12 个月 20+ 合并外部 PR 等），审核滚动制 5–7 工作日、仅通知通过者、每人一次；无截止（ongoing）；已有在付个人订阅者获 20,000 Add-on Credits（3 个月有效）而非 Ultra 月份；Teams/Enterprise 不适用，到期自动回 Free 档。来源：qoder.com/open-source-activity、docs.qoder.com/events/opensource",
+      "notes": "活动真实：官方活动页+细则确认 1 个月 Ultra = 20,000 Credits（$200 value），X 帖“价值$200”与 TG 转发“1 个月 Ultra”是同一福利。门槛严：GitHub 账号至少 2 年、近 90 天公开开源活动、须满足任一贡献指标（维护仓库合计 1000+ stars / 100+ 依赖仓库 / 30+ 开源包 / 月 5 万+包下载 / 12 个月 20+ 合并外部 PR 等），审核滚动制 5–7 工作日、仅通知通过者、每人一次；无截止（ongoing）；已有在付个人订阅者获 20,000 Add-on Credits（3 个月有效）而非 Ultra 月份；Teams/Enterprise 不适用，到期自动回 Free 档。来源：qoder.com/open-source-activity、docs.qoder.com/events/opensource 补充（2026-11-29 02:40轮，KOF97AI同题帖）：Developer Pass分两档，Ultra面向开源贡献者（正在开放申请），Pro面向已验证开发者（即将推出）；文档中没有名为“新用户礼品卡”的独立活动，首购双倍积分、每日领100 Credits等是与Developer Pass不同的其他活动。",
       "score": 83,
       "title": "Qoder 开源贡献免费领 1 个月 Ultra（价值 $200）",
       "url": "https://x.com/yedabinbinah/status/2126142538939760680",
@@ -4525,11 +4525,11 @@
     {
       "author": "DocOfCard Channel",
       "category": "其他",
-      "expiry_date": "2026-11-28",
+      "expiry_date": "2026-12-01",
       "id": 858,
-      "notes": "81分（来源22/可验证23/价值18/时效13/风险5）。官网黑五页已提前上线，活动11-27 11:00–23:59 ET（仅约13小时，北京时间11-28 00:00–12:59截止）；Unlimited Premium $16/月（原价$32.50），$288预付18个月含税费，18个月后按$390/年续费；Pixel 11 Pro $1,099降至$299（需年付计划），$399无计划，设备锁12个月；仅限携号转入、VoIP不算、每户限3台；套餐含20GB漫游/200分钟/250短信，漫游含中国大陆属实（官网漫游页）；$30新用户邀请奖励官网黑五页未见，未确认。注意：中国用户基本无法参与，须有美国运营商号码携号转入，另需美国支付/收件。2026-11-28 07:40晨报复核：仍有效，首页“Black Friday XL”，倒计时约13:00 CST结束；18个月预付$288，续费$390/年，仅限携号转入。",
+      "notes": "81分（来源22/可验证23/价值18/时效13/风险5）。官网黑五页已提前上线，活动11-27 11:00–23:59 ET（仅约13小时，北京时间11-28 00:00–12:59截止）；Unlimited Premium $16/月（原价$32.50），$288预付18个月含税费，18个月后按$390/年续费；Pixel 11 Pro $1,099降至$299（需年付计划），$399无计划，设备锁12个月；仅限携号转入、VoIP不算、每户限3台；套餐含20GB漫游/200分钟/250短信，漫游含中国大陆属实（官网漫游页）；$30新用户邀请奖励官网黑五页未见，未确认。注意：中国用户基本无法参与，须有美国运营商号码携号转入，另需美国支付/收件。2026-11-28 07:40晨报复核：仍有效，首页“Black Friday XL”，倒计时约13:00 CST结束；18个月预付$288，续费$390/年，仅限携号转入。补充（2026-11-29 02:40轮，DocOfCard同题帖）：官网确认黑五活动延至Cyber Monday（核查时倒计时约2天10小时，约至12-01），Unlimited Premium仍为$16/月（18个月$288），Port-ins only、VoIP excluded、每户限4条；Pixel 11 Pro现价$529（原价$1099，立减$570），此前$299价已涨。官网未写明“延期3天”及原截止日。",
       "score": 81,
-      "title": "US Mobile黑五：Unlimited Premium $16/月（18个月$288），Pixel 11 Pro $299",
+      "title": "US Mobile黑五：Unlimited Premium $16/月（18个月$288），Pixel 11 Pro $529（已延期至Cyber Monday）",
       "url": "https://t.me/DocOfCard_Channel/2579",
       "value": "黑五$16/月美国手机卡+Pixel 11 Pro $299，仅限美国号码携号转入"
     },
@@ -4598,6 +4598,17 @@
       "title": "OpenFilm开源AI视频剪辑：把编程智能体变成视频智能体（MIT，8.6k Stars）",
       "url": "https://x.com/KOF97AI/status/2123581474775658977",
       "value": "开源免费AI视频剪辑工具；用编程智能体做视频，可导出或带到PR/FCP/DaVinci"
+    },
+    {
+      "author": "BlockInsight214",
+      "category": "免费额度",
+      "expiry_date": null,
+      "id": 1213,
+      "notes": "80分（来源24/可验证24/价值12/时效12/风险8）。属实：官网免费套餐页确认每月1GB免费流量、最多3台设备、免费套餐无需信用卡、仅限每位用户的第一个账号；AI域名流量不计入1GB。原帖因x.com 403未直接读到，以官方页面为准。来源：https://www.umivpn.com/free-vpn",
+      "score": 80,
+      "title": "UmiVPN 免费套餐：每月 1GB 流量、3 台设备、免绑卡",
+      "url": "https://x.com/BlockInsight214/status/2126694352315375959",
+      "value": "每月1GB免费流量，3台设备，免绑卡，仅限首账号"
     },
     {
       "author": "BlockInsight214",
@@ -5304,6 +5315,28 @@
       "value": "每天免费5000积分用AI模型（GLM-5.3-Flash等），另可领10000邀请积分"
     },
     {
+      "author": "fwqgo_com",
+      "category": "云服务器",
+      "expiry_date": null,
+      "id": 1212,
+      "notes": "79分（来源24/可验证24/价值12/时效12/风险7）。属实：DediOne套餐页确认20260705-LAX.VPS.CN2.1C1G10G-Special-35.88：$35.88/年，1 vCore/1GB RAM/10GB NVMe/不限月流量/5Mbps端口/China Premium Network（CN2 GIA/CUII/CMIN2），1 IPv4+2 IPv6，洛杉矶，测试IP 77.73.8.1，每账号限1台，即时交付。细节修正：帖称5Mbps不限流量轻量款到200Mbps主力款，200Mbps常规年付款（$59/年）流量为500GB/月，并非不限流量。原帖因x.com 403未直接读到，以官方页面为准。来源：https://dedione.com/store/los-angeles-kvm-vps-cn2gia",
+      "score": 79,
+      "title": "DediOne 洛杉矶三网精品 $35.88/年（1核1G/10G NVMe/不限流量/5Mbps）",
+      "url": "https://x.com/fwqgo_com/status/2126692596516897194",
+      "value": "$35.88/年，1核1G/10G NVMe/不限流量/5Mbps，每账号限1台"
+    },
+    {
+      "author": "fwqgo_com",
+      "category": "云服务器",
+      "expiry_date": null,
+      "id": 1207,
+      "notes": "79分（来源24/可验证22/价值16/时效11/风险6）。独立浏览器核实：DediOne官网确认$25.99/年、2核2G、40GB SSD、200Mbps不限流量、三网直连优化（AS4134/AS4837/AS58453）、洛杉矶，测试IP 195.242.178.1；fwqgo比价站亦列出同价有货。库存与帖称不符：帖称剩61台，官网核查时57-58台有货；官网未见截止时间。",
+      "score": 79,
+      "title": "DediOne洛杉矶VPS $25.99/年（2核2G/40G SSD/200M不限流量）",
+      "url": "https://x.com/fwqgo_com/status/2126684926036869289",
+      "value": "$25.99/年，2核2G/40GB SSD/200Mbps不限流量，洛杉矶三网直连优化"
+    },
+    {
       "author": "NodeSeek官方频道",
       "category": "云服务器",
       "expiry_date": "2026-11-28",
@@ -5546,15 +5579,26 @@
       "value": "每周约30小时免费GPU，双T4合计32GB显存，不用绑卡；可跑Qwen3-Coder 30B量化版"
     },
     {
-      "author": "fwqgo_com",
+      "author": "KOF97AI",
+      "category": "订阅优惠",
+      "expiry_date": "2026-11-29",
+      "id": 1211,
+      "notes": "78分（来源24/可验证20/价值14/时效13/风险7）。部分属实：Krea定价页确认年付最高70% off（月付25% off），Max档Seedance 2.5为-75%（Pro档-60%）；年付现价Basic $9→$5/月、Pro $42→$21/月、Max 60k units $140→$42/月。所谓两个官方页Max现价不一致实为档位不同：Max 40k档$94→$28/月，60k档$140→$42/月，折扣率同为70%。截止时间与帖子不符：定价页未写12月2日太平洋时间，核查时（11-29 02:50 CST）顶部横幅倒计时仅剩21小时09分，约北京时间11-29 23:59左右结束。原帖因x.com 403未直接读到，以官方页面为准。来源：https://www.krea.ai/pricing",
+      "score": 78,
+      "title": "Krea 黑五：年付最高 70% off，Max Seedance 2.5 减 75%（倒计时约 11-29 23:59 结束）",
+      "url": "https://x.com/KOF97AI/status/2126691305246126178",
+      "value": "年付最高70% off；Max Seedance 2.5减75%，60k档$42/月；倒计时约11-29 23:59结束"
+    },
+    {
+      "author": "NodeSeek官方频道",
       "category": "云服务器",
       "expiry_date": null,
-      "id": 1207,
-      "notes": "79分（来源24/可验证22/价值16/时效11/风险6）。独立浏览器核实：DediOne官网确认$25.99/年、2核2G、40GB SSD、200Mbps不限流量、三网直连优化（AS4134/AS4837/AS58453）、洛杉矶，测试IP 195.242.178.1；fwqgo比价站亦列出同价有货。库存与帖称不符：帖称剩61台，官网核查时57-58台有货；官网未见截止时间。",
-      "score": 79,
-      "title": "DediOne洛杉矶VPS $25.99/年（2核2G/40G SSD/200M不限流量）",
-      "url": "https://x.com/fwqgo_com/status/2126684926036869289",
-      "value": "$25.99/年，2核2G/40GB SSD/200Mbps不限流量，洛杉矶三网直连优化"
+      "id": 1206,
+      "notes": "78分（来源24/可验证23/价值14/时效10/风险7）。独立浏览器核实：dedione.com确认LAX.VPS.CMIN2.1C1G10G-Annual $29.99/年、1核1GB、10GB NVMe、500GB月流量、200Mbps、CMIN2+CUII线路、洛杉矶；fwqgo比价站亦列出同价有货。注意同名Special版$19.99/年（5Mbps、不限流量）是不同套餐；无截止时间。NodeSeek原帖被bot墙拦截未打开（冷却至11-29 07:45 UTC）。",
+      "score": 78,
+      "title": "Dedione洛杉矶KVM VPS $29.99/年（1核1G/10G NVMe/500G流量）",
+      "url": "https://t.me/nodeseekc/1040804",
+      "value": "$29.99/年，1核1G/10GB NVMe/500GB流量，CMIN2+CUII线路"
     },
     {
       "author": "fwqgo_com",
@@ -5898,15 +5942,15 @@
       "value": "每月免费 5 CPU 小时、最多 10 个并发 Box：2 vCPU/4GB/10GB，内置 Claude Code/Codex"
     },
     {
-      "author": "NodeSeek官方频道",
+      "author": "fwqgo_com",
       "category": "云服务器",
-      "expiry_date": null,
-      "id": 1206,
-      "notes": "78分（来源24/可验证23/价值14/时效10/风险7）。独立浏览器核实：dedione.com确认LAX.VPS.CMIN2.1C1G10G-Annual $29.99/年、1核1GB、10GB NVMe、500GB月流量、200Mbps、CMIN2+CUII线路、洛杉矶；fwqgo比价站亦列出同价有货。注意同名Special版$19.99/年（5Mbps、不限流量）是不同套餐；无截止时间。NodeSeek原帖被bot墙拦截未打开（冷却至11-29 07:45 UTC）。",
-      "score": 78,
-      "title": "Dedione洛杉矶KVM VPS $29.99/年（1核1G/10G NVMe/500G流量）",
-      "url": "https://t.me/nodeseekc/1040804",
-      "value": "$29.99/年，1核1G/10GB NVMe/500GB流量，CMIN2+CUII线路"
+      "expiry_date": "2026-11-29",
+      "id": 1209,
+      "notes": "77分（来源24/可验证20/价值15/时效10/风险8）。独立浏览器核实：racknerd.com黑五页确认8GB KVM VPS $94.98/年、6核、140GB SSD、8GB内存、20TB月流量、1Gbps，FAQ称特价终身同价续费；但帖称回帖翻倍到40TB在黑五页全页检索无结果、FAQ无此规则，无法证实。注意：页面倒计时核查时约17:00 UTC（北京时间11-29 01:00）结束，黑五价可能已失效，领前请再核对页面价格。",
+      "score": 77,
+      "title": "RackNerd黑五8GB KVM VPS $94.98/年（6核8G/140G SSD/20TB流量）",
+      "url": "https://x.com/fwqgo_com/status/2126659072170840500",
+      "value": "$94.98/年，6核8G/140GB SSD/20TB月流量，终身同价续费"
     },
     {
       "author": "BlockInsight214",
@@ -7143,17 +7187,6 @@
     {
       "author": "fwqgo_com",
       "category": "云服务器",
-      "expiry_date": "2026-11-29",
-      "id": 1209,
-      "notes": "77分（来源24/可验证20/价值15/时效10/风险8）。独立浏览器核实：racknerd.com黑五页确认8GB KVM VPS $94.98/年、6核、140GB SSD、8GB内存、20TB月流量、1Gbps，FAQ称特价终身同价续费；但帖称回帖翻倍到40TB在黑五页全页检索无结果、FAQ无此规则，无法证实。注意：页面倒计时核查时约17:00 UTC（北京时间11-29 01:00）结束，黑五价可能已失效，领前请再核对页面价格。",
-      "score": 77,
-      "title": "RackNerd黑五8GB KVM VPS $94.98/年（6核8G/140G SSD/20TB流量）",
-      "url": "https://x.com/fwqgo_com/status/2126659072170840500",
-      "value": "$94.98/年，6核8G/140GB SSD/20TB月流量，终身同价续费"
-    },
-    {
-      "author": "fwqgo_com",
-      "category": "云服务器",
       "expiry_date": null,
       "id": 1078,
       "notes": "76分。部分属实：官网账单页证实Promo 2GB KVM VPS LA $12.88/年有货（2GB/1核/30GB SSD/2TB/1Gbps/1 IPv4）；但帖称4000GB与IPv4+IPv6双栈不是默认配置，须下单后发工单申请（流量翻倍至4TB、免费加IPv6）；无截止/续费价，价格已从$9.88连涨3次至$12.88；测评提醒移动网络体验弱。X原帖403未读到。11-28 10:40复核：官方账单页 Promo 2GB KVM VPS LA/NY 仍在售 $12.88/年；官方黑五页标题“Black Friday 29 November”，LA/NY 档位 $9.88/$17.68/$27.68；“发工单解锁 4TB”在官方页面仍未见。",
@@ -7922,6 +7955,17 @@
       "value": "每周 500 万 Ondo 积分 + USDC 池（约 17.5–25 万美元），按交易量与持仓分配；需入金交易"
     },
     {
+      "author": "Lniosytest",
+      "category": "免费额度",
+      "expiry_date": "2026-11-30",
+      "id": 1210,
+      "notes": "74分（来源22/可验证24/价值8/时效13/风险7）。属实：Google Cloud定价页（Model Garden）确认2026-11-30前Carbon与Argon全球价输入$2.00/百万token、缓存读取$0.10、输出$10.00，12-01起变为输入$4.00、缓存$0.20、输出$20.00，正好翻倍；11-30前通过50%返还积分实现优惠价。注意：ai.google.dev定价页跳转须登录的AI Studio，未直接验证AI Studio本身；缓存写入为N/A。原帖因x.com 403未直接读到，以官方定价页为准。来源：https://cloud.google.com/model-garden/pricing",
+      "score": 74,
+      "title": "Gemini 4 Carbon/Argon API 引入价 11-30 到期，12-01 起翻倍（输入$2→$4、输出$10→$20）",
+      "url": "https://x.com/Lniosytest/status/2126704800406610029",
+      "value": "引入价11-30到期，12-01起输入$2→$4、输出$10→$20"
+    },
+    {
       "author": "fwqgo_com",
       "category": "云服务器",
       "expiry_date": null,
@@ -8184,6 +8228,17 @@
       "title": "10个免费工具凑一套AI工作室",
       "url": "https://x.com/Lovislexus/status/2119610928572350576",
       "value": "Kaggle、Colab免费GPU + GitHub Actions、Supabase、OpenRouter、Cloudflare Workers/R2等免费额度合集"
+    },
+    {
+      "author": "fwqgo_com",
+      "category": "云服务器",
+      "expiry_date": null,
+      "id": 1205,
+      "notes": "73分（来源24/可验证23/价值10/时效8/风险8）。独立浏览器核实：dmit.io确认HKG.AS3.Pro.TINY $39.90/月、1核1GB、20GB SSD、500GB、1Gbps，AS3即AMD EPYC 7003，Premium Network含电信/联通/移动直连对等；页面只写500GB未单独注明双向；常规套餐，无截止时间与库存限制。",
+      "score": 73,
+      "title": "DMIT香港云主机 $39.90/月（1核1G/20G SSD/500G流量）",
+      "url": "https://x.com/fwqgo_com/status/2126666248834400631",
+      "value": "$39.90/月，香港三网精品直连，AMD EPYC 7003"
     },
     {
       "author": "Lovislexus",
@@ -8541,12 +8596,12 @@
       "author": "fwqgo_com",
       "category": "云服务器",
       "expiry_date": null,
-      "id": 1205,
-      "notes": "73分（来源24/可验证23/价值10/时效8/风险8）。独立浏览器核实：dmit.io确认HKG.AS3.Pro.TINY $39.90/月、1核1GB、20GB SSD、500GB、1Gbps，AS3即AMD EPYC 7003，Premium Network含电信/联通/移动直连对等；页面只写500GB未单独注明双向；常规套餐，无截止时间与库存限制。",
-      "score": 73,
-      "title": "DMIT香港云主机 $39.90/月（1核1G/20G SSD/500G流量）",
-      "url": "https://x.com/fwqgo_com/status/2126666248834400631",
-      "value": "$39.90/月，香港三网精品直连，AMD EPYC 7003"
+      "id": 1214,
+      "notes": "72分（来源24/可验证18/价值13/时效11/风险6）。部分属实：丽萨主机产品页确认在售，【特价年付】【西雅图Atlas Networks】美国家庭宽带静态住宅IP VDS特价年付版899元/年，页面称每月只要75元，配置1核/1G/10G NVMe/100Mbps/1000GB月流量/1 IPv4，西雅图产品免费送5个IPv6，硬件托管在真实美国家庭住宅。折扣码未证实：产品页通篇未出现9折码，899×0.9÷12=67.425元/月的算术成立，但叠加9折码的条件无法证实。注意：页面明确提示非大陆直连优化网络、建议中转使用，特殊产品退款仅退网站余额。原帖因x.com 403未直接读到，以官方页面为准。来源：https://lisahost.com/cart.php?gid=33",
+      "score": 72,
+      "title": "丽萨主机西雅图 Atlas 住宅 IP：899元/年（1核1G/100M/1TB，9折码未证实）",
+      "url": "https://x.com/fwqgo_com/status/2126708292336697828",
+      "value": "899元/年（页面称月均75元），9折后67.4元/月未证实；非大陆直连优化"
     },
     {
       "author": "白嫖福利推送",
@@ -12721,5 +12776,5 @@
   "scoring": "满分 100：来源 30 / 可验证 25 / 价值 20 / 时效 15 / 风险 10；60 分以上入册",
   "source": "X 羊毛收集册（st12 twikit 扫描 28 个 X 羊毛号、TG 26 个频道，本侧审计打分）",
   "sync": "单向同步：本侧推送，另一侧只读；每小时审计一轮后更新，85 分以上立即推送",
-  "updated_at": "2026-11-29T01:08:56+08:00"
+  "updated_at": "2026-11-29T03:03:13+08:00"
 }
