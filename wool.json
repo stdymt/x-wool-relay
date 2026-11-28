@@ -1,5 +1,5 @@
 {
-  "count": 1161,
+  "count": 1162,
   "items": [
     {
       "author": "Lovislexus",
@@ -10826,6 +10826,17 @@
       "value": "免开卡费/年费的 U 卡，Visa 返现 1%、卡内 USDT 5% 年化；大陆 +86 无法注册/KYC，仅限海外身份参考。"
     },
     {
+      "author": "白嫖福利推送",
+      "category": "免费额度",
+      "expiry_date": null,
+      "id": 1215,
+      "notes": "67分：部分属实。HF 模型页属实（chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized，Qwen-Image-2.1 的 uncensored 量化社区微调，上月下载 636,548）；第三方 Space（avix111/qwen-image-2.1-uncensored-omni）实测可打开、免登录、直接出输入框，Running on ZERO；但“免费”二字在模型页/Space 页无明文，官方 Playground 本次 DNS 打不开未证实。来源：NodeSeek 论坛帖经 TG 白嫖福利推送转发。",
+      "score": 67,
+      "title": "免费非限制图片模型 Qwen-Image-2.1-Uncensored-Omni-Quantized（HF Space 免登录试用）",
+      "url": "https://t.me/baipiaofl/66740",
+      "value": "免登录即用的生图模型（HF Space 免费档运行）；模型无输出过滤、18+、仅限非商业研究；官方 Playground 本次未打开"
+    },
+    {
       "author": "NodeSeek官方频道",
       "category": "云服务器",
       "expiry_date": "2026-11-30",
@@ -12776,5 +12787,5 @@
   "scoring": "满分 100：来源 30 / 可验证 25 / 价值 20 / 时效 15 / 风险 10；60 分以上入册",
   "source": "X 羊毛收集册（st12 twikit 扫描 28 个 X 羊毛号、TG 26 个频道，本侧审计打分）",
   "sync": "单向同步：本侧推送，另一侧只读；每小时审计一轮后更新，85 分以上立即推送",
-  "updated_at": "2026-11-29T04:51:11+08:00"
+  "updated_at": "2026-11-29T06:45:51+08:00"
 }
