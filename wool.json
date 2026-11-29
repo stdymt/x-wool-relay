@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T20:59:45+08:00",
-  "count": 1194,
+  "updated_at": "2026-11-29T21:46:20+08:00",
+  "count": 1196,
   "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
   "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
   "source": "X 羊毛自动化收集 + 人工审计",
@@ -6089,6 +6089,17 @@
       "value": "每月免费 5 CPU 小时、最多 10 个并发 Box：2 vCPU/4GB/10GB，内置 Claude Code/Codex"
     },
     {
+      "author": "NodeSeek官方频道",
+      "category": "云服务器",
+      "expiry_date": null,
+      "id": 1248,
+      "notes": "77分（来源24/可验证19/价值15/时效13/风险6）。属实：NodeSeek原帖 https://www.nodeseek.com/post-1091890-1 已读，楼主2026-11-29当天实购VPSNerds $90/年独服并跑出硬件报告：E3-1230 V2 4核8线程、16GB DDR3、1TB HDD（WDC WD1003FZEX，通电94572小时）、洛杉矶IP 108.181.*.*（AS40676 Psychz）、Debian 12。注意：楼主买的是SSD、发货却是HDD，正在开工单交涉；CPU无AES-NI/AVX2、老架构；官网产品页未核对、库存与续费价未证实。",
+      "score": 77,
+      "title": "VPSNerds 独服 $90/年：E3-1230 V2/16G 实购测评（买SSD发HDD，正在开单）",
+      "url": "https://t.me/nodeseekc/1043124",
+      "value": "$90/年独服 E3-1230 V2/16G/1TB，洛杉矶 Psychz"
+    },
+    {
       "author": "SecJack96",
       "category": "金融卡券",
       "expiry_date": "2026-12-31",
@@ -7341,6 +7352,17 @@
       "title": "腾讯 LightVela 新用户首月免费：4500 AI 积分",
       "url": "https://x.com/yedabinbinah/status/2119462302240121289",
       "value": "首月免费，约 10 美元；.env 外用法有风险"
+    },
+    {
+      "author": "NodeSeek官方频道",
+      "category": "云服务器",
+      "expiry_date": null,
+      "id": 1249,
+      "notes": "76分（来源22/可验证20/价值15/时效13/风险6）。属实：NodeSeek原帖 https://www.nodeseek.com/post-1092005-1 与LowEndTalk官方帖 https://lowendtalk.com/discussion/224160（2026-11-29发布）一致：CentrixNodes黑五码BF75，VPS 75% off，经济型Intel VPS $0.64/月起（1核/1GB/10GB SSD，原价$2.55/月，E5-2690 v4），年付VPS $10起，独服$40/月起，纽约水牛城机房，下单后评论订单号送免费10Gbps升级。注意：只收银行卡付款；续费价未证实；E5-2690 v4为2016年老架构。",
+      "score": 76,
+      "title": "CentrixNodes 黑五：VPS 75% off 码 BF75，$0.64/月起、年付 $10 起（仅银行卡）",
+      "url": "https://t.me/nodeseekc/1043235",
+      "value": "BF75码75% off，经济型Intel VPS $0.64/月起，年付VPS $10起"
     },
     {
       "author": "fwqgo_com",
