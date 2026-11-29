@@ -2,17 +2,12 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-11-29 20:59:45 +08:00　|　条目数：1194　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-11-29 21:46:20 +08:00　|　条目数：1196　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-11-29 20:40 轮）
+## 本轮新增（2026-11-29 21:40 轮）
 
-- 84 分：DartNode 犹他 VPS 预售闪购：VPS-5 4核8G/200GB $19.99/年（仅剩 3 台，11-29 结束）（NodeSeek官方频道）https://t.me/nodeseekc/1043007
-- 82 分：千问 Go 代打电话全面免费开放（11-25 起，须授权、可定时外呼）（OnlyJettTian）https://x.com/OnlyJettTian/status/2126980739816173605
-- 80 分：You.com 搜索 API：注册送 $10、验证再得 $90，合计 $100 免费额度（30天有效）（BlockInsight214）https://x.com/BlockInsight214/status/2127003076523614401
-- 74 分：free-claude-code：Claude Code 直连免费模型，开源仓库 74k Star（61 家服务商）（tantanyuli）https://x.com/tantanyuli/status/2127009692090265701
-- 73 分：Joysol（悦阳数据）洛杉矶精品 A VPS：4核/4GB 不限流量 ¥34.99/月（仅剩 1 件）（fwqgo_com）https://x.com/fwqgo_com/status/2126998919599263897
-- 71 分：switched.cloud 免费 VPS：3 天 Runtime 开局，做任务赚币续命（白嫖福利推送）https://t.me/baipiaofl/66809
-- 68 分：Grok Bot 线下见面会：现场签到送 1 个月 Grok Premium（仅限新用户、须绑卡）（白嫖福利推送）https://t.me/baipiaofl/66807
+- 77 分：VPSNerds 独服 $90/年：E3-1230 V2/16G 实购测评（买SSD发HDD，正在开单）（NodeSeek官方频道）https://t.me/nodeseekc/1043124
+- 76 分：CentrixNodes 黑五：VPS 75% off 码 BF75，$0.64/月起、年付 $10 起（仅银行卡）（NodeSeek官方频道）https://t.me/nodeseekc/1043235
 
 ## 全部条目（按分数从高到低）
 
@@ -571,6 +566,7 @@
 | 78 | Nomad 免费 1GB eSIM 试用：新用户 3 天，76–80 个目的地，免绑卡 | 白嫖福利推送 | https://t.me/baipiaofl/65065 |
 | 78 | Kolet 免费1GB eSIM：新用户免费试用2天，大陆可用（多地区） | 白嫖福利推送 | https://t.me/baipiaofl/64616 |
 | 78 | Upstash Box 免费层：每月 5 小时 AI Agent 云端电脑，内置 Claude Code（免绑卡） | lovethelife2333 | https://x.com/lovethelife2333/status/2121106000249827689 |
+| 77 | VPSNerds 独服 $90/年：E3-1230 V2/16G 实购测评（买SSD发HDD，正在开单） | NodeSeek官方频道 | https://t.me/nodeseekc/1043124 |
 | 77 | 英区 PayPal 新用户 £25 邀请奖励 | SecJack96 | https://x.com/SecJack96/status/2126896243280392686 |
 | 77 | RackNerd黑五8GB KVM VPS $94.98/年（6核8G/140G SSD/20TB流量） | fwqgo_com | https://x.com/fwqgo_com/status/2126659072170840500 |
 | 77 | One AI API Key：新号送$10额度、47款模型免费调（免绑卡） | BlockInsight214 | https://x.com/BlockInsight214/status/2126649808404320375 |
@@ -685,6 +681,7 @@
 | 77 | 华为云小红书活动 200 元券有货了：6 个月国内/7 个月新加坡服务器 | yedabinbinah | https://x.com/yedabinbinah/status/2119575005327679850 |
 | 77 | 开源 Toonflow：两小时做一部 AI 短剧的工具 | tantanyuli | https://x.com/tantanyuli/status/2119493906794529019 |
 | 77 | 腾讯 LightVela 新用户首月免费：4500 AI 积分 | yedabinbinah | https://x.com/yedabinbinah/status/2119462302240121289 |
+| 76 | CentrixNodes 黑五：VPS 75% off 码 BF75，$0.64/月起、年付 $10 起（仅银行卡） | NodeSeek官方频道 | https://t.me/nodeseekc/1043235 |
 | 76 | DediRock 洛杉矶 Promo VPS $12.88/年（可工单申请 4TB+IPv6） | fwqgo_com | https://x.com/fwqgo_com/status/2126126107657433195 |
 | 76 | Visa卡免费领Travelgoogoo eSIM一年（1-2GB流量） | 白嫖福利推送 | https://t.me/baipiaofl/66463 |
 | 76 | OpenCode Go Gimme Kimi：$10加购得$60 Kimi K3.1 Pro用量 | Lniosytest | https://x.com/Lniosytest/status/2125558091441951046 |
