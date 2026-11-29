@@ -2,12 +2,17 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-11-29 19:43:43 +08:00　|　条目数：1187　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-11-29 20:59:45 +08:00　|　条目数：1194　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-11-29 19:40 轮）
+## 本轮新增（2026-11-29 20:40 轮）
 
-- 75 分：NQ 再分享一个小拉鸡 Promo 2 GB KVM VPS LA dedirock $12.88 USD 年繳（NodeSeek官方频道）https://t.me/nodeseekc/1042871
-- 73 分：送1000000刀为止，原 FoxCode 已焕新 RunToken，每天签到领 2～20 元，评论领10元（白嫖福利推送）https://t.me/baipiaofl/66806
+- 84 分：DartNode 犹他 VPS 预售闪购：VPS-5 4核8G/200GB $19.99/年（仅剩 3 台，11-29 结束）（NodeSeek官方频道）https://t.me/nodeseekc/1043007
+- 82 分：千问 Go 代打电话全面免费开放（11-25 起，须授权、可定时外呼）（OnlyJettTian）https://x.com/OnlyJettTian/status/2126980739816173605
+- 80 分：You.com 搜索 API：注册送 $10、验证再得 $90，合计 $100 免费额度（30天有效）（BlockInsight214）https://x.com/BlockInsight214/status/2127003076523614401
+- 74 分：free-claude-code：Claude Code 直连免费模型，开源仓库 74k Star（61 家服务商）（tantanyuli）https://x.com/tantanyuli/status/2127009692090265701
+- 73 分：Joysol（悦阳数据）洛杉矶精品 A VPS：4核/4GB 不限流量 ¥34.99/月（仅剩 1 件）（fwqgo_com）https://x.com/fwqgo_com/status/2126998919599263897
+- 71 分：switched.cloud 免费 VPS：3 天 Runtime 开局，做任务赚币续命（白嫖福利推送）https://t.me/baipiaofl/66809
+- 68 分：Grok Bot 线下见面会：现场签到送 1 个月 Grok Premium（仅限新用户、须绑卡）（白嫖福利推送）https://t.me/baipiaofl/66807
 
 ## 全部条目（按分数从高到低）
 
@@ -244,6 +249,7 @@
 | 85 | 阿里云ESA+腾讯EdgeOne免费CDN：永久免费套餐，1个免费站点 | Lovislexus | https://x.com/Lovislexus/status/2119745142727074087 |
 | 85 | 开源 ccteam：把 Claude Code、Codex、Grok、Kimi 编成一队派活 | tantanyuli | https://x.com/tantanyuli/status/2119662014465532370 |
 | 85 | ClipSeek：一句话搜无版权免费视频、照片、插画素材 | tantanyuli | https://x.com/tantanyuli/status/2119646663044157466 |
+| 84 | DartNode 犹他 VPS 预售闪购：VPS-5 4核8G/200GB $19.99/年（仅剩 3 台，11-29 结束） | NodeSeek官方频道 | https://t.me/nodeseekc/1043007 |
 | 84 | GitHub Copilot Fusion 模型费 7 折到年底（付费用户，截止12-31） | KOF97AI | https://x.com/KOF97AI/status/2126596354088878432 |
 | 84 | ASCS Cloud 加拿大云主机 $0 免费档：2核2G/16G SSD/纯IPv6，每30天点一下续期 | Lovislexus | https://x.com/Lovislexus/status/2126466103865987195 |
 | 84 | RackNerd 黑五 8GB KVM VPS $94.98/年（终身续费同价） | fwqgo_com | https://x.com/fwqgo_com/status/2126443453315711241 |
@@ -313,6 +319,7 @@
 | 83 | Oumi 免费送 $50 训练额度 + Vercel 免费 30B/501B 推理模型 | Ylj158852 | https://x.com/Ylj158852/status/2123265011111928188 |
 | 83 | Coarena 每天 $5 免费调 22 个模型：含 Opus 5.5、GPT-6.1 Sol、Gemini 4 Carbon，免绑卡 | lovethelife2333 | https://x.com/lovethelife2333/status/2121106000249827689 |
 | 83 | Pulsar Money 11月返现提到4%：Pro用户前$3000消费全按4%返积分（到11月30日） | SecJack96 | https://x.com/SecJack96/status/2120889366524698761 |
+| 82 | 千问 Go 代打电话全面免费开放（11-25 起，须授权、可定时外呼） | OnlyJettTian | https://x.com/OnlyJettTian/status/2126980739816173605 |
 | 82 | OpenDesign GO 黑五：年付享 MAGI-2 7天不限量，Go $7/月起（至12-04） | KOF97AI | https://x.com/KOF97AI/status/2126915454698741784 |
 | 82 | CloudServer 黑五闪购 VPS $9/年（1核1G/20GB/5TB流量，洛杉矶纽约） | Lovislexus | https://x.com/Lovislexus/status/2126922857599107207 |
 | 82 | OpenKodo新账号送$10用量（免绑卡，限速$2/5小时） | Lovislexus | https://x.com/Lovislexus/status/2126859438967677381 |
@@ -438,6 +445,7 @@
 | 81 | figures4papers：给 Codex/Claude Code/Cursor 的论文绘图 Skill（12.3k Star，CC BY-NC 仅限非商业） | tantanyuli | https://x.com/tantanyuli/status/2123791474378551637 |
 | 81 | LunaRoute Pro免费试用7天：$99/月档，含GLM 5.3/DeepSeek 4.1 Flash（需绑卡，到期自动扣费） | yedabinbinah | https://x.com/yedabinbinah/status/2123685996328054919 |
 | 81 | OpenFilm开源AI视频剪辑：把编程智能体变成视频智能体（MIT，8.6k Stars） | KOF97AI | https://x.com/KOF97AI/status/2123581474775658977 |
+| 80 | You.com 搜索 API：注册送 $10、验证再得 $90，合计 $100 免费额度（30天有效） | BlockInsight214 | https://x.com/BlockInsight214/status/2127003076523614401 |
 | 80 | Cloudnium（牛马云）黑五 Basic-1 VPS $0.79/月（2核2G/20GB，码BFVPS，今日再次开启） | NodeSeek官方频道 | https://t.me/nodeseekc/1041993 |
 | 80 | UmiVPN 免费套餐：每月 1GB 流量、3 台设备、免绑卡 | BlockInsight214 | https://x.com/BlockInsight214/status/2126694352315375959 |
 | 80 | 面壁 MiniCPM-V 4.7 两款视觉模型限时免费：1B 与 35B-A3B 输入输出全免费 | BlockInsight214 | https://x.com/BlockInsight214/status/2126488748439593044 |
@@ -750,6 +758,7 @@
 | 75 | 微软 AI Agents 免费开源课程：18 节课从零学做 AI 智能体（中文翻译全） | tantanyuli | https://x.com/tantanyuli/status/2120203834370707476 |
 | 75 | 腾讯 EdgeOne Makers 免费版：每月白拿 50 万 Token 模型额度（免绑卡） | lovethelife2333 | https://x.com/lovethelife2333/status/2119730548385943778 |
 | 75 | Ondo Perps 每周 500 万积分 + USDC 池：交易量与持仓分奖励 | AllForAirdrop | https://x.com/AllForAirdrop/status/2080828560336679096 |
+| 74 | free-claude-code：Claude Code 直连免费模型，开源仓库 74k Star（61 家服务商） | tantanyuli | https://x.com/tantanyuli/status/2127009692090265701 |
 | 74 | Gemini 4 Carbon/Argon API 引入价 11-30 到期，12-01 起翻倍（输入$2→$4、输出$10→$20） | Lniosytest | https://x.com/Lniosytest/status/2126704800406610029 |
 | 74 | 诺联主机多伦多 Beanfield VPS $24.99 CAD/月 | fwqgo_com | https://x.com/fwqgo_com/status/2126260104878236097 |
 | 74 | Infini AI 订阅返现 30%（Gemini 在列，月上限 $10；Lite 卡暂停新办） | NodeSeek官方频道 | https://t.me/nodeseekc/1036113 |
@@ -775,6 +784,7 @@
 | 74 | VPS.Taxi 新加坡 ISP VPS：1核1G/4TB 年付$40（续费同价） | fwqgo_com | https://x.com/fwqgo_com/status/2120709533999968354 |
 | 74 | RackNerd 年付 $21.99：1核1G/20G SSD/每月3TB 流量 KVM（续费同价） | Lovislexus | https://x.com/Lovislexus/status/2120371448170881199 |
 | 74 | 10个免费工具凑一套AI工作室 | Lovislexus | https://x.com/Lovislexus/status/2119610928572350576 |
+| 73 | Joysol（悦阳数据）洛杉矶精品 A VPS：4核/4GB 不限流量 ¥34.99/月（仅剩 1 件） | fwqgo_com | https://x.com/fwqgo_com/status/2126998919599263897 |
 | 73 | 送1000000刀为止，原 FoxCode 已焕新 RunToken，每天签到领 2～20 元，评论领10元 | 白嫖福利推送 | https://t.me/baipiaofl/66806 |
 | 73 | 中国移动APP组队打电话领话费：10人组队每人10元（部分用户可见） | 白嫖福利推送 | https://t.me/baipiaofl/66766 |
 | 73 | HostNamaste黑五KVM VPS $14.99/年（1核1GB+永久送1GB内存，续费同价，截止11-30） | NodeSeek官方频道 | https://t.me/nodeseekc/1041654 |
@@ -910,6 +920,7 @@
 | 72 | OpenRouter 免费隐秘模型 stealth/crouton-alpha，1M 上下文写代码 | Aisiverto | https://x.com/Aisiverto/status/2119624900797440055 |
 | 72 | Cloady 免费小服务器跑 24 小时青龙面板（不绑卡） | leeking420 | https://x.com/leeking420/status/2119621455420026882 |
 | 72 | AI 免费资源清单：Simular Box、Kaggle、Codespaces 等 6 项 | Lovislexus | https://x.com/Lovislexus/status/2119565631079219294 |
+| 71 | switched.cloud 免费 VPS：3 天 Runtime 开局，做任务赚币续命 | 白嫖福利推送 | https://t.me/baipiaofl/66809 |
 | 71 | BudgetPixel免费档每月300 credits（仅够约5-6张图） | KOF97AI | https://x.com/KOF97AI/status/2126586309666025692 |
 | 71 | RAKsmart 硅谷 VPS 秒杀 $1.99/月（11-25–30） | fwqgo_com | https://x.com/fwqgo_com/status/2126133919397347735 |
 | 71 | uqidc黑五首尔双ISP VPS 1核1G年付约250元（续费同价） | fwqgo_com | https://x.com/fwqgo_com/status/2125970015317114944 |
@@ -996,6 +1007,7 @@
 | 69 | DotDot Networks 6 核 EPYC VPS：6C/4G/40G NVMe 月付 $15.90，三网 CN2 GIA 回国 | fwqgo_com | https://x.com/fwqgo_com/status/2120815643893338237 |
 | 69 | RakSmart 硅谷裸金属云：E5/32G/1TB 月付 $69.90（续费同价），精品 CN2 10T 流量 | fwqgo_com | https://x.com/fwqgo_com/status/2120842372313682373 |
 | 69 | Termini iOS 终端软件永久 Pro 限免：美区与国区 App Store 均为 0 元 | 白嫖福利推送 | https://t.me/baipiaofl/64394 |
+| 68 | Grok Bot 线下见面会：现场签到送 1 个月 Grok Premium（仅限新用户、须绑卡） | 白嫖福利推送 | https://t.me/baipiaofl/66807 |
 | 68 | RAKsmart 硅谷裸机云闪购 $69.90/月（E5-2620/32G/1TB，精品 CN2） | fwqgo_com | https://x.com/fwqgo_com/status/2126974960375898283 |
 | 68 | Google 官方 gemini-api-cli：免费 API Key 直连 Muse 用 Gemini 4 Hydrogen（仅 Hydrogen 免费） | KOF97AI | https://x.com/KOF97AI/status/2126930702881218680 |
 | 68 | Rola IP 注册领 200MB 住宅 IP 试用流量 | Lovislexus | https://x.com/Lovislexus/status/2126344739863806189 |
