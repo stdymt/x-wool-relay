@@ -1,5 +1,5 @@
 {
-  "count": 1170,
+  "count": 1173,
   "items": [
     {
       "author": "Lovislexus",
@@ -4402,6 +4402,17 @@
       "value": "免费云端 GPU/TPU 算力，按需分配不保证"
     },
     {
+      "author": "NodeSeek官方频道",
+      "category": "云服务器",
+      "expiry_date": "2026-11-30",
+      "id": 1224,
+      "notes": "81分。官网黑五页实测在售：Flash Drop - Storage VPS: VPS-2 + 1TB Block Storage - $39/year (Pre-Order)，核实13:59剩11/30台。配置1 vCPU/2GB/25GB SSD + 1TB块存储，休斯顿机房，含IPv4+IPv6，1Gbps。$39/年续费同价，可加价升2TB（+$39）或4TB（+$99）不影响续费价。预售24h内交付（扩容休斯顿存储容量），今早第一轮30台已售罄、这是第二轮最后30台。注意：本场闪购仅60分钟（周六23:00 CT），约北京时间11-29 14:00结束，下单前须确认是否还在售；黑五活动本身至11-30 23:59 CT。",
+      "score": 81,
+      "title": "DartNode 黑五闪购 Storage VPS：VPS-2 + 1TB Block Storage $39/年（预售）",
+      "url": "https://www.nodeseek.com/post-1090564-1",
+      "value": "1TB块存储单买约$9.95/TB/月，捆绑$39/年续费同价，存储型VPS里划算"
+    },
+    {
       "author": "白嫖福利推送",
       "category": "免费额度",
       "expiry_date": null,
@@ -5634,6 +5645,17 @@
       "value": "每周约30小时免费GPU，双T4合计32GB显存，不用绑卡；可跑Qwen3-Coder 30B量化版"
     },
     {
+      "author": "Lovislexus",
+      "category": "免费额度",
+      "expiry_date": null,
+      "id": 1225,
+      "notes": "78分。免费API合集站 https://freedeepseek.surge.sh/ 真实存在（11-28核验），6家均为$0/百万tokens：SandBase、Openference、OpenCode Zen、TokenRouter、OrcaRouter、UnoRouter。SandBase官网确认DeepSeek V4.1 Flash输入/输出均为$0、上下文1M；LLM Perks确认其余5家免费端点。Openference已在册，其余5家为新增。均为第三方免费端点，页面提示勿发敏感内容；OpenCode Zen免费版上下文约20万tokens、与其他家1M不同；免费额度和限速随时可能调整。",
+      "score": 78,
+      "title": "DeepSeek V4.1 Flash 免费 API 6 家合集（freedeepseek.surge.sh）",
+      "url": "https://x.com/Lovislexus/status/2126904810209518041",
+      "value": "6家免费DeepSeek V4.1 Flash端点合集站，一处查齐"
+    },
+    {
       "author": "KOF97AI",
       "category": "订阅优惠",
       "expiry_date": "2026-11-29",
@@ -5995,6 +6017,17 @@
       "title": "Upstash Box 免费层：每月 5 小时 AI Agent 云端电脑，内置 Claude Code（免绑卡）",
       "url": "https://x.com/lovethelife2333/status/2121106000249827689",
       "value": "每月免费 5 CPU 小时、最多 10 个并发 Box：2 vCPU/4GB/10GB，内置 Claude Code/Codex"
+    },
+    {
+      "author": "SecJack96",
+      "category": "金融卡券",
+      "expiry_date": "2026-12-31",
+      "id": 1226,
+      "notes": "77分。PayPal英国官网邀请条款页（paypal.com/uk/campaign/invite/terms）确认：邀请人与被邀请新用户各得£25，奖励为PayPal Offers额度、不可提现、不可买礼品卡/现金等价物，须2027-03-31前用完。条件：经邀请链接注册全新英国PayPal账户、关联银行卡、验证手机号，注册后30天内完成一笔£10+合格交易（线上PayPal结账，或向除邀请人以外的人Send Money £10+，礼品卡/现金类不计）。仅限受邀用户、年满18岁英国居民。活动期2026-11-05至12-31。注意：条款第6条另写“每位邀请人最多10个奖励”，与标题/第5条“最多5人、£125上限”出入，以5人/£125为准更稳妥；个别第三方称£10的是旧档。国内用户须有英国居民身份才能用。",
+      "score": 77,
+      "title": "英区 PayPal 新用户 £25 邀请奖励",
+      "url": "https://x.com/SecJack96/status/2126896243280392686",
+      "value": "英区PayPal邀请双方各得£25 Offers额度（不可提现），须英国居民身份"
     },
     {
       "author": "fwqgo_com",
@@ -12875,5 +12908,5 @@
   "scoring": "满分 100：来源 30 / 可验证 25 / 价值 20 / 时效 15 / 风险 10；60 分以上入册",
   "source": "X 羊毛收集册（st12 twikit 扫描 28 个 X 羊毛号、TG 26 个频道，本侧审计打分）",
   "sync": "单向同步：本侧推送，另一侧只读；每小时审计一轮后更新，85 分以上立即推送",
-  "updated_at": "2026-11-29T12:49:12+08:00"
+  "updated_at": "2026-11-29T14:05:09+08:00"
 }
