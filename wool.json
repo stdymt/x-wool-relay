@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T19:08:57+08:00",
-  "count": 1185,
+  "updated_at": "2026-11-29T19:43:43+08:00",
+  "count": 1187,
   "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
   "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
   "source": "X 羊毛自动化收集 + 人工审计",
@@ -7511,6 +7511,17 @@
       "author": "NodeSeek官方频道",
       "category": "云服务器",
       "expiry_date": null,
+      "id": 1240,
+      "notes": "75分（来源24/可验证18/价值15/时效12/风险6）。已核实NodeSeek原帖（2026-11-29）：楼主实购实测，硬件报告：KVM、1核Xeon E5-2680 v2、1.9GB内存、30GB磁盘，洛杉矶IP AS36352原生；多家优惠站确认这是DediRock黑五2026官方促销：Promo 2GB KVM（1核/2GB/30GB SSD/2TB流量/1Gbps）纽约或洛杉矶均为$12.88/年，另有BF2026码享其他套餐85折。注意：vncoupon称截至11-28官网显示缺货，但楼主11-29当天实购成功并跑出测试报告，库存状态不稳定，入手前请先确认有货；超低价套餐无SLA、不可退款，仅适合测试/轻量用途。",
+      "score": 75,
+      "title": "NQ 再分享一个小拉鸡 Promo 2 GB KVM VPS LA dedirock $12.88 USD 年繳",
+      "url": "https://t.me/nodeseekc/1042871",
+      "value": "黑五促销 2GB KVM 洛杉矶 $12.88/年（1核/2GB/30GB SSD/2TB流量）"
+    },
+    {
+      "author": "NodeSeek官方频道",
+      "category": "云服务器",
+      "expiry_date": null,
       "id": 1234,
       "notes": "75分。官网 tnahosting.net/storage-vps 核实：Storage 2TB $35/年（1核1G/4TB流量/1 IPv4+IPv6）、4TB $60/年（2G内存/1核/8TB流量），芝加哥；NodeSeek 原帖被机器人墙拦截未读到，以官网为准；域名是 tnahosting.net（.com 打不开）。注意：未写活动截止，可能是常态价。",
       "score": 75,
@@ -8375,6 +8386,17 @@
       "title": "10个免费工具凑一套AI工作室",
       "url": "https://x.com/Lovislexus/status/2119610928572350576",
       "value": "Kaggle、Colab免费GPU + GitHub Actions、Supabase、OpenRouter、Cloudflare Workers/R2等免费额度合集"
+    },
+    {
+      "author": "白嫖福利推送",
+      "category": "免费额度",
+      "expiry_date": null,
+      "id": 1239,
+      "notes": "73分（来源22/可验证20/价值15/时效12/风险4）。已核实LINUX DO原帖（2026-11-29 11:13，福利羊毛区，楼主为FoxCode负责人）：新站RunToken（runtoken.ai，备用vip.newcli.com），每日签到随机领2～20元余额，送到100万元为止；本帖评论留用户ID领10元余额（长期有效）；老站余额可按价值迁移到新站，另赠20。风险提示：楼主自述老站系统漏洞曾被入侵，账号密码和API Key已泄露，切勿再往老站充值、尽快更换旧Key；新站为同一运营方的第三方API中转站，余额到账与后续稳定性未经长期验证。",
+      "score": 73,
+      "title": "送1000000刀为止，原 FoxCode 已焕新 RunToken，每天签到领 2～20 元，评论领10元",
+      "url": "https://t.me/baipiaofl/66806",
+      "value": "每日签到 2～20 元余额 + 评论领 10 元，老站余额可迁移另赠 20"
     },
     {
       "author": "白嫖福利推送",
