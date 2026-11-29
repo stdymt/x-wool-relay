@@ -1,5 +1,5 @@
 {
-  "count": 1166,
+  "count": 1170,
   "items": [
     {
       "author": "Lovislexus",
@@ -5359,6 +5359,17 @@
       "value": "每天免费5000积分用AI模型（GLM-5.3-Flash等），另可领10000邀请积分"
     },
     {
+      "author": "NodeSeek官方频道",
+      "category": "云服务器",
+      "expiry_date": "2026-11-30",
+      "id": 1220,
+      "notes": "79分（来源24/可验证20/价值16/时效12/风险7）。属实：LowEndTalk官方黑五帖确认VPS-3闪购2核/4GB/100GB SSD $19/年、续费$19/年（原价$17.95/月），40台、每轮仅开放1小时，多轮次（如10:00 CT与20:00 CT返场轮）；另有100单解锁版VPS-3 $13.99/年（50名额）。注意：本轮所指轮次实时状态未证实，闪购可能已售罄或还有后续轮次；黑五活动至11-30 23:59 CST。NodeSeek原帖bot墙未打开（冷却至15:45 CST）。来源：https://lowendtalk.com/discussion/223948/dartnode-black-friday-2026-32-flash-drops-9950x-legion-go-2-switch-2-giveaway-live-stream",
+      "score": 79,
+      "title": "DartNode黑五闪购VPS-3 $19/年（2核4G/100GB，续费同价，限时1小时）",
+      "url": "https://t.me/nodeseekc/1041785",
+      "value": "VPS-3 $19/年（2核4G/100GB SSD），续费同价；闪购每轮1小时、40台"
+    },
+    {
       "author": "fwqgo_com",
       "category": "云服务器",
       "expiry_date": null,
@@ -7427,6 +7438,17 @@
       "value": "测试网做任务攒积分，$T0 11% 空投（Season 0 5% + 未来主网季 6%）；需 500 积分才有资格，单钱包上限 0.1%"
     },
     {
+      "author": "白嫖福利推送",
+      "category": "免费额度",
+      "expiry_date": null,
+      "id": 1223,
+      "notes": "75分（来源23/可验证24/价值8/时效12/风险8）。属实：LINUX DO多篇官方帖确认新人留站内ID送人民币3.5元体验额度，条件为注册7天内、此前未领过、每账号一次，另有用户回帖称已到账；平台为300+模型API聚合，Claude Code/Codex/Gemini CLI可一键接入。注意：须通过L站（LINUX DO）注册；额度仅¥3.5，只够跑一轮接入测试。来源：https://linux.do/t/topic/3266621",
+      "score": 75,
+      "title": "RelayRouter新人留ID送¥3.5体验额度（API聚合，Claude Code/Codex一键接入）",
+      "url": "https://t.me/baipiaofl/66762",
+      "value": "¥3.5体验额度（新注册7天内，帖内回复站内ID领取）"
+    },
+    {
       "author": "NodeSeek官方频道",
       "category": "云服务器",
       "expiry_date": null,
@@ -8272,6 +8294,28 @@
       "title": "10个免费工具凑一套AI工作室",
       "url": "https://x.com/Lovislexus/status/2119610928572350576",
       "value": "Kaggle、Colab免费GPU + GitHub Actions、Supabase、OpenRouter、Cloudflare Workers/R2等免费额度合集"
+    },
+    {
+      "author": "白嫖福利推送",
+      "category": "免费额度",
+      "expiry_date": null,
+      "id": 1222,
+      "notes": "73分（来源22/可验证20/价值12/时效12/风险7）。属实：多家线报站确认中国移动APP搜“组队赢100元话费”，3人组队得1元、5人得3元、10人得10元话费，需在APP内授权打一通电话（如10086）完成任务，到卡券中心兑换；有用户反馈已拿到。注意：邀请制/分批开放，部分用户无入口、部分区域未覆盖；另有“年末话费移动买单”口令版可抽88元话费。来源：LINUX DO https://linux.do/t/topic/3266801",
+      "score": 73,
+      "title": "中国移动APP组队打电话领话费：10人组队每人10元（部分用户可见）",
+      "url": "https://t.me/baipiaofl/66766",
+      "value": "10人组队每人10元话费（3人1元/5人3元），APP内打一通电话完成任务"
+    },
+    {
+      "author": "NodeSeek官方频道",
+      "category": "云服务器",
+      "expiry_date": "2026-11-30",
+      "id": 1221,
+      "notes": "73分（来源22/可验证18/价值13/时效12/风险8）。部分属实：官网黑五页确认KVM 1GB年付套餐（1核/1GB/20GB NVMe/2TB流量，美/加/荷机房），黑五价续费同价、截止2026-11-30；但原帖标题称$9.99/年，官网与LowEndBox官方公告均为$14.99/年，$9.99无来源，标题价格有误，以$14.99为准；另永久赠送1GB内存（实得2GB）。NodeSeek原帖bot墙未打开（冷却至15:45 CST）。来源：https://www.hostnamaste.com/special-offers.php",
+      "score": 73,
+      "title": "HostNamaste黑五KVM VPS $14.99/年（1核1GB+永久送1GB内存，续费同价，截止11-30）",
+      "url": "https://t.me/nodeseekc/1041654",
+      "value": "$14.99/年（1核1GB+永久送1GB内存，20GB NVMe/2TB），续费同价，截止11-30"
     },
     {
       "author": "fwqgo_com",
@@ -12831,5 +12875,5 @@
   "scoring": "满分 100：来源 30 / 可验证 25 / 价值 20 / 时效 15 / 风险 10；60 分以上入册",
   "source": "X 羊毛收集册（st12 twikit 扫描 28 个 X 羊毛号、TG 26 个频道，本侧审计打分）",
   "sync": "单向同步：本侧推送，另一侧只读；每小时审计一轮后更新，85 分以上立即推送",
-  "updated_at": "2026-11-29T11:52:07+08:00"
+  "updated_at": "2026-11-29T12:49:12+08:00"
 }
