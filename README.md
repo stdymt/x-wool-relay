@@ -6,10 +6,11 @@ st12 twikit 每 2 小时扫描 28 个 X 羊毛号的时间线、TG 26 个频道�
 - 评分：满分 100（来源 30 / 可验证 25 / 价值 20 / 时效 15 / 风险 10），60 分以上入册，85 分以上立即推送
 - 范围：以 AI 为主（AI 会员、免费额度、VPS/VPN、AI 赚钱新路子）
 - 更新时间：见 wool.json 里的 `updated_at`（北京时间）
-## 本次更新（2026-11-29 12:49，1170 条，本轮新增 4 条）
+## 本次更新（2026-11-29 14:05，1173 条，本轮新增 3 条）
 
 | 分 | 内容 |
 |---|---|
+
 | 96 | Google Cloud 免费试用：$300 额度，90 天有效 |
 | 96 | Thinking Machines Lab Inkling 2 Mini开源权重（Apache 2.0，笔记本可跑） |
 | 96 | NVIDIA Nemotron 3 Ultra免费版登顶OpenRouter免费榜（1M上下文、$0） |
@@ -410,6 +411,7 @@ st12 twikit 每 2 小时扫描 28 个 X 羊毛号的时间线、TG 26 个频道�
 | 82 | UnoRouter 新增 8 个免费端点（含 GPT 5.6 Luna），免绑卡 |
 | 82 | Kaggle 免费 2 张 T4 GPU（每张 16GB），每周约 30 小时 |
 | 82 | Google Colab 免费版可用 16GB 显存 T4（另有 TPU） |
+| 81 | DartNode 黑五闪购 Storage VPS：VPS-2 + 1TB Block Storage $39/年（预售）（2026-11-30） |
 | 81 | Almond eSIM新注册送日本国内1GB（免实名免绑卡） |
 | 81 | LinkModel黑五：新号免绑卡领$1（最高55%仅个别模型，截止12-03）（2026-12-03） |
 | 81 | MiniMax M3.1 Flash 千问办公限免一周（11-26至12-02）（2026-12-02） |
@@ -522,6 +524,7 @@ st12 twikit 每 2 小时扫描 28 个 X 羊毛号的时间线、TG 26 个频道�
 | 79 | HeyGen Voice Turbo 语音 API 免费到 11 月 30 日：$0/百万字符，免绑卡（2026-11-30） |
 | 79 | 美团LongCat 2.5在OpenCode限时免费：每天100次，零数据保留（限时免费（官方未公布截止日）） |
 | 79 | Kaggle免费GPU双T4跑30B编程大模型 |
+| 78 | DeepSeek V4.1 Flash 免费 API 6 家合集（freedeepseek.surge.sh） |
 | 78 | Krea 黑五：年付最高 70% off，Max Seedance 2.5 减 75%（倒计时约 11-29 23:59 结束）（2026-11-29） |
 | 78 | Dedione洛杉矶KVM VPS $29.99/年（1核1G/10G NVMe/500G流量） |
 | 78 | 悦阳数据香港优化B区：¥25.99/月2H2G（仅剩1台，流量不限/峰值15Mbps） |
@@ -555,6 +558,7 @@ st12 twikit 每 2 小时扫描 28 个 X 羊毛号的时间线、TG 26 个频道�
 | 78 | Nomad 免费 1GB eSIM 试用：新用户 3 天，76–80 个目的地，免绑卡 |
 | 78 | Kolet 免费1GB eSIM：新用户免费试用2天，大陆可用（多地区）（常驻免费试用（1GB/2天，以 Kolet 官方为准）） |
 | 78 | Upstash Box 免费层：每月 5 小时 AI Agent 云端电脑，内置 Claude Code（免绑卡）（长期免费（每月 5 CPU 小时，随时可能调整）） |
+| 77 | 英区 PayPal 新用户 £25 邀请奖励（2026-12-31） |
 | 77 | RackNerd黑五8GB KVM VPS $94.98/年（6核8G/140G SSD/20TB流量）（2026-11-29） |
 | 77 | One AI API Key：新号送$10额度、47款模型免费调（免绑卡） |
 | 77 | Qoder新用户领10元猫超卡+18元咖啡免单卡（截止12-21）（2026-12-21） |
