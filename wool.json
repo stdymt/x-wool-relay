@@ -1,5 +1,5 @@
 {
-  "count": 1163,
+  "count": 1166,
   "items": [
     {
       "author": "Lovislexus",
@@ -440,6 +440,17 @@
       "title": "BitsFlowCloud 伦敦黑五 M 档：¥249/年，EPYC 7763/2核2G/40G NVMe/5Gbps/8TB（S/L 档已售罄）",
       "url": "https://x.com/fwqgo_com/status/2123619848936734736",
       "value": "伦敦 M 档 ¥249/年：2核2G/40G NVMe/5Gbps/8TB，英国原生 IP；S/L 档已售罄"
+    },
+    {
+      "author": "Lovislexus",
+      "category": "订阅优惠",
+      "expiry_date": null,
+      "id": 1218,
+      "notes": "90分。独立浏览器二审：Anthropic官方页claude.com/contact-sales/claude-for-oss确认6个月免费Claude Ultra；条件与帖子一致（500+ dependent repos/100+ packages/20万+月下载量，或100+合并PR，另有核心贡献者/20+外部贡献者/OpenSSF 0.4+通道）；官方定价页确认Ultra $200/月；条款页确认名额上限10000人、滚动评审、无固定截止日（Anthropic可随时关闭）、GitHub账号须2年以上、申请前90天有公开贡献、OSI许可证、获批后90天内激活、超额用量收费。X原帖403未读到，以官方来源为准。",
+      "score": 90,
+      "title": "Anthropic Claude for Open Source：开源贡献者免费领6个月Claude Ultra（价值$1200）",
+      "url": "https://x.com/Lovislexus/status/2126866235925352769",
+      "value": "6个月Claude Ultra（$200/月档），含Claude Code"
     },
     {
       "author": "白嫖福利推送",
@@ -3291,6 +3302,17 @@
       "value": "11月内Pro用户前$3000消费返4%积分（最高约$120积分）"
     },
     {
+      "author": "Lovislexus",
+      "category": "免费额度",
+      "expiry_date": null,
+      "id": 1217,
+      "notes": "82分。官方计费文档openkodo.dev/docs/billing证实：Google/GitHub注册新账号送$10 welcome用量、免绑卡，限速$2/5小时（约一天正常用量），不续期；Go首月$4.9（邀请码），Pro $19.9/月。帖称“Pro版打五折”现价目表无此项，帖子自称规则连夜改了，以文档为准。",
+      "score": 82,
+      "title": "OpenKodo新账号送$10用量（免绑卡，限速$2/5小时）",
+      "url": "https://x.com/Lovislexus/status/2126859438967677381",
+      "value": "$10模型用量，Go $9.9/月、Pro $19.9/月"
+    },
+    {
       "author": "KOF97AI",
       "category": "软件工具",
       "expiry_date": "2026-11-29",
@@ -4378,6 +4400,17 @@
       "title": "Google Colab 免费版可用 16GB 显存 T4（另有 TPU）",
       "url": "https://x.com/Lovislexus/status/2119465791674540075",
       "value": "免费云端 GPU/TPU 算力，按需分配不保证"
+    },
+    {
+      "author": "白嫖福利推送",
+      "category": "免费额度",
+      "expiry_date": null,
+      "id": 1219,
+      "notes": "81分。官网almondsim.gwifi1.com与globalsimshop指南证实：下载App注册即送1GB日本国内流量（付与后90天有效）+首单8折券，免实名免绑卡；日本国内按量1GB=200日元，余额不过期、无月租。注意：日本国内走新加坡漫游网、无日本IP，PayPay/部分银行App可能受限；数据专用、无号码通话短信。",
+      "score": 81,
+      "title": "Almond eSIM新注册送日本国内1GB（免实名免绑卡）",
+      "url": "https://t.me/baipiaofl/66755",
+      "value": "注册送1GB日本国内流量（90天有效），1GB=200日元按量计费、余额不过期"
     },
     {
       "author": "KOF97AI",
@@ -12798,5 +12831,5 @@
   "scoring": "满分 100：来源 30 / 可验证 25 / 价值 20 / 时效 15 / 风险 10；60 分以上入册",
   "source": "X 羊毛收集册（st12 twikit 扫描 28 个 X 羊毛号、TG 26 个频道，本侧审计打分）",
   "sync": "单向同步：本侧推送，另一侧只读；每小时审计一轮后更新，85 分以上立即推送",
-  "updated_at": "2026-11-29T10:48:18+08:00"
+  "updated_at": "2026-11-29T11:52:07+08:00"
 }
