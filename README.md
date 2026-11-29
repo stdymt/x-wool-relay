@@ -2,13 +2,11 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-11-30 04:58:13 +08:00　|　条目数：1210　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-11-30 07:06:26 +08:00　|　条目数：1211　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-11-30 04:40 轮）
+## 本轮新增（2026-11-30 06:40 轮）
 
-- 84 | DartNode黑五独服休斯顿：双路E5-2650 v4/16G/256G SSD $47/月，续费同价 | fwqgo_com | https://x.com/fwqgo_com/status/2127079426420793554
-- 72 | Gemini远程计算机：任务执行沙箱免费开放（2 vCPU/8GB，Debian 12） | 0xjackkk | https://x.com/0xjackkk/status/2127100014132609215
-- 70 | Claude Opus 5.5视频提示词合集：703条提示词GitHub公开免费仓库 | tantanyuli | https://x.com/tantanyuli/status/2127117389716464000
+- 84 | DeepAI Code：28 个 AI 编程模型免费，每天 250 积分（含 Claude Opus 5.5） | Lovislexus | https://x.com/Lovislexus/status/2127164450214182963
 
 ## 全部条目（按分数从高到低）
 
@@ -287,6 +285,7 @@
 | 84 | DartNode 犹他 VPS 预售闪购：VPS-5 4核8G/200GB $19.99/年（仅剩 3 台，11-29 结束） | NodeSeek官方频道 | https://t.me/nodeseekc/1043007 |
 | 84 | DartNode 休斯顿 Ryzen VPS $12/年预售（1核1G/10GB，续费同价，剩 120 台） | NodeSeek官方频道 | https://t.me/nodeseekc/1043725 |
 | 84 | DartNode黑五独服休斯顿：双路E5-2650 v4/16G/256G SSD $47/月，续费同价 | fwqgo_com | https://x.com/fwqgo_com/status/2127079426420793554 |
+| 84 | DeepAI Code：28 个 AI 编程模型免费，每天 250 积分（含 Claude Opus 5.5） | Lovislexus | https://x.com/Lovislexus/status/2127164450214182963 |
 | 83 | Pulsar Money 11月返现提到4%：Pro用户前$3000消费全按4%返积分（到11月30日） | SecJack96 | https://x.com/SecJack96/status/2120889366524698761 |
 | 83 | Coarena 每天 $5 免费调 22 个模型：含 Opus 5.5、GPT-6.1 Sol、Gemini 4 Carbon，免绑卡 | lovethelife2333 | https://x.com/lovethelife2333/status/2121106000249827689 |
 | 83 | Oumi 免费送 $50 训练额度 + Vercel 免费 30B/501B 推理模型 | Ylj158852 | https://x.com/Ylj158852/status/2123265011111928188 |
