@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T19:43:43+08:00",
-  "count": 1187,
+  "updated_at": "2026-11-29T20:59:45+08:00",
+  "count": 1194,
   "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
   "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
   "source": "X 羊毛自动化收集 + 人工审计",
@@ -2547,6 +2547,17 @@
       "value": "免费搜无版权素材；桌面端超 5 GiB 导入需付费 Pro"
     },
     {
+      "author": "NodeSeek官方频道",
+      "category": "云服务器",
+      "expiry_date": "2026-11-29",
+      "id": 1241,
+      "notes": "84分（来源24/可验证22/价值17/时效14/风险7）。属实：DartNode 官网黑五页 https://dartnode.com/black-friday 亲自打开核实，Flash Drop - Utah VPS Pre-Order: VPS-5，4 核/8GB/200GB，$19.99/年（约 $1.67/月），仅剩 3/150，Ends Nov 29，周日中部时间 6:00 上线、持续 60 分钟或售罄为止；黑五活动 11-27 00:00 至 11-30 23:59 CT。与已收 id1162（VPS-5 $29.99/年）同一档位、犹他新机房预售轮次的闪购价，非新配置；VPS-3 $19/年（2核4G/100GB）是更低一档。注意：闪购页未写续费价，续费是否同价未证实；核查时仅剩 3 台，随时售罄。来源：https://dartnode.com/black-friday、https://lowendtalk.com/discussion/223948/dartnode-black-friday-2026-32-flash-drops-9950x-legion-go-2-switch-2-giveaway-live-stream",
+      "score": 84,
+      "title": "DartNode 犹他 VPS 预售闪购：VPS-5 4核8G/200GB $19.99/年（仅剩 3 台，11-29 结束）",
+      "url": "https://t.me/nodeseekc/1043007",
+      "value": "犹他预售闪购 VPS-5 $19.99/年（原 $29.99/年档），仅剩 3 台"
+    },
+    {
       "author": "KOF97AI",
       "category": "订阅优惠",
       "expiry_date": "2026-12-31",
@@ -3304,6 +3315,17 @@
       "title": "Pulsar Money 11月返现提到4%：Pro用户前$3000消费全按4%返积分（到11月30日）",
       "url": "https://x.com/SecJack96/status/2120889366524698761",
       "value": "11月内Pro用户前$3000消费返4%积分（最高约$120积分）"
+    },
+    {
+      "author": "OnlyJettTian",
+      "category": "免费额度",
+      "expiry_date": null,
+      "id": 1244,
+      "notes": "82分（来源24/可验证23/价值15/时效13/风险7）。属实：IT 之家 2026-11-25 原文 https://www.ithome.com/1/031/977.htm 与新浪/腾讯/搜狐同日报道一致，阿里千问 Go 代打电话全面免费开放，告知拨打对象与需求、用户授权后即可代订餐厅包间、向酒店询问遗失物品、联系快递员查配送进度，还可定时外呼；限制：须用户授权、通话中主动表明 AI 身份、有外呼安全防护筛查拦截；未见次数上限或截止日期。",
+      "score": 82,
+      "title": "千问 Go 代打电话全面免费开放（11-25 起，须授权、可定时外呼）",
+      "url": "https://x.com/OnlyJettTian/status/2126980739816173605",
+      "value": "千问 Go 免费代打电话：订餐厅、问失物、催快递、定时外呼"
     },
     {
       "author": "KOF97AI",
@@ -4679,6 +4701,17 @@
       "title": "OpenFilm开源AI视频剪辑：把编程智能体变成视频智能体（MIT，8.6k Stars）",
       "url": "https://x.com/KOF97AI/status/2123581474775658977",
       "value": "开源免费AI视频剪辑工具；用编程智能体做视频，可导出或带到PR/FCP/DaVinci"
+    },
+    {
+      "author": "BlockInsight214",
+      "category": "免费额度",
+      "expiry_date": null,
+      "id": 1242,
+      "notes": "80分（来源22/可验证22/价值16/时效13/风险7）。属实（有条件）：You.com 搜索 API，官网计费文档 https://you.com/docs/administration/billing 确认注册送 $10、验证账户后再得 $90，合计 $100、无需信用卡；免费额度自授予日起 30 天有效；Web Search API $5/1000 次调用。注意：$90 须完成账户验证（工作邮箱或 GitHub），不是注册即全额到账；定价页首页只宣传 $10 免费额度。来源：https://you.com/docs/administration/billing",
+      "score": 80,
+      "title": "You.com 搜索 API：注册送 $10、验证再得 $90，合计 $100 免费额度（30天有效）",
+      "url": "https://x.com/BlockInsight214/status/2127003076523614401",
+      "value": "搜索 API $100 免费额度（注册 $10 + 验证 $90），30天有效"
     },
     {
       "author": "NodeSeek官方频道",
@@ -8113,6 +8146,17 @@
       "value": "每周 500 万 Ondo 积分 + USDC 池（约 17.5–25 万美元），按交易量与持仓分配；需入金交易"
     },
     {
+      "author": "tantanyuli",
+      "category": "免费额度",
+      "expiry_date": null,
+      "id": 1246,
+      "notes": "74分（来源22/可验证18/价值16/时效12/风险6）。部分属实：GitHub 仓库 Alishahryar1/free-claude-code 真实存在，Star 74.0k、Fork 11.5k，最新版 v6.19.58（2026-11-27），README 称 61 家服务商、1.3B+ 免费 token/月，服务商目录含 DeepSeek、Kimi API、Kimi Code 及 ZenMux/TokenRouter/NaraRoute 等 -free 模型；但帖子两处夸大：星标称“已突破 68 万”实为 7.4 万，服务商称“约 49 家免费”实为 61 家（含付费/订阅/本地）；每月约 13 亿免费 token 为项目方汇总宣称，未独立验证；免费额度与上限由各服务商控制、可能变化。来源：https://github.com/Alishahryar1/free-claude-code",
+      "score": 74,
+      "title": "free-claude-code：Claude Code 直连免费模型，开源仓库 74k Star（61 家服务商）",
+      "url": "https://x.com/tantanyuli/status/2127009692090265701",
+      "value": "Claude Code 接入 61 家服务商免费模型，README 称每月 1.3B+ 免费 token"
+    },
+    {
       "author": "Lniosytest",
       "category": "免费额度",
       "expiry_date": "2026-11-30",
@@ -8386,6 +8430,17 @@
       "title": "10个免费工具凑一套AI工作室",
       "url": "https://x.com/Lovislexus/status/2119610928572350576",
       "value": "Kaggle、Colab免费GPU + GitHub Actions、Supabase、OpenRouter、Cloudflare Workers/R2等免费额度合集"
+    },
+    {
+      "author": "fwqgo_com",
+      "category": "云服务器",
+      "expiry_date": null,
+      "id": 1245,
+      "notes": "73分（来源22/可验证19/价值14/时效12/风险6）。属实：Joysol（悦阳数据）洛杉矶精品 A（joysol.net/product.php?id=43），官网产品页实测：4 核 Intel Xeon 铂金、4~8GB DDR4、40~200GB SSD、30Mbps 峰值、1 个原生 IPv4、20G DDoS 防护，分类“洛杉矶精品 A（不限流量）”，月付 ¥34.99（帖截图一处写 ¥34.89，以官网结算页为准），8G 内存 +¥15/月，年付 -16.7%（折合约 ¥29.15/月），页面显示仅剩 1 件，须登录/注册后购买；帖子所称三网 CN2/CMIN2/9929 回程、测试 IP 206.119.72.11 为帖子截图内容，官网产品页未逐项列出线路。",
+      "score": 73,
+      "title": "Joysol（悦阳数据）洛杉矶精品 A VPS：4核/4GB 不限流量 ¥34.99/月（仅剩 1 件）",
+      "url": "https://x.com/fwqgo_com/status/2126998919599263897",
+      "value": "洛杉矶精品 A 不限流量 ¥34.99/月，年付约 ¥29.15/月"
     },
     {
       "author": "白嫖福利推送",
@@ -9873,6 +9928,17 @@
       "value": "6 项免费资源一次收齐，Kaggle GPU 与 Codespaces 最实在。"
     },
     {
+      "author": "白嫖福利推送",
+      "category": "云服务器",
+      "expiry_date": null,
+      "id": 1247,
+      "notes": "71分（来源20/可验证18/价值15/时效12/风险6）。部分属实：switched.cloud 免费 VPS 机制属实（官网 https://switched.cloud/，plugged.host 团队出品，SSH root 权限）：每账户开局 3 天 Runtime，1 Cloud Token = +1 天，每台 VPS 每小时耗 1 小时 Runtime（KVM 机型双倍），代币靠面板广告、问卷与赞助链接获得，Plus 会员每月给 30 代币、去广告；Runtime 耗尽后 5 天内不续将删除，禁挖矿等行为，暂无 IPv6、KVM 不支持 Windows。但 NodeLoc 原帖 https://www.nodeloc.com/t/119963 首帖已被隐藏，帖子数字未证实：新人送的是 3 天 Runtime 而非 Credits，1 币 = 1 天（非 1-2 天），一天约 15 币未证实。",
+      "score": 71,
+      "title": "switched.cloud 免费 VPS：3 天 Runtime 开局，做任务赚币续命",
+      "url": "https://t.me/baipiaofl/66809",
+      "value": "免费 VPS，3 天开局、做任务赚 Cloud Token 续 Runtime"
+    },
+    {
       "author": "KOF97AI",
       "category": "免费额度",
       "expiry_date": null,
@@ -10817,6 +10883,17 @@
       "title": "Termini iOS 终端软件永久 Pro 限免：美区与国区 App Store 均为 0 元",
       "url": "https://t.me/baipiaofl/64394",
       "value": "iOS SSH 终端永久 Pro 免费领，美区/国区均为 0 元"
+    },
+    {
+      "author": "白嫖福利推送",
+      "category": "订阅优惠",
+      "expiry_date": null,
+      "id": 1243,
+      "notes": "68分（来源20/可验证18/价值13/时效12/风险5）。部分属实：LINUX DO 帖 https://linux.do/t/topic/3268971（2026-11-29），Grok Bot 线下见面会每场送 1 个月 Grok Premium（价值 $30）属实，郑州场邮件截图为证；但仅限新用户、须绑信用卡（到期可能自动续费）、必须到相关地区现场签到领取，远程无法领；帖内无人给出活动地址，各场次时间地点须自行留意官方通知。",
+      "score": 68,
+      "title": "Grok Bot 线下见面会：现场签到送 1 个月 Grok Premium（仅限新用户、须绑卡）",
+      "url": "https://t.me/baipiaofl/66807",
+      "value": "线下场签到领 1 个月 Grok Premium（价值 $30），仅限新用户"
     },
     {
       "author": "fwqgo_com",
