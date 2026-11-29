@@ -1,5 +1,5 @@
 {
-  "count": 1173,
+  "count": 1174,
   "items": [
     {
       "author": "Lovislexus",
@@ -5368,6 +5368,17 @@
       "title": "讯飞Loomy免费领积分：每日登录送5000，邀请码再领10000",
       "url": "https://x.com/yedabinbinah/status/2119807386294817083",
       "value": "每天免费5000积分用AI模型（GLM-5.3-Flash等），另可领10000邀请积分"
+    },
+    {
+      "author": "NodeSeek官方频道",
+      "category": "云服务器",
+      "expiry_date": "2026-11-30",
+      "id": 1227,
+      "notes": "80分（来源24/可验证20/价值17/时效13/风险6）。属实：Cloudnium（牛马云）黑五 Basic-1：2核/2GB/20GB SSD、1-2TB流量、1 IPv4，码 BFVPS 后 $0.79/月；官网 portal.cloudnium.net 实测在售（Dal-1 原价 $3.99/月），LowEndTalk 官方黑五闪购帖、NodeSeek 多帖、ed-novas 交叉证实码与价格；TG 帖称今日再次开启。注意：$0.79 是否续费同价未证实，下单前须确认码仍有效；机房达拉斯/西雅图/洛杉矶/芝加哥/多伦多。来源：https://portal.cloudnium.net/products/ 与 https://lowendtalk.com/discussion/223930/megathread-flash-sale-black-friday-cyber-monday-2026-the-blackest-friday/p18",
+      "score": 80,
+      "title": "Cloudnium（牛马云）黑五 Basic-1 VPS $0.79/月（2核2G/20GB，码BFVPS，今日再次开启）",
+      "url": "https://t.me/nodeseekc/1041993",
+      "value": "$0.79/月（2核2G/20GB SSD），码BFVPS，原价$3.99/月；黑五至11-30"
     },
     {
       "author": "NodeSeek官方频道",
@@ -12908,5 +12919,5 @@
   "scoring": "满分 100：来源 30 / 可验证 25 / 价值 20 / 时效 15 / 风险 10；60 分以上入册",
   "source": "X 羊毛收集册（st12 twikit 扫描 28 个 X 羊毛号、TG 26 个频道，本侧审计打分）",
   "sync": "单向同步：本侧推送，另一侧只读；每小时审计一轮后更新，85 分以上立即推送",
-  "updated_at": "2026-11-29T14:05:09+08:00"
+  "updated_at": "2026-11-29T14:44:12+08:00"
 }
