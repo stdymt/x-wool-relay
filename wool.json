@@ -1,9 +1,5 @@
 {
-  "updated_at": "2026-11-30T14:45:42+08:00",
-  "count": 1230,
-  "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
-  "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
-  "source": "X 羊毛自动化收集 + 人工审计",
+  "count": 1235,
   "items": [
     {
       "id": 651,
@@ -3394,6 +3390,17 @@
       "notes": "83分：属实（附条件）。UpCloud黑五$500额度30天免绑卡；AccuWeb首月免费条件与帖一致（须非免费邮箱、两份证件、自有域名+活跃网站、人工审核24-48小时）；Fly.io每月$5用量须先绑卡。"
     },
     {
+      "author": "BlockInsight214",
+      "category": "免费额度",
+      "expiry_date": null,
+      "id": 1301,
+      "notes": "83分：属实（附条件）。阿里云百炼官方文档证实：每款模型通常100万Token，额度独立、不可合并，有效期90天，仅北京地域，须完成实名认证，首次开通自动发放、无需领取；“7000万+”为70+款×每款100万的合计口径，官网文档本身未直接写总计，部分模型已下线、额度以实际页面为准。合集①腾讯云TokenHub新人包与在册id53同一活动，不重复收。原帖全文未读到（X 403）。",
+      "score": 83,
+      "title": "阿里百炼新人额度：70+模型每款100万Token免费90天（须实名，仅北京地域）",
+      "url": "https://x.com/BlockInsight214/status/2127288838309781531",
+      "value": "70+模型每款100万Token，90天有效；须实名、仅北京地域"
+    },
+    {
       "id": 5,
       "title": "Google Colab 免费版可用 16GB 显存 T4（另有 TPU）",
       "url": "https://x.com/Lovislexus/status/2119465791674540075",
@@ -4525,6 +4532,28 @@
       "expiry_date": "2026-11-30",
       "value": "etherfi 首$250返20%最高$50；Wirex 抽奖；OKX 额外返2%上限€20",
       "notes": "82分：部分属实，三项均 11-30 到期。etherfi 属实（新 Cash 会员首$250消费返20%、最高返$50，注册期11-16–30、消费期11-23–30）；Wirex 属实但修正：共11名中奖者，仅1名大奖最高返$5000（返还最大一笔合格消费），其余10名各最高$250；OKX 属实（11-23–30，EEA 用户额外返2%、上限€20，官网页未直接打开、依据搜索摘要）。合集其余项目未证实。"
+    },
+    {
+      "author": "NodeSeek官方频道",
+      "category": "免费额度",
+      "expiry_date": "2026-12-31",
+      "id": 1297,
+      "notes": "82分：属实。多方核实：aifree.dev（2026-11-29核验）与 freetokens.custats.info 均确认七牛云 Conatus Free 活动 2026-10-24 至 2026-12-31 23:59（北京时间），实名认证后每天 1 亿 Token（模型 qiniu/conatus-free），单笔充值超100元后提至每天10亿；免绑卡，用完直接拒绝调用、不扣费；未实名无额度。原活动原定11-30结束，已延期至12-31。",
+      "score": 82,
+      "title": "七牛云 Conatus 免费 API：实名每天 1 亿 Token（至 12 月 31 日）",
+      "url": "https://t.me/nodeseekc/1045163",
+      "value": "实名每天 1 亿 Token 免费 API（qiniu/conatus-free），至 12 月 31 日；单笔充值超100元提至每天 10 亿"
+    },
+    {
+      "author": "Lovislexus",
+      "category": "免费额度",
+      "expiry_date": null,
+      "id": 1300,
+      "notes": "82分：属实。平台为You.com；官网定价页证实Web Search API Standard $5/1K CALLS，页面明示“$10 FREE CREDIT = 2,000 SEARCHES”，$100合2万次；免费档写明免API Key/免账号/免信用卡，第三方亦称新账户$100额度无需信用卡，“不用绑卡”属实；有效期未证实（官网FAQ有Do credits expire?一项，未展开读）。与在册id623（每天100次免key+注册送$10）不同档。原帖全文未读到（X 403）。",
+      "score": 82,
+      "title": "You.com搜索API：新账户$100免费额度（2万次搜索，免绑卡）",
+      "url": "https://x.com/Lovislexus/status/2127286410508185842",
+      "value": "$100免费搜索API额度，约2万次；免绑卡；有效期未证实"
     },
     {
       "id": 527,
@@ -11534,6 +11563,28 @@
       "notes": "68分（来源20/可验证19/价值12/时效11/风险6）。属实（按项目名匹配）：github.com/android2linux/android2linux 真实存在，263 star（hotskills 11-30），含agent skill与分机型刷机指南（postmarketOS/Ubuntu Touch，Redmi Note 9 Pro Max等），Show HN 11-21。限制：X原帖未读到（403），t.co短链实际指向帖子图片页、非仓库链接，按帖子项目名匹配，未完全证实帖子所链即此仓库；帖子称“开箱即用”，仓库实际需解锁bootloader、按机型刷机移植，相机与银行App不可用、充电慢，刷机有变砖风险；与Termux免Root方案mayukh4/linux-android（4,054 star）不是同一项目。"
     },
     {
+      "author": "0xjackkk",
+      "category": "免费额度",
+      "expiry_date": null,
+      "id": 1298,
+      "notes": "68分：部分属实。linux.do帖3205988（nick10086，11-19）一人实测：payments.google.com加日本资料、删旧支付方式、绑卡后，one.google.com/ai订阅页刷出学生价720日元/月，截图有JPY720扣费记录；但“无需日区学生认证”未证实为普遍规律，反例：有用户学生认证通过后只刷出1280日元、无720价；另有帖称日区学生价须过SheerID认证。短链目标未确认（X 403未读原帖）。与在册id1001（日区学生优惠720）路径不同：本条称不用日区学生认证。",
+      "score": 68,
+      "title": "Google One Pro 日区720日元/月：非日区学生号+日区支付资料实测（单例，普遍适用未证实）",
+      "url": "https://x.com/0xjackkk/status/2127289669453017105",
+      "value": "720日元/月约30元拿下Google AI Pro（学生价）；单例实测，非日区学生号+日区支付资料；有反例仅刷出1280日元"
+    },
+    {
+      "author": "Lovislexus",
+      "category": "云服务器",
+      "expiry_date": null,
+      "id": 1299,
+      "notes": "68分：原理有官方依据。Oracle官方文档支持不重建实例直接改机型（Changing the Shape of an Instance）；Always Free资源页写明A1每月免费首1500 OCPU小时和9000 GB小时，相当于2 OCPU+12GB内存，即2C12G正是免费额度上限，从小机扩容到该规格在额度内可行。帖子具体脚本/步骤未证实（X 403未读全文），就已见内容看属占位/扩容技巧分享。",
+      "score": 68,
+      "title": "甲骨文免费A1抢不到2C12G：从1C1G开小机再扩容（原理有官方依据，具体脚本未证实）",
+      "url": "https://x.com/Lovislexus/status/2127286460416229578",
+      "value": "先开1C1G小机占位，再扩容到免费上限2C12G；具体脚本未证实"
+    },
+    {
       "id": 1,
       "title": "Muse 注册门槛放宽？邮箱注册，部分用户免绑卡",
       "url": "https://x.com/Lovislexus/status/2119475670468415544",
@@ -13535,5 +13586,9 @@
       "value": "信息记录：11 月 16 日起新注册/升级的 $300 赠金不再抵扣 Vertex AI；$300 本身仍可抵其他 GCP 服务 90 天（以官方免费条款页为准）",
       "notes": "50分（来源20/可验证20/价值5/时效0/风险5；2026-11-16 晨报复核降分）。多家来源（dev.to、agentstacklist、hashnode、medium）引述 Google Cloud 官方文档原文证实：自 2026 年 11 月 16 日起，新注册免费试用或升级为付费账号的 $300 迎新赠金将不再抵扣 Gemini platform（Vertex AI）服务；关键在“注册+升级”都要在 11 月 16 日前完成——11 月 16 日前注册、但之后才点升级付费的，同样失去抵扣资格；升级不扣掉赠金，$300 仍保留 90 天有效期、优先抵扣。注意：①AI Studio 里的 Gemini API 本来就不在 $300 覆盖内（2026 年 3 月起排除），只走 Vertex AI 这条路；②仅限从未付费的新用户；③试用期不能加 GPU、用 Marketplace、提配额；④本轮未直接打开 Google Cloud 官方免费条款页原文，以上引述以官方页为准。原帖：x.com/KOF97AI/status/2121627082858106965。复核更新 2026-11-16：截止日已到，Vertex AI 抵扣已停止，$300 本身仍可抵其他 GCP 服务 90 天，本条改为信息记录。"
     }
-  ]
+  ],
+  "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
+  "source": "X 羊毛自动化收集 + 人工审计",
+  "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
+  "updated_at": "2026-11-30T16:03:34+08:00"
 }
