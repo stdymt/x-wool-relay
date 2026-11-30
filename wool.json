@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T14:12:43+08:00",
-  "count": 1229,
+  "updated_at": "2026-11-30T14:45:42+08:00",
+  "count": 1230,
   "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
   "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
   "source": "X 羊毛自动化收集 + 人工审计",
@@ -7550,6 +7550,17 @@
       "expiry_date": null,
       "value": "GitHub免费Runner并行跑20个AI测试员，MIT开源，2,761 star",
       "notes": "77分（来源22/可验证22/价值14/时效11/风险8）。属实：pierridotite/mobile-agent-testers，MIT协议，2026-11-16建仓；多方核实约2,761 star、286 fork（11-30）；20个Claude Code agent各跑一个iOS模拟器/Android模拟器并行测应用，GitHub Actions公开仓免费Runner；实测4个agent约$0.87模型费（约$0.15–0.55/台）。限制：模型费自付；macOS Runner免费额度有限（免费档同时5个）；v0.2.0较新。X原帖未直接读到，以GitHub与多家第三方核实为准。"
+    },
+    {
+      "id": 1296,
+      "title": "Google AI Pro 土区前3个月每月219.99里拉（约30元/月）",
+      "url": "https://t.me/nodeseekc/1045052",
+      "author": "NodeSeek官方频道",
+      "category": "免费额度",
+      "score": 77,
+      "expiry_date": null,
+      "value": "Google AI Pro土区前3个月219.99里拉/月（约30元/月），之后恢复原价；年付3599.99里拉≈75美元",
+      "notes": "77分：部分属实。多方实测证实：linux.do 11-24帖（土区Apple Store内购，前3个月每月219.99里拉，约30元/月）；V2EX黑五帖（土区年付3599.99里拉≈75美元，3月219.99可切年付）；ismailhakkieren汇总土耳其Google AI Pro首3月优惠价234.99里拉（渠道/时间差）。3个月后恢复标准价；需土区Apple ID+土区Gmail+礼品卡充值。"
     },
     {
       "id": 515,
