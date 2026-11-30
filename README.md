@@ -2,22 +2,11 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-11-30 12:12:43 +08:00　|　条目数：1219　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-11-30 12:49:14 +08:00　|　条目数：1219　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-11-30 11:40 轮）
+## 本轮新增（2026-11-30 12:40 轮）
 
-- 84分 | RackNerd 黑五入门款 $15.98/年（终身续费同价） | fwqgo_com | https://x.com/fwqgo_com/status/2127221076425916593
-- 84分 | CloudCone 洛杉矶 VPS $12.24/年（黑五，终身续费同价） | Lovislexus | https://x.com/Lovislexus/status/2127205975765795126
-- 84分 | Tavily 搜索 API：Researcher 每月 1,000 credits 免费（免绑卡） | KOF97AI | https://x.com/KOF97AI/status/2127220187275645203
-- 84分 | Exa 搜索 API：Starter 每月 $10 免费额度（免绑卡） | KOF97AI | https://x.com/KOF97AI/status/2127224416694341774
-- 84分 | Daytona 注册送 $200 免费算力（免绑卡） | Lovislexus | https://x.com/Lovislexus/status/2127213524652884199
-- 82分 | U 卡黑五合集：etherfi / Wirex / OKX 均 11-30 到期 | SecJack96 | https://x.com/SecJack96/status/2127206969027252613
-- 80分 | AI 工具福利合集：秒悟 Meoo / Rime / Infercom / Hanzo 免费档 | BlockInsight214 | https://x.com/BlockInsight214/status/2127207728913449456
-- 78分 | DediRock 黑五大内存 VPS $24.99/年起（码后 $21.24） | fwqgo_com | https://x.com/fwqgo_com/status/2127213189540741398
-- 78分 | Hyperbrowser 云端浏览器：Free 档 5,000 credits 免费 | KOF97AI | https://x.com/KOF97AI/status/2127216062286680147
-- 76分 | Extended 空投：30% TGE 全解锁，今晚 23:00 上线 | duola_eth | https://x.com/duola_eth/status/2127204256851890619
-- 76分 | DartNode 黑五闪购独服 $99/年（双路 E5-2680 v4） | fwqgo_com | https://x.com/fwqgo_com/status/2127233210337947649
-- 76分 | Awesome ChatGPT Prompts（prompts.chat）免费开源提示词库 | tantanyuli | https://x.com/tantanyuli/status/2127208238575751345
+本轮无新增条目。
 
 ## 全部条目（按分数从高到低）
 
