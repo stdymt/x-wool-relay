@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T08:47:09+08:00",
-  "count": 1199,
+  "updated_at": "2026-11-30T09:53:32+08:00",
+  "count": 1206,
   "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
   "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
   "source": "X 羊毛自动化收集 + 人工审计",
@@ -4439,6 +4439,17 @@
       "notes": "评分 82 分（来源20/可验证25/价值12/时效15/风险10）。原帖与 Google Colab 官方 FAQ 及多方实测均已核实：免费档常分到 NVIDIA T4（16GB 显存），也可分到 TPU v5e。注意：Google 不保证型号与可用性，高峰可能分不到 GPU；单会话最长约 12 小时、闲置约 90 分钟断开；属长期免费档，不是限时活动。"
     },
     {
+      "id": 1269,
+      "title": "CentrixNodes 黑五：VPS 七五折 $0.64/月起（码 BF75），年付套餐 $10/年起",
+      "url": "https://t.me/nodeseekc/1044045",
+      "author": "NodeSeek官方频道",
+      "category": "云服务器",
+      "score": 81,
+      "expiry_date": null,
+      "value": "$0.64/月起（码BF75），年付$10/年起",
+      "notes": "81分（来源24/可验证22/价值15/时效13/风险7）。属实：LET官方帖（2026-11-29）证实CentrixNodes黑五75% off，Budget Intel VPS $0.64/月（E5-2690 v4、1核1G DDR4/10GB SSD，原价$2.55/月，1Gbps可升10Gbps），码BF75（折扣亦适用于升级与附加项）；年付档$10/年（1核1G/10GB/20TB）与$20/年（1核2G/25GB）；独服$40/月起（限量1台）；水牛城纽约机房，含DDoS与独享IPv4。限制：月付档续费价未明说；黑五/网一促销，未写明截止日。"
+    },
+    {
       "id": 1252,
       "title": "CCode 终端编程助手：GitHub 注册每月 $10 免费额度（免绑卡，含 Claude Opus 4.5）",
       "url": "https://x.com/BlockInsight214/status/2127048972896535028",
@@ -4690,6 +4701,17 @@
       "expiry_date": "无固定截止日（开源项目）",
       "value": "开源免费AI视频剪辑工具；用编程智能体做视频，可导出或带到PR/FCP/DaVinci",
       "notes": "81分（来源20/可验证25/价值13/时效15/风险8）。GitHub仓库 openfilm/openfilm 核实：MIT协议开源，最新版0.4.1，8.6k Stars、848 Forks（帖称“约4.4K Stars”已过时、实际更高）；中文README称“开源的 AI 视频智能体”，把Claude Code、Codex等任意编程智能体变成视频智能体，配放映/剪辑/画布/调色四个编辑器，可导出视频或把时间线带到Final Cut Pro、Premiere Pro、DaVinci Resolve。注意：①“国产”一说仓库未明示公司国籍，中文README与中文社区入口可作旁证、未证实；②用编程智能体做视频可能另需模型API费用。原帖全文未读到（X 403）。"
+    },
+    {
+      "id": 1266,
+      "title": "SmartHost 黑五闪促：KVM NVMe VPS $10.95/年（1核1G/10GB/1TB，45%折，码 BF2026-LLRF，终身价）",
+      "url": "https://t.me/nodeseekc/1044140",
+      "author": "NodeSeek官方频道",
+      "category": "云服务器",
+      "score": 80,
+      "expiry_date": null,
+      "value": "$10.95/年（码BF2026-LLRF），1核1G/10GB NVMe/1TB，终身价",
+      "notes": "80分（来源24/可验证22/价值15/时效12/风险7）。属实：LET黑五总帖官方SmartHost闪购帖证实：BASIC KVM NVMe VPS年付$10.95/年（45%折）：1 vCPU、1GB RAM、10GB NVMe、1TB流量、30+机房可选、码BF2026-LLRF、终身价（续费不涨价）、即时开通；另有Ryzen档$13.95/年（65%折，码BF2026-T2AR）。限制：闪购限量，库存未写；NodeSeek原帖未单独打开，以LET总帖为准。"
     },
     {
       "id": 1250,
@@ -5418,6 +5440,28 @@
       "notes": "评分80分（来源25/可验证20/价值12/时效15/风险8）。讯飞Loomy官网确认是讯飞AI助手客户端；每日登录送5000积分（GLM-5.3-Flash等模型可用）经多方来源佐证，另有邀请码可再领10000积分。作者回复里的aidaxue活动页（注册5000+领取5000）与该帖为同一活动的不同入口，未单独成条。注意：登录需+86手机号验证码；每日积分当天有效、次日刷新。"
     },
     {
+      "id": 1270,
+      "title": "SpartanHost 闪购：2核 Ryzen 7950X/2GB/25GB NVMe $30/年（德州，限量8台，码 bf2026flash-63EQNA2WPE）",
+      "url": "https://t.me/nodeseekc/1044062",
+      "author": "NodeSeek官方频道",
+      "category": "云服务器",
+      "score": 79,
+      "expiry_date": null,
+      "value": "$30/年闪购，2核7950X/2G/25GB NVMe/3TB@10Gbps，限量8台",
+      "notes": "79分（来源24/可验证21/价值15/时效13/风险6）。属实：NodeSeek原帖（2026-11-30 09:01）全文证实：2 vCPU Ryzen 7950X、2GB RAM、25GB NVMe、3TB@10Gbps、1 IPv4 + /48 IPv6、1Tbps+ CosmicGuard DDoS、德州、限量8台、码bf2026flash-63EQNA2WPE、$30/年，下单链接billing.spartanhost.net/cart.php?a=add&pid=494。限制：续费价未写（闪购价是否续费同价未知）；X原帖未读到，以NodeSeek原帖为准。"
+    },
+    {
+      "id": 1268,
+      "title": "OpenMotion：Claude Motion / 剪映开源平替，参考视频转可编辑动效（Apache 2.0，17,588 star）",
+      "url": "https://x.com/Ylj158852/status/2127197011439190298",
+      "author": "Ylj158852",
+      "category": "软件工具",
+      "score": 79,
+      "expiry_date": null,
+      "value": "开源免费，Apache 2.0，17,588 star，300+动效指南，22个agent",
+      "notes": "79分（来源22/可验证23/价值15/时效11/风险8）。属实：GitHub直读nexu-io/openmotion：Apache 2.0，17,588 star、1,762 fork，2026-05-11建仓；Claude Motion与CapCut开源平替，参考视频转可编辑动效、300+ Motion.md指南、支持22个agent（Claude Code、Codex等），BYOK自带key。限制：生成素材需自备模型API key、付模型费；功能重，需Node.js 26。X原帖未直接读到，以GitHub直读为准。"
+    },
+    {
       "id": 1260,
       "title": "C-Servers 黑五 FullVPS-1024 Essential：$9.09/年（1核1G/30GB NVMe/独享IPv4，阿姆斯特丹，码 LET35）",
       "url": "https://t.me/nodeseekc/1043865",
@@ -6065,6 +6109,17 @@
       "expiry_date": "长期免费（每月 5 CPU 小时，随时可能调整）",
       "value": "每月免费 5 CPU 小时、最多 10 个并发 Box：2 vCPU/4GB/10GB，内置 Claude Code/Codex",
       "notes": "78分（来源20/可验证25/价值8/时效15/风险10；Upstash 官网 upstash.com/box 与定价页直接核实：免费档每月 5 CPU 小时、最多 10 个并发 Box，每个 Box 2 vCPU/4GB 内存/10GB 存储，内置 Claude Code、Codex、OpenCode、Cursor，文件系统持久、支持 Git 与无头浏览器，闲置 1 小时自动暂停不计费；注册免绑卡。注意：①免费的是沙箱算力、不是模型额度，模型调用须自带 Provider Key（Anthropic/OpenAI/OpenRouter 等）；②5 小时/月只够轻量任务，按量价 $0.10/活跃 CPU 小时（Small），超额自费；③目前仅 AWS us-east-1 区域；④存储 $0.10/GB/月，含快照）"
+    },
+    {
+      "id": 1271,
+      "title": "mobile-agent-testers：GitHub免费Runner上20个AI测试员并行跑iOS/Android模拟器（MIT，2,761 star）",
+      "url": "https://x.com/KOF97AI/status/2127202592476541203",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 77,
+      "expiry_date": null,
+      "value": "GitHub免费Runner并行跑20个AI测试员，MIT开源，2,761 star",
+      "notes": "77分（来源22/可验证22/价值14/时效11/风险8）。属实：pierridotite/mobile-agent-testers，MIT协议，2026-11-16建仓；多方核实约2,761 star、286 fork（11-30）；20个Claude Code agent各跑一个iOS模拟器/Android模拟器并行测应用，GitHub Actions公开仓免费Runner；实测4个agent约$0.87模型费（约$0.15–0.55/台）。限制：模型费自付；macOS Runner免费额度有限（免费档同时5个）；v0.2.0较新。X原帖未直接读到，以GitHub与多家第三方核实为准。"
     },
     {
       "id": 1265,
@@ -8872,6 +8927,17 @@
       "notes": "73分（来源25/可验证25/价值8/时效10/风险5）。【2026-11-18 07:40晨报复核改写】原每日 1000 credits 免费已结束：aipromonow 2026-11-13 更新核实，Simular 11 月 12 日发邮件称免费测试当天关闭、每日额度不再刷新；测试用户得一次性 $5 额度（约 5000 credits，90 天有效），之后按量付费或订订阅（simular.ai 官方比价页亦写“$5 of free credit once”）。仍有效的部分：约 4 核 8G/40GB Ubuntu 云电脑，给 AI Agent 用（MCP 接入），免绑卡，Google/GitHub 登录即可；$5 额度约合 2 核 4G 机型 50 小时。注意：无公网入口、闲置休眠，不能当 VPS/节点用；$5 额度用完须付费（约 $0.10/小时）。"
     },
     {
+      "id": 1267,
+      "title": "100x-engineer-skill：前Cursor工程师的形式化验证编码Skill，开源免费（2,050 star）",
+      "url": "https://x.com/KOF97AI/status/2127198383307915743",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 72,
+      "expiry_date": null,
+      "value": "开源免费Skill，Claude Code/Cursor/Codex通用，2,050 star",
+      "notes": "72分（来源21/可验证20/价值13/时效11/风险7）。属实：DeadInternetStudios/100x-engineer-skill，2026-11-23建仓，约2,050 star（X帖）、GitStars 11-29记2,280 star、293 fork；前Cursor工程师作品，Claude Code/Cursor/Codex通用Skill，npm install -g github:DeadInternetStudios/100x-engineer-skill。限制：作者自述“每月1,000+ PR、回滚率<2%、136B tokens/30天”未独立证实；0.1.0 beta，较新。X原帖未直接读到，以GitHub与多家第三方核实为准。"
+    },
+    {
       "id": 1261,
       "title": "Gemini远程计算机：任务执行沙箱免费开放（2 vCPU/8GB，Debian 12）",
       "url": "https://x.com/0xjackkk/status/2127100014132609215",
@@ -10949,6 +11015,17 @@
       "expiry_date": null,
       "value": "iOS SSH 终端永久 Pro 免费领，美区/国区均为 0 元",
       "notes": "69分（来源20/可验证20/价值12/时效12/风险5）：LINUX DO 福利羊毛帖核实：打开 App Store 搜「Termini」，本体双区免费、永久 Pro 美区与国区均为 0 元；多名网友回帖确认已领到。注意：①个人开发的小众 SSH 终端 app，有网友反馈评价一般；②终端软件要填服务器账号密码，介意者慎用；③限免无明确截止时间，随时可能恢复收费。"
+    },
+    {
+      "id": 1272,
+      "title": "android2linux：旧安卓手机刷 postmarketOS/Ubuntu Touch 变 Linux 服务器（开源，263 star）",
+      "url": "https://x.com/KOF97AI/status/2127180511185641946",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "旧安卓刷机变Linux服务器，开源指南+Agent Skill，263 star",
+      "notes": "68分（来源20/可验证19/价值12/时效11/风险6）。属实（按项目名匹配）：github.com/android2linux/android2linux 真实存在，263 star（hotskills 11-30），含agent skill与分机型刷机指南（postmarketOS/Ubuntu Touch，Redmi Note 9 Pro Max等），Show HN 11-21。限制：X原帖未读到（403），t.co短链实际指向帖子图片页、非仓库链接，按帖子项目名匹配，未完全证实帖子所链即此仓库；帖子称“开箱即用”，仓库实际需解锁bootloader、按机型刷机移植，相机与银行App不可用、充电慢，刷机有变砖风险；与Termux免Root方案mayukh4/linux-android（4,054 star）不是同一项目。"
     },
     {
       "id": 1256,
