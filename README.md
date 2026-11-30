@@ -2,11 +2,15 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-11-30 14:45:42 +08:00　|　条目数：1230　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-11-30T16:03:34+08:00　|　条目数：1235　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-11-30 14:40 轮）
+## 本轮新增（2026-11-30 15:40 轮）
 
-- 77分 | Google AI Pro 土区前3个月每月219.99里拉（约30元/月） | NodeSeek官方频道 | https://t.me/nodeseekc/1045052
+- 82分 | 七牛云 Conatus 免费 API：实名每天 1 亿 Token（至 12 月 31 日） | NodeSeek官方频道 | https://t.me/nodeseekc/1045163
+- 68分 | Google One Pro 日区720日元/月：非日区学生号+日区支付资料实测（单例，普遍适用未证实） | 0xjackkk | https://x.com/0xjackkk/status/2127289669453017105
+- 68分 | 甲骨文免费A1抢不到2C12G：从1C1G开小机再扩容（原理有官方依据，具体脚本未证实） | Lovislexus | https://x.com/Lovislexus/status/2127286460416229578
+- 82分 | You.com搜索API：新账户$100免费额度（2万次搜索，免绑卡） | Lovislexus | https://x.com/Lovislexus/status/2127286410508185842
+- 83分 | 阿里百炼新人额度：70+模型每款100万Token免费90天（须实名，仅北京地域） | BlockInsight214 | https://x.com/BlockInsight214/status/2127288838309781531
 
 ## 全部条目（按分数从高到低）
 
@@ -320,6 +324,7 @@
 | 83 | Adobe Firefly Pro 首年精选模型无限生成（首 6 个月 5 折） | KOF97AI | https://x.com/KOF97AI/status/2126272459037139447 |
 | 83 | 微软美区 Microsoft 365 首年7折（Personal $69.99/年，Premium $139.99/年） | KOF97AI | https://x.com/KOF97AI/status/2126320456844353921 |
 | 83 | 免费云电脑合集：UpCloud黑五$500额度 / AccuWeb首月免费 / Fly.io每月$5 | BlockInsight214 | https://x.com/BlockInsight214/status/2127238437539356782 |
+| 83 | 阿里百炼新人额度：70+模型每款100万Token免费90天（须实名，仅北京地域） | BlockInsight214 | https://x.com/BlockInsight214/status/2127288838309781531 |
 | 82 | Google Colab 免费版可用 16GB 显存 T4（另有 TPU） | Lovislexus | https://x.com/Lovislexus/status/2119465791674540075 |
 | 82 | Kaggle 免费 2 张 T4 GPU（每张 16GB），每周约 30 小时 | Lovislexus | https://x.com/Lovislexus/status/2119573181153632464 |
 | 82 | UnoRouter 新增 8 个免费端点（含 GPT 5.6 Luna），免绑卡 | BlockInsight214 | https://x.com/BlockInsight214/status/2119560092454699231 |
@@ -423,6 +428,8 @@
 | 82 | 千问 Go 代打电话全面免费开放（11-25 起，须授权、可定时外呼） | OnlyJettTian | https://x.com/OnlyJettTian/status/2126980739816173605 |
 | 82 | NotebookLM API 与 MCP 服务器向个人用户开放（Public Preview，60 RPM） | 0xjackkk | https://x.com/0xjackkk/status/2127056696845754690 |
 | 82 | U 卡黑五合集：etherfi / Wirex / OKX 均 11-30 到期 | SecJack96 | https://x.com/SecJack96/status/2127206969027252613 |
+| 82 | 七牛云 Conatus 免费 API：实名每天 1 亿 Token（至 12 月 31 日） | NodeSeek官方频道 | https://t.me/nodeseekc/1045163 |
+| 82 | You.com搜索API：新账户$100免费额度（2万次搜索，免绑卡） | Lovislexus | https://x.com/Lovislexus/status/2127286410508185842 |
 | 81 | OpenFilm开源AI视频剪辑：把编程智能体变成视频智能体（MIT，8.6k Stars） | KOF97AI | https://x.com/KOF97AI/status/2123581474775658977 |
 | 81 | LunaRoute Pro免费试用7天：$99/月档，含GLM 5.3/DeepSeek 4.1 Flash（需绑卡，到期自动扣费） | yedabinbinah | https://x.com/yedabinbinah/status/2123685996328054919 |
 | 81 | figures4papers：给 Codex/Claude Code/Cursor 的论文绘图 Skill（12.3k Star，CC BY-NC 仅限非商业） | tantanyuli | https://x.com/tantanyuli/status/2123791474378551637 |
@@ -1060,6 +1067,8 @@
 | 68 | Grok Bot 线下见面会：现场签到送 1 个月 Grok Premium（仅限新用户、须绑卡） | 白嫖福利推送 | https://t.me/baipiaofl/66807 |
 | 68 | Hugging Face 无审查 Gemma 4 31B 模型免费下载（Apache 2.0，GGUF 18.7GB 起） | tantanyuli | https://x.com/tantanyuli/status/2127055734114500848 |
 | 68 | android2linux：旧安卓手机刷 postmarketOS/Ubuntu Touch 变 Linux 服务器（开源，263 star） | KOF97AI | https://x.com/KOF97AI/status/2127180511185641946 |
+| 68 | Google One Pro 日区720日元/月：非日区学生号+日区支付资料实测（单例，普遍适用未证实） | 0xjackkk | https://x.com/0xjackkk/status/2127289669453017105 |
+| 68 | 甲骨文免费A1抢不到2C12G：从1C1G开小机再扩容（原理有官方依据，具体脚本未证实） | Lovislexus | https://x.com/Lovislexus/status/2127286460416229578 |
 | 67 | Muse 注册门槛放宽？邮箱注册，部分用户免绑卡 | Lovislexus | https://x.com/Lovislexus/status/2119475670468415544 |
 | 67 | 京东PLUS 1积分+0.1元兑智谱AI会员周卡（5000积分，约2000万+tokens） | NodeSeek官方频道 | https://t.me/nodeseekc/999068 |
 | 67 | Plasma One 会员调整 11 月 11 日生效：免费 Core 11 月 16 日到期降级（返现口径待官方确认） | mjjwiki | https://x.com/mjjwiki/status/2120142277171667356 |
