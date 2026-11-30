@@ -1,5 +1,5 @@
 {
-  "count": 1235,
+  "count": 1245,
   "items": [
     {
       "id": 651,
@@ -1314,11 +1314,11 @@
       "id": 96,
       "title": "Free-Hosting.org 免费虚拟主机：长期免费，3 个账户/5GB 空间/不限流量（免绑卡）",
       "url": "https://t.me/baipiaofl/64261",
-      "author": null,
+      "author": "",
       "category": "云服务器",
       "score": 87,
       "expiry_date": null,
-      "value": null,
+      "value": "",
       "notes": "87分（来源25/可验证25/价值12/时效15/风险10）：官网 free-hosting.org 实测核实：终身免费、无试用期、无需信用卡；每账号最多 3 个主机账户、5GB 磁盘空间、不限流量、cPanel、PHP 8.2、最多 400 个 MySQL 数据库、免费 SSL、Softaculous 一键装 WordPress/Joomla 等 400+ 脚本；免费子域名（如 yourname.yzz.me），自有域名可接入；官网称已运营 5 年、20 万+站长。注意：①免费主机非 VPS：无 root、不能当服务器跑任意程序，只能放网站；②账号须保持网站合理活跃并遵守 fair use，否则可能停用；③“不限流量”以官网 fair use 为准，大流量站仍可能被限；④免费子域名为共享后缀，正式项目建议接自有域名；⑤与已在册 id 90（Cloady 免费工作区）不同产品：本条是传统虚拟主机（cPanel/PHP/MySQL），不重复。NodeSeek 论坛同帖（post-1044333-1）为同一条，已去重。补充（NodeSeek 原帖全文核实，2026-11-10 20:39）：帖内另写每日 50,000 Hits 限制、CPU 等服务器资源受限、长期不活跃账户可能被清理，建议只用于学习建站/个人博客/轻量站、重要业务别全押免费主机；评论区有人质疑是 byet 分销（myownfreehost.net），未证实。补充 2026-11-14：Lovislexus X 帖再次推荐同一服务（玩法是交给 Muse 配置域名/数据库/部署网站），官网另列免费 Cloudflare CDN 与免费 DNS；与本条同一服务，不重复入册。"
     },
     {
@@ -2543,6 +2543,17 @@
       "notes": "85分（来源24/可验证24/价值16/时效13/风险8），值得马上看。本轮核实重开官方来源计为已复核。属实：servarica.com/black-friday/确认黑五最高26% off、$4/月起或$36/年、45个套餐、黑五价为续费价；码BF2026为独立CPU切片8折（recurring）；新品Shared CPU VPS（2核/2GB/60GB NVMe/4TB流量）$4/月、Pegasus Hybrid、Shrimp等在售，页面标注24小时内销量；截止Sat, Dec 26, 8:00 PM EST（或售罄为止）。NodeSeek原帖被bot墙拦截未打开，以官网为准。来源：https://servarica.com/black-friday/"
     },
     {
+      "id": 1311,
+      "title": "SmartHost Ryzen 9900X VPS $15.95/年：1核1G/25GB GEN4，码BF2026-VCXV终身价",
+      "url": "https://t.me/nodeseekc/1045474",
+      "author": "NodeSeek官方频道",
+      "category": "云服务器",
+      "score": 85,
+      "expiry_date": "2026-12-15",
+      "value": "9900X新平台，终身价，评论订单号送额外vCPU",
+      "notes": "85分（来源24/可验证24/价值16/时效13/风险8）。LET官方帖证实：Ryzen 9900X KVM NVMe VPS，1核/1GB DDR5/25GB GEN4 NVMe/2TB/1Gbps，$15.95/年或$2.50/月，码BF2026-VCXV，终身价；至12-15 23:59 PST；已二审重开LET帖复核无变化；与已收id1266 $10.95/年不同档。"
+    },
+    {
       "id": 113,
       "title": "Hermes Agent：会越用越懂你的开源 AI Agent（NousResearch，MIT 免费）",
       "url": "https://x.com/tantanyuli/status/2120234285034856479",
@@ -3390,15 +3401,15 @@
       "notes": "83分：属实（附条件）。UpCloud黑五$500额度30天免绑卡；AccuWeb首月免费条件与帖一致（须非免费邮箱、两份证件、自有域名+活跃网站、人工审核24-48小时）；Fly.io每月$5用量须先绑卡。"
     },
     {
-      "author": "BlockInsight214",
-      "category": "免费额度",
-      "expiry_date": null,
-      "id": 1301,
-      "notes": "83分：属实（附条件）。阿里云百炼官方文档证实：每款模型通常100万Token，额度独立、不可合并，有效期90天，仅北京地域，须完成实名认证，首次开通自动发放、无需领取；“7000万+”为70+款×每款100万的合计口径，官网文档本身未直接写总计，部分模型已下线、额度以实际页面为准。合集①腾讯云TokenHub新人包与在册id53同一活动，不重复收。原帖全文未读到（X 403）。",
-      "score": 83,
+      "id": 1299,
       "title": "阿里百炼新人额度：70+模型每款100万Token免费90天（须实名，仅北京地域）",
       "url": "https://x.com/BlockInsight214/status/2127288838309781531",
-      "value": "70+模型每款100万Token，90天有效；须实名、仅北京地域"
+      "author": "BlockInsight214",
+      "category": "免费额度",
+      "score": 83,
+      "expiry_date": null,
+      "value": "70+模型每款100万Token，90天有效；须实名、仅北京地域",
+      "notes": "83分：属实（附条件）。阿里云百炼官方文档证实：每款模型通常100万Token，额度独立、不可合并，有效期90天，仅北京地域，须完成实名认证，首次开通自动发放、无需领取；“7000万+”为70+款×每款100万的合计口径，官网文档本身未直接写总计，部分模型已下线、额度以实际页面为准。合集①腾讯云TokenHub新人包与在册id53同一活动，不重复收。原帖全文未读到（X 403）。"
     },
     {
       "id": 5,
@@ -4534,26 +4545,37 @@
       "notes": "82分：部分属实，三项均 11-30 到期。etherfi 属实（新 Cash 会员首$250消费返20%、最高返$50，注册期11-16–30、消费期11-23–30）；Wirex 属实但修正：共11名中奖者，仅1名大奖最高返$5000（返还最大一笔合格消费），其余10名各最高$250；OKX 属实（11-23–30，EEA 用户额外返2%、上限€20，官网页未直接打开、依据搜索摘要）。合集其余项目未证实。"
     },
     {
-      "author": "NodeSeek官方频道",
-      "category": "免费额度",
-      "expiry_date": "2026-12-31",
       "id": 1297,
-      "notes": "82分：属实。多方核实：aifree.dev（2026-11-29核验）与 freetokens.custats.info 均确认七牛云 Conatus Free 活动 2026-10-24 至 2026-12-31 23:59（北京时间），实名认证后每天 1 亿 Token（模型 qiniu/conatus-free），单笔充值超100元后提至每天10亿；免绑卡，用完直接拒绝调用、不扣费；未实名无额度。原活动原定11-30结束，已延期至12-31。",
-      "score": 82,
       "title": "七牛云 Conatus 免费 API：实名每天 1 亿 Token（至 12 月 31 日）",
       "url": "https://t.me/nodeseekc/1045163",
-      "value": "实名每天 1 亿 Token 免费 API（qiniu/conatus-free），至 12 月 31 日；单笔充值超100元提至每天 10 亿"
+      "author": "NodeSeek官方频道",
+      "category": "免费额度",
+      "score": 82,
+      "expiry_date": "2026-12-31",
+      "value": "实名每天 1 亿 Token 免费 API（qiniu/conatus-free），至 12 月 31 日；单笔充值超100元提至每天 10 亿",
+      "notes": "82分：属实。多方核实：aifree.dev（2026-11-29核验）与 freetokens.custats.info 均确认七牛云 Conatus Free 活动 2026-10-24 至 2026-12-31 23:59（北京时间），实名认证后每天 1 亿 Token（模型 qiniu/conatus-free），单笔充值超100元后提至每天10亿；免绑卡，用完直接拒绝调用、不扣费；未实名无额度。原活动原定11-30结束，已延期至12-31。"
     },
     {
-      "author": "Lovislexus",
-      "category": "免费额度",
-      "expiry_date": null,
-      "id": 1300,
-      "notes": "82分：属实。平台为You.com；官网定价页证实Web Search API Standard $5/1K CALLS，页面明示“$10 FREE CREDIT = 2,000 SEARCHES”，$100合2万次；免费档写明免API Key/免账号/免信用卡，第三方亦称新账户$100额度无需信用卡，“不用绑卡”属实；有效期未证实（官网FAQ有Do credits expire?一项，未展开读）。与在册id623（每天100次免key+注册送$10）不同档。原帖全文未读到（X 403）。",
-      "score": 82,
+      "id": 1298,
       "title": "You.com搜索API：新账户$100免费额度（2万次搜索，免绑卡）",
       "url": "https://x.com/Lovislexus/status/2127286410508185842",
-      "value": "$100免费搜索API额度，约2万次；免绑卡；有效期未证实"
+      "author": "Lovislexus",
+      "category": "免费额度",
+      "score": 82,
+      "expiry_date": null,
+      "value": "$100免费搜索API额度，约2万次；免绑卡；有效期未证实",
+      "notes": "82分：属实。平台为You.com；官网定价页证实Web Search API Standard $5/1K CALLS，页面明示“$10 FREE CREDIT = 2,000 SEARCHES”，$100合2万次；免费档写明免API Key/免账号/免信用卡，第三方亦称新账户$100额度无需信用卡，“不用绑卡”属实；有效期未证实（官网FAQ有Do credits expire?一项，未展开读）。与在册id623（每天100次免key+注册送$10）不同档。原帖全文未读到（X 403）。"
+    },
+    {
+      "id": 1310,
+      "title": "RakSmart大陆优化VIP VPS $1.99/月：2核2G/5G带宽/3T流量",
+      "url": "https://x.com/fwqgo_com/status/2127300372868043120",
+      "author": "fwqgo_com",
+      "category": "云服务器",
+      "score": 82,
+      "expiry_date": "2026-11-30",
+      "value": "月付$1.99续费同价，5G带宽3T流量",
+      "notes": "82分（来源22/可验证24/价值16/时效13/风险7）。独立浏览器读官网配置器证实：SV-VPS 2核2G/50G HDD/大陆优化VIP/5G带宽/3T流量，月付$1.99（原价$8.41），续费$1.99；黑五最后一天。"
     },
     {
       "id": 527,
@@ -4829,6 +4851,17 @@
       "expiry_date": null,
       "value": "新版免费版高清、30帧、不限分辨率，新增防窥模式（关闭显示屏）",
       "notes": "81分：属实。LINUX DO帖可读，UU官方权益对比图：新版免费版高清、30帧、不限分辨率，新增防窥模式（关闭显示屏），多名回帖用户确认可以关闭显示屏了。"
+    },
+    {
+      "id": 1309,
+      "title": "RakSmart精品CN2 VPS $3.99/月：2核2G/50G/1T流量",
+      "url": "https://x.com/fwqgo_com/status/2127301346726744189",
+      "author": "fwqgo_com",
+      "category": "云服务器",
+      "score": 81,
+      "expiry_date": "2026-11-30",
+      "value": "月付$3.99续费同价，精品CN2",
+      "notes": "81分（来源22/可验证24/价值15/时效13/风险7）。独立浏览器读官网配置器证实：SV-VPS 2核2G/50G HDD/精品CN2/1T流量，月付$3.99（原价$12.99），续费$3.99；黑五最后一天。"
     },
     {
       "id": 30,
@@ -5599,6 +5632,39 @@
       "expiry_date": null,
       "value": "Almond新用户1GB日本流量免费；Jetpac Eterna终身免费，每年4趟各100MB，限时领取",
       "notes": "80分：部分属实。Almond eSIM App Store介绍证实新用户送1GB日本流量；Jetpac Eterna官网证实终身免费$0、每趟100MB、每年最多4趟、每趟间隔至少2个月，标注限时领取；“不用绑卡”未在官方说明明确。"
+    },
+    {
+      "id": 1305,
+      "title": "蚂蚁LingDT决策模型免费：OpenRouter $0调用，32K上下文",
+      "url": "https://x.com/KOF97AI/status/2127311149326876877",
+      "author": "KOF97AI",
+      "category": "免费额度",
+      "score": 80,
+      "expiry_date": null,
+      "value": "OpenRouter免费调用，32K上下文，决策/分类/打分专用",
+      "notes": "80分（来源22/可验证25/价值12/时效13/风险8）。OpenRouter官方页证实：antdigital/lingdt-decision-fast-1.0:free，输入/输出均为$0，32,768上下文，2026-11-26上架；注意是决策模型（Decisions API），非聊天模型，chat completions SDK不能用。"
+    },
+    {
+      "id": 1307,
+      "title": "NETfront香港VPS $28/年：1核1G/1TB流量，码LET2026BFFLASH循环折",
+      "url": "https://x.com/fwqgo_com/status/2127310436676833338",
+      "author": "fwqgo_com",
+      "category": "云服务器",
+      "score": 80,
+      "expiry_date": "2026-12-01",
+      "value": "香港1GB KVM，300Mbps/1TB，循环折$28/年",
+      "notes": "80分（来源22/可验证22/价值16/时效13/风险7）。LET黑五总帖证实：NetFront香港1GB KVM VPS，码LET2026BFFLASH，$28/年；闪购至12-01 13:00 CST（Dec 1 00:00 EST）；原价HK$792→HK$221.76/年，300Mbps端口/1TB月流量/4快照/免费BGP。"
+    },
+    {
+      "id": 1308,
+      "title": "RakSmart硅谷精品CN2 VPS $49.90/年：2核4G/50G NVMe/1T流量",
+      "url": "https://x.com/fwqgo_com/status/2127305242861764811",
+      "author": "fwqgo_com",
+      "category": "云服务器",
+      "score": 80,
+      "expiry_date": "2026-11-30",
+      "value": "年付$49.90续费同价，比月付$4.99更便宜",
+      "notes": "80分（来源22/可验证24/价值14/时效13/风险7）。独立浏览器读官网配置器证实：SV-VPS 2核4G/50G NVMe/精品CN2/1T流量，年付$49.90（原价$174.90），续费$49.90；为已收id947月付$4.99同款的年付档；黑五最后一天。"
     },
     {
       "id": 16,
@@ -8472,6 +8538,28 @@
       "notes": "75分。核实：NodeSeek帖1093111配图为京东支付×工行信用卡官方活动海报（已读图核实）：即日起至2026-12-31，1元购19元省钱卡，京东App搜「工行省钱卡」参与。原帖：https://www.nodeseek.com/post-1093111-1 。来源20/可验证20/价值13/时效13/风险9。"
     },
     {
+      "id": 1303,
+      "title": "法国个人税务识别号免费办：官网下表4步搞定",
+      "url": "https://x.com/OnlyJettTian/status/2127324252814864790",
+      "author": "OnlyJettTian",
+      "category": "其他",
+      "score": 75,
+      "expiry_date": null,
+      "value": "官方免费，13位税号，办银行卡/税务账号必备",
+      "notes": "75分（来源20/可验证22/价值15/时效10/风险8）。多方指南证实：numéro fiscal为13位个人税号，impots.gouv.fr申请全程免费、无需银行卡；须法国地址+身份验证（柜台或邮寄），约1-2周；省3000元中介费。"
+    },
+    {
+      "id": 1306,
+      "title": "bunq德国开户：Elite免费试用30天，送8GB全球eSIM流量",
+      "url": "https://x.com/SecJack96/status/2127326743891784006",
+      "author": "SecJack96",
+      "category": "金融卡券",
+      "score": 75,
+      "expiry_date": null,
+      "value": "30天免费Elite，到期自动扣费须取消",
+      "notes": "75分（来源20/可验证23/价值15/时效12/风险5）。bunq官网证实：Elite €18.99/月含8GB全球eSIM数据，30天免费试用；须护照+自拍验证开户，试用结束自动扣费须取消；eSIM在内地为香港机房IP。"
+    },
+    {
       "id": 15,
       "title": "10个免费工具凑一套AI工作室",
       "url": "https://x.com/Lovislexus/status/2119610928572350576",
@@ -10433,7 +10521,7 @@
       "id": 89,
       "title": "腾讯云 11.11 秒杀：11 月 11 日 10 点开抢，每整点 1 场共 13 场（官方活动截图已确认）",
       "url": "https://x.com/yedabinbinah/status/2120067652353941696",
-      "author": null,
+      "author": "",
       "category": "云服务器",
       "score": 70,
       "expiry_date": null,
@@ -11563,26 +11651,26 @@
       "notes": "68分（来源20/可验证19/价值12/时效11/风险6）。属实（按项目名匹配）：github.com/android2linux/android2linux 真实存在，263 star（hotskills 11-30），含agent skill与分机型刷机指南（postmarketOS/Ubuntu Touch，Redmi Note 9 Pro Max等），Show HN 11-21。限制：X原帖未读到（403），t.co短链实际指向帖子图片页、非仓库链接，按帖子项目名匹配，未完全证实帖子所链即此仓库；帖子称“开箱即用”，仓库实际需解锁bootloader、按机型刷机移植，相机与银行App不可用、充电慢，刷机有变砖风险；与Termux免Root方案mayukh4/linux-android（4,054 star）不是同一项目。"
     },
     {
-      "author": "0xjackkk",
-      "category": "免费额度",
-      "expiry_date": null,
-      "id": 1298,
-      "notes": "68分：部分属实。linux.do帖3205988（nick10086，11-19）一人实测：payments.google.com加日本资料、删旧支付方式、绑卡后，one.google.com/ai订阅页刷出学生价720日元/月，截图有JPY720扣费记录；但“无需日区学生认证”未证实为普遍规律，反例：有用户学生认证通过后只刷出1280日元、无720价；另有帖称日区学生价须过SheerID认证。短链目标未确认（X 403未读原帖）。与在册id1001（日区学生优惠720）路径不同：本条称不用日区学生认证。",
-      "score": 68,
-      "title": "Google One Pro 日区720日元/月：非日区学生号+日区支付资料实测（单例，普遍适用未证实）",
-      "url": "https://x.com/0xjackkk/status/2127289669453017105",
-      "value": "720日元/月约30元拿下Google AI Pro（学生价）；单例实测，非日区学生号+日区支付资料；有反例仅刷出1280日元"
-    },
-    {
-      "author": "Lovislexus",
-      "category": "云服务器",
-      "expiry_date": null,
-      "id": 1299,
-      "notes": "68分：原理有官方依据。Oracle官方文档支持不重建实例直接改机型（Changing the Shape of an Instance）；Always Free资源页写明A1每月免费首1500 OCPU小时和9000 GB小时，相当于2 OCPU+12GB内存，即2C12G正是免费额度上限，从小机扩容到该规格在额度内可行。帖子具体脚本/步骤未证实（X 403未读全文），就已见内容看属占位/扩容技巧分享。",
-      "score": 68,
+      "id": 1300,
       "title": "甲骨文免费A1抢不到2C12G：从1C1G开小机再扩容（原理有官方依据，具体脚本未证实）",
       "url": "https://x.com/Lovislexus/status/2127286460416229578",
-      "value": "先开1C1G小机占位，再扩容到免费上限2C12G；具体脚本未证实"
+      "author": "Lovislexus",
+      "category": "云服务器",
+      "score": 68,
+      "expiry_date": null,
+      "value": "先开1C1G小机占位，再扩容到免费上限2C12G；具体脚本未证实",
+      "notes": "68分：原理有官方依据。Oracle官方文档支持不重建实例直接改机型（Changing the Shape of an Instance）；Always Free资源页写明A1每月免费首1500 OCPU小时和9000 GB小时，相当于2 OCPU+12GB内存，即2C12G正是免费额度上限，从小机扩容到该规格在额度内可行。帖子具体脚本/步骤未证实（X 403未读全文），就已见内容看属占位/扩容技巧分享。"
+    },
+    {
+      "id": 1301,
+      "title": "Google One Pro 日区720日元/月：非日区学生号+日区支付资料实测（单例，普遍适用未证实）",
+      "url": "https://x.com/0xjackkk/status/2127289669453017105",
+      "author": "0xjackkk",
+      "category": "免费额度",
+      "score": 68,
+      "expiry_date": null,
+      "value": "720日元/月约30元拿下Google AI Pro（学生价）；单例实测，非日区学生号+日区支付资料；有反例仅刷出1280日元",
+      "notes": "68分：部分属实。linux.do帖3205988（nick10086，11-19）一人实测：payments.google.com加日本资料、删旧支付方式、绑卡后，one.google.com/ai订阅页刷出学生价720日元/月，截图有JPY720扣费记录；但“无需日区学生认证”未证实为普遍规律，反例：有用户学生认证通过后只刷出1280日元、无720价；另有帖称日区学生价须过SheerID认证。短链目标未确认（X 403未读原帖）。与在册id1001（日区学生优惠720）路径不同：本条称不用日区学生认证。"
     },
     {
       "id": 1,
@@ -12034,6 +12122,17 @@
       "expiry_date": null,
       "value": "免登录即用的生图模型（HF Space 免费档运行）；模型无输出过滤、18+、仅限非商业研究；官方 Playground 本次未打开",
       "notes": "67分：部分属实。HF 模型页属实（chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized，Qwen-Image-2.1 的 uncensored 量化社区微调，上月下载 636,548）；第三方 Space（avix111/qwen-image-2.1-uncensored-omni）实测可打开、免登录、直接出输入框，Running on ZERO；但“免费”二字在模型页/Space 页无明文，官方 Playground 本次 DNS 打不开未证实。来源：NodeSeek 论坛帖经 TG 白嫖福利推送转发。"
+    },
+    {
+      "id": 1304,
+      "title": "Wise大陆身份证开户：身份证注册拿香港本地收款账号",
+      "url": "https://x.com/OnlyJettTian/status/2127306636494864833",
+      "author": "OnlyJettTian",
+      "category": "金融卡券",
+      "score": 67,
+      "expiry_date": null,
+      "value": "身份证注册得香港本地账号（DBS），可接X创作者收益",
+      "notes": "67分（来源20/可验证22/价值14/时效5/风险6）。多方教程证实：2025年4月起大陆身份证+86手机号可开；身份证注册得香港本地收款账号（星展银行DBS），护照注册拿不到；需入金约170元人民币激活，港币账户或需星展二次风控；2025年旧闻。"
     },
     {
       "id": 583,
@@ -12727,6 +12826,17 @@
       "expiry_date": null,
       "value": "黑五码 YINNETBF26 5折、可续费同价，折后 $5/月",
       "notes": "64分。官网 yin-net.com 核实：德国双 ISP VPS 原价 $10/月（1核/1G/10GB硬盘/500Mbps/1000GB流量/1 IPv4双ISP），黑五 5 折码 YINNETBF26、可续费同价、每账号限用一次，折后正好 $5/月；但原帖性质为测评吐槽（作者称表现一般、很失望），具体测评数据未证实，NodeSeek 原帖被机器人墙拦截；码的截止时间未证实。"
+    },
+    {
+      "id": 1302,
+      "title": "支付宝阿宝：搜阿宝发口令领3+2元奶茶券",
+      "url": "https://x.com/yedabinbinah/status/2127322506906525967",
+      "author": "yedabinbinah",
+      "category": "其他",
+      "score": 64,
+      "expiry_date": null,
+      "value": "支付宝搜阿宝发“送我3元奶茶优惠券”得3+2元券",
+      "notes": "64分（来源20/可验证18/价值8/时效12/风险6）。多家线报站证实：支付宝APP搜阿宝发送口令得3+2元券，3元当日可用、2元次日可用；有线报站标注已过期、11-29仍有领取反馈，时效存疑；阿宝需内测资格。"
     },
     {
       "id": 122,
@@ -13590,5 +13700,5 @@
   "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
   "source": "X 羊毛自动化收集 + 人工审计",
   "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
-  "updated_at": "2026-11-30T16:50:11+08:00"
+  "updated_at": "2026-11-30T17:51:40+08:00"
 }
