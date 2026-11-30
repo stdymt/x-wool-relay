@@ -2,11 +2,11 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-11-30T18:43:36+08:00　|　条目数：1245　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-11-30T20:09:23+08:00　|　条目数：1252　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-11-30 18:40 轮）
+## 本轮新增（2026-11-30 19:40 轮）
 
-本轮无新增。
+本轮新增 7 条：id1312 DartNode开源赞助 75、id1313 DartNode RYZEN-3 $35/年 86、id1314 Alwaysdata 79、id1315 PixAI黑五 82、id1316 Framer黑五 84、id1317 Perch黑五 82、id1318 豆包工作入职礼 81。
 
 ## 全部条目（按分数从高到低）
 
@@ -192,6 +192,7 @@
 | 86 | Adobe Creative Cloud Pro 黑五首年57% off（美区$29.99/月，11-27截止） | OnlyJettTian | https://x.com/OnlyJettTian/status/2126284148935454799 |
 | 86 | OpenArt 黑五最高 40% off（年付，视频模型 Pro/Wonder 5 折） | KOF97AI | https://x.com/KOF97AI/status/2126355364052611532 |
 | 86 | SMTPDog黑五Lite $4：11000封/12个月/1000域名（截止11-30） | 白嫖福利推送 | https://t.me/baipiaofl/66669 |
+| 86 | DartNode黑五闪购RYZEN-3 $35/年：2核4G/100G，续费同价（仅20台） | fwqgo_com | https://x.com/fwqgo_com/status/2127358780153512135 |
 | 85 | ClipSeek：一句话搜无版权免费视频、照片、插画素材 | tantanyuli | https://x.com/tantanyuli/status/2119646663044157466 |
 | 85 | 开源 ccteam：把 Claude Code、Codex、Grok、Kimi 编成一队派活 | tantanyuli | https://x.com/tantanyuli/status/2119662014465532370 |
 | 85 | 阿里云ESA+腾讯EdgeOne免费CDN：永久免费套餐，1个免费站点 | Lovislexus | https://x.com/Lovislexus/status/2119745142727074087 |
@@ -290,6 +291,7 @@
 | 84 | Tavily 搜索 API：Researcher 每月 1,000 credits 免费（免绑卡） | KOF97AI | https://x.com/KOF97AI/status/2127220187275645203 |
 | 84 | CloudCone 洛杉矶 VPS $12.24/年（黑五，终身续费同价） | Lovislexus | https://x.com/Lovislexus/status/2127205975765795126 |
 | 84 | RackNerd 黑五入门款 $15.98/年（终身续费同价） | fwqgo_com | https://x.com/fwqgo_com/status/2127221076425916593 |
+| 84 | Framer黑五：年付Pro首年5折码BLACKFRIDAY26，送2000 Agent credits（至12-01） | KOF97AI | https://x.com/KOF97AI/status/2127351502864027725 |
 | 83 | Pulsar Money 11月返现提到4%：Pro用户前$3000消费全按4%返积分（到11月30日） | SecJack96 | https://x.com/SecJack96/status/2120889366524698761 |
 | 83 | Coarena 每天 $5 免费调 22 个模型：含 Opus 5.5、GPT-6.1 Sol、Gemini 4 Carbon，免绑卡 | lovethelife2333 | https://x.com/lovethelife2333/status/2121106000249827689 |
 | 83 | Oumi 免费送 $50 训练额度 + Vercel 免费 30B/501B 推理模型 | Ylj158852 | https://x.com/Ylj158852/status/2123265011111928188 |
@@ -428,6 +430,8 @@
 | 82 | 七牛云 Conatus 免费 API：实名每天 1 亿 Token（至 12 月 31 日） | NodeSeek官方频道 | https://t.me/nodeseekc/1045163 |
 | 82 | You.com搜索API：新账户$100免费额度（2万次搜索，免绑卡） | Lovislexus | https://x.com/Lovislexus/status/2127286410508185842 |
 | 82 | RakSmart大陆优化VIP VPS $1.99/月：2核2G/5G带宽/3T流量 | fwqgo_com | https://x.com/fwqgo_com/status/2127300372868043120 |
+| 82 | PixAI黑五：积分包赠额100%+，每日签到白领Tsubaki.3生成卡（至12-02） | KOF97AI | https://x.com/KOF97AI/status/2127355628238872593 |
+| 82 | Perch黑五4折买断$17.40：Mac菜单栏监控9个编程智能体（至12-01，限500单） | KOF97AI | https://x.com/KOF97AI/status/2127347394065129642 |
 | 81 | OpenFilm开源AI视频剪辑：把编程智能体变成视频智能体（MIT，8.6k Stars） | KOF97AI | https://x.com/KOF97AI/status/2123581474775658977 |
 | 81 | LunaRoute Pro免费试用7天：$99/月档，含GLM 5.3/DeepSeek 4.1 Flash（需绑卡，到期自动扣费） | yedabinbinah | https://x.com/yedabinbinah/status/2123685996328054919 |
 | 81 | figures4papers：给 Codex/Claude Code/Cursor 的论文绘图 Skill（12.3k Star，CC BY-NC 仅限非商业） | tantanyuli | https://x.com/tantanyuli/status/2123791474378551637 |
@@ -454,6 +458,7 @@
 | 81 | CentrixNodes 黑五：VPS 七五折 $0.64/月起（码 BF75），年付套餐 $10/年起 | NodeSeek官方频道 | https://t.me/nodeseekc/1044045 |
 | 81 | UU远程免费版权益提升：不限分辨率30帧、可关闭显示器 | 白嫖福利推送 | https://t.me/baipiaofl/66890 |
 | 81 | RakSmart精品CN2 VPS $3.99/月：2核2G/50G/1T流量 | fwqgo_com | https://x.com/fwqgo_com/status/2127301346726744189 |
+| 81 | 豆包工作入职礼：发口令领1000额度（至12-13），邀新用户双方各得瑞幸券 | Lniosytest | https://x.com/Lniosytest/status/2127360353193607384 |
 | 80 | 讯飞Loomy免费领积分：每日登录送5000，邀请码再领10000 | yedabinbinah | https://x.com/yedabinbinah/status/2119807386294817083 |
 | 80 | 开源 Seedance 2.0 Skill OS：把视频生成拉到影视工作流 | tantanyuli | https://x.com/tantanyuli/status/2119819301171417233 |
 | 80 | 开源 Short-Video-Factory：AI 批量自动混剪短视频 | tantanyuli | https://x.com/tantanyuli/status/2119825340574949759 |
@@ -555,6 +560,7 @@
 | 79 | C-Servers 黑五 FullVPS-1024 Essential：$9.09/年（1核1G/30GB NVMe/独享IPv4，阿姆斯特丹，码 LET35） | NodeSeek官方频道 | https://t.me/nodeseekc/1043865 |
 | 79 | OpenMotion：Claude Motion / 剪映开源平替，参考视频转可编辑动效（Apache 2.0，17,588 star） | Ylj158852 | https://x.com/Ylj158852/status/2127197011439190298 |
 | 79 | SpartanHost 闪购：2核 Ryzen 7950X/2GB/25GB NVMe $30/年（德州，限量8台，码 bf2026flash-63EQNA2WPE） | NodeSeek官方频道 | https://t.me/nodeseekc/1044062 |
+| 79 | Alwaysdata终身免费托管：1/4核256MB/1GB SSD，注册须验证信用卡 | Lovislexus | https://x.com/Lovislexus/status/2127350332292489498 |
 | 78 | Upstash Box 免费层：每月 5 小时 AI Agent 云端电脑，内置 Claude Code（免绑卡） | lovethelife2333 | https://x.com/lovethelife2333/status/2121106000249827689 |
 | 78 | Kolet 免费1GB eSIM：新用户免费试用2天，大陆可用（多地区） | 白嫖福利推送 | https://t.me/baipiaofl/64616 |
 | 78 | Nomad 免费 1GB eSIM 试用：新用户 3 天，76–80 个目的地，免绑卡 | 白嫖福利推送 | https://t.me/baipiaofl/65065 |
@@ -790,6 +796,7 @@
 | 75 | 工行羊毛-JD：京东1元购19元省钱卡（限工行信用卡，至12-31） | 白嫖福利推送 | https://t.me/baipiaofl/66865 |
 | 75 | 法国个人税务识别号免费办：官网下表4步搞定 | OnlyJettTian | https://x.com/OnlyJettTian/status/2127324252814864790 |
 | 75 | bunq德国开户：Elite免费试用30天，送8GB全球eSIM流量 | SecJack96 | https://x.com/SecJack96/status/2127326743891784006 |
+| 75 | DartNode开源赞助：GitHub仓库1000+星申免费VPS（须审核） | 404jsh | https://x.com/404jsh/status/2127359729362145373 |
 | 74 | 10个免费工具凑一套AI工作室 | Lovislexus | https://x.com/Lovislexus/status/2119610928572350576 |
 | 74 | RackNerd 年付 $21.99：1核1G/20G SSD/每月3TB 流量 KVM（续费同价） | Lovislexus | https://x.com/Lovislexus/status/2120371448170881199 |
 | 74 | VPS.Taxi 新加坡 ISP VPS：1核1G/4TB 年付$40（续费同价） | fwqgo_com | https://x.com/fwqgo_com/status/2120709533999968354 |
