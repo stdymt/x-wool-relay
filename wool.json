@@ -1,5 +1,5 @@
 {
-  "count": 1245,
+  "count": 1252,
   "items": [
     {
       "id": 651,
@@ -1982,6 +1982,17 @@
       "notes": "86分（来源25/可验证25/价值15/时效12/风险9）。属实：商家SMTPDog（LET黑五首发，运营方TokenOpen Inc），Lite套餐$4（原价$4.99，码LETBF20八折），10,000+1,000奖励=11,000封，1,000个域名，12个月有效，SMTP+REST API，支持SPF/DKIM/DMARC，每日500封/每小时200封，截止2026-11-30 23:59 EST；$4约合28元人民币。来源：https://smtp.dog、https://zhujitips.com/15158。85+二审由本次核实重开官网完成。"
     },
     {
+      "id": 1313,
+      "title": "DartNode黑五闪购RYZEN-3 $35/年：2核4G/100G，续费同价（仅20台）",
+      "url": "https://x.com/fwqgo_com/status/2127358780153512135",
+      "author": "fwqgo_com",
+      "category": "云服务器",
+      "score": 86,
+      "expiry_date": "2026-11-30",
+      "value": "20:00开抢，60分钟或售罄为止；二审20:08剩9-10/20台；续费同价",
+      "notes": "86分（来源22/可验证24/价值17/时效15/风险8）。属实，20:00当场验证+20:07二审复核无变化：官网黑五页dartnode.com/landing/black-friday准时上架Flash Drop RYZEN-3（2 vCPU/4GB/100GB）$35/年，仅20台不补货，60分钟或售罄为止，续费同价（详情弹窗与FAQ均证实）；二审20:07-20:08：仍在售，卡片显示10 left、详情弹窗9 of 20 left，窗口约剩53分钟。注意：存储只写“100GB storage”未明确NVMe，只写1Gbps端口未写不限流量。"
+    },
+    {
       "id": 22,
       "title": "ClipSeek：一句话搜无版权免费视频、照片、插画素材",
       "url": "https://x.com/tantanyuli/status/2119646663044157466",
@@ -3058,6 +3069,17 @@
       "expiry_date": "2026-11-30",
       "value": "1核1GB/20GB SSD/3TB月流量/1Gbps/独立IPv4，终身续费同价",
       "notes": "84分：官网黑五页证实 $15.98/年在售，FAQ 写明终身价续费同价；核实 12:05 时页面倒计时仅剩约 11 分钟，活动临近结束，须尽快。"
+    },
+    {
+      "id": 1316,
+      "title": "Framer黑五：年付Pro首年5折码BLACKFRIDAY26，送2000 Agent credits（至12-01）",
+      "url": "https://x.com/KOF97AI/status/2127351502864027725",
+      "author": "KOF97AI",
+      "category": "订阅优惠",
+      "score": 84,
+      "expiry_date": "2026-12-01",
+      "value": "年付Pro首年5折；送2000 Agent credits；仅新购年付Pro，老用户/月付踩空",
+      "notes": "84分（来源22/可验证25/价值15/时效14/风险8）。属实：Framer官网活动页framer.com/black-friday：年付Pro首年5折，码BLACKFRIDAY26；每次符合条件的Pro购买自动加赠2000 Agent credits（12个月内使用）；另有Framer Store全场7折。FAQ：活动截至2026-12-01 09:00 CET，核查时剩余约21小时，“只剩最后一天多”略夸大。仅新购年付Pro，老用户/月付踩空。"
     },
     {
       "id": 191,
@@ -4578,6 +4600,28 @@
       "notes": "82分（来源22/可验证24/价值16/时效13/风险7）。独立浏览器读官网配置器证实：SV-VPS 2核2G/50G HDD/大陆优化VIP/5G带宽/3T流量，月付$1.99（原价$8.41），续费$1.99；黑五最后一天。"
     },
     {
+      "id": 1315,
+      "title": "PixAI黑五：积分包赠额100%+，每日签到白领Tsubaki.3生成卡（至12-02）",
+      "url": "https://x.com/KOF97AI/status/2127355628238872593",
+      "author": "KOF97AI",
+      "category": "免费额度",
+      "score": 82,
+      "expiry_date": "2026-12-02",
+      "value": "积分包赠额100%+；每日签到领Tsubaki.3生成卡",
+      "notes": "82分（来源22/可验证25/价值14/时效13/风险8）。属实：PR TIMES官方新闻稿（Metanomaly，2026-11-25 12:53发布）+PixAI官网公告一致：11-25 12:00至12-02 12:00，积分包赠额提至100%以上（买越多赠率越高、购买次数不限），期间在“クレジット”页每日签到免费领1枚Tsubaki.3生成卡。"
+    },
+    {
+      "id": 1317,
+      "title": "Perch黑五4折买断$17.40：Mac菜单栏监控9个编程智能体（至12-01，限500单）",
+      "url": "https://x.com/KOF97AI/status/2127347394065129642",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 82,
+      "expiry_date": "2026-12-01",
+      "value": "$17.40买断终身授权；码BLACKFRIDAY2026；仅前500单；macOS 14+",
+      "notes": "82分（来源22/可验证25/价值14/时效13/风险8）。属实：官网perch.run/black-friday：40% off，$17.40（原价$29），码BLACKFRIDAY2026，2026-11-02至12-01，仅限前500单，一次性买断终身授权，macOS 14+；9个编程智能体与情报一致（Claude Code、Codex、Cursor、Devin、OpenCode、Amp、Antigravity、Droid、Muse Code）。注意域名是perch.run，不要与Perch AI混淆。"
+    },
+    {
       "id": 527,
       "title": "OpenFilm开源AI视频剪辑：把编程智能体变成视频智能体（MIT，8.6k Stars）",
       "url": "https://x.com/KOF97AI/status/2123581474775658977",
@@ -4862,6 +4906,17 @@
       "expiry_date": "2026-11-30",
       "value": "月付$3.99续费同价，精品CN2",
       "notes": "81分（来源22/可验证24/价值15/时效13/风险7）。独立浏览器读官网配置器证实：SV-VPS 2核2G/50G HDD/精品CN2/1T流量，月付$3.99（原价$12.99），续费$3.99；黑五最后一天。"
+    },
+    {
+      "id": 1318,
+      "title": "豆包工作入职礼：发口令领1000额度（至12-13），邀新用户双方各得瑞幸券",
+      "url": "https://x.com/Lniosytest/status/2127360353193607384",
+      "author": "Lniosytest",
+      "category": "免费额度",
+      "score": 81,
+      "expiry_date": "2026-12-13",
+      "value": "口令「瑞幸豆包工作入职礼」；1000豆包工作额度；瑞幸券15万杯先到先得",
+      "notes": "81分（来源22/可验证24/价值14/时效13/风险8）。属实：豆包官方活动页存在（doubao.com/pc/luckin-campaign，标题“豆包工作入职礼”），多家独立来源一致印证细则：11-30至12-13，豆包客户端对话里发口令领1000豆包工作额度，每账号限领一次；邀豆包电脑版新用户（下载登录并完成一次体验/工作模式对话）双方各得1张瑞幸咖啡券（21元代金券，15万杯先到先得，或已无库存）。额度仅用于豆包工作产品。"
     },
     {
       "id": 30,
@@ -5973,6 +6028,17 @@
       "expiry_date": null,
       "value": "$30/年闪购，2核7950X/2G/25GB NVMe/3TB@10Gbps，限量8台",
       "notes": "79分（来源24/可验证21/价值15/时效13/风险6）。属实：NodeSeek原帖（2026-11-30 09:01）全文证实：2 vCPU Ryzen 7950X、2GB RAM、25GB NVMe、3TB@10Gbps、1 IPv4 + /48 IPv6、1Tbps+ CosmicGuard DDoS、德州、限量8台、码bf2026flash-63EQNA2WPE、$30/年，下单链接billing.spartanhost.net/cart.php?a=add&pid=494。限制：续费价未写（闪购价是否续费同价未知）；X原帖未读到，以NodeSeek原帖为准。"
+    },
+    {
+      "id": 1314,
+      "title": "Alwaysdata终身免费托管：1/4核256MB/1GB SSD，注册须验证信用卡",
+      "url": "https://x.com/Lovislexus/status/2127350332292489498",
+      "author": "Lovislexus",
+      "category": "云服务器",
+      "score": 79,
+      "expiry_date": null,
+      "value": "Free档€0终身；注册须验证信用卡（不扣款）；个人用途",
+      "notes": "79分（来源22/可验证22/价值15/时效14/风险6）。部分属实：官网Free档配置属实（1/4 CPU/256MB内存/1GB SSD/3天备份、终身€0、SSH全环境提供、支持PHP/Python/Java/Node.js/Ruby）；但“免绑卡”不实——注册页明确须验证信用卡（不扣款）。个人用途。"
     },
     {
       "id": 215,
@@ -8558,6 +8624,17 @@
       "expiry_date": null,
       "value": "30天免费Elite，到期自动扣费须取消",
       "notes": "75分（来源20/可验证23/价值15/时效12/风险5）。bunq官网证实：Elite €18.99/月含8GB全球eSIM数据，30天免费试用；须护照+自拍验证开户，试用结束自动扣费须取消；eSIM在内地为香港机房IP。"
+    },
+    {
+      "id": 1312,
+      "title": "DartNode开源赞助：GitHub仓库1000+星申免费VPS（须审核）",
+      "url": "https://x.com/404jsh/status/2127359729362145373",
+      "author": "404jsh",
+      "category": "云服务器",
+      "score": 75,
+      "expiry_date": null,
+      "value": "公开仓库1000+星、项目≥90天、README加logo回链；审核通过得免费VPS",
+      "notes": "75分（来源22/可验证20/价值15/时效12/风险6）。部分属实：服务商是DartNode，官网专页dartnode.com/open-source：公开GitHub仓库1000+ star、项目至少90天、非fork/归档、README加DartNode logo并回链，申请审核通过得免费VPS（无带宽上限，已有1222+项目）；但“永久免费真KVM、独立IPv4+IPv6、SSH”在官方页未见表述，“永久”无法证实。"
     },
     {
       "id": 15,
@@ -13700,5 +13777,5 @@
   "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
   "source": "X 羊毛自动化收集 + 人工审计",
   "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
-  "updated_at": "2026-11-30T18:43:36+08:00"
+  "updated_at": "2026-11-30T20:09:23+08:00"
 }
