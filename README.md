@@ -2,20 +2,11 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-11-30T17:51:40+08:00　|　条目数：1245　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-11-30T18:43:36+08:00　|　条目数：1245　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-11-30 17:40 轮）
+## 本轮新增（2026-11-30 18:40 轮）
 
-- 85分 ⭐值得马上看 SmartHost Ryzen 9900X VPS $15.95/年：1核1G/25GB GEN4，码BF2026-VCXV终身价（NodeSeek官方频道）https://t.me/nodeseekc/1045474
-- 82分 RakSmart大陆优化VIP VPS $1.99/月：2核2G/5G带宽/3T流量（fwqgo_com）https://x.com/fwqgo_com/status/2127300372868043120
-- 81分 RakSmart精品CN2 VPS $3.99/月：2核2G/50G/1T流量（fwqgo_com）https://x.com/fwqgo_com/status/2127301346726744189
-- 80分 蚂蚁LingDT决策模型免费：OpenRouter $0调用，32K上下文（KOF97AI）https://x.com/KOF97AI/status/2127311149326876877
-- 80分 NETfront香港VPS $28/年：1核1G/1TB流量，码LET2026BFFLASH循环折（fwqgo_com）https://x.com/fwqgo_com/status/2127310436676833338
-- 80分 RakSmart硅谷精品CN2 VPS $49.90/年：2核4G/50G NVMe/1T流量（fwqgo_com）https://x.com/fwqgo_com/status/2127305242861764811
-- 75分 法国个人税务识别号免费办：官网下表4步搞定（OnlyJettTian）https://x.com/OnlyJettTian/status/2127324252814864790
-- 75分 bunq德国开户：Elite免费试用30天，送8GB全球eSIM流量（SecJack96）https://x.com/SecJack96/status/2127326743891784006
-- 67分 Wise大陆身份证开户：身份证注册拿香港本地收款账号（OnlyJettTian）https://x.com/OnlyJettTian/status/2127306636494864833
-- 64分 支付宝阿宝：搜阿宝发口令领3+2元奶茶券（yedabinbinah）https://x.com/yedabinbinah/status/2127322506906525967
+本轮无新增。
 
 ## 全部条目（按分数从高到低）
 
@@ -140,7 +131,7 @@
 | 88 | RackNerd 黑五 2.5GB KVM VPS $27.98/年终身续费 | fwqgo_com | https://x.com/fwqgo_com/status/2125903287987970093 |
 | 88 | 华硕笔记本送Google AI Pro免费3个月（指定型号，兑换截止2027-09-10） | Lovislexus | https://x.com/Lovislexus/status/2126591933711810959 |
 | 87 | Articul8 Bivia 免费领 10 亿 Token：前 10000 名，免绑卡 | yedabinbinah | https://x.com/yedabinbinah/status/2119047941101109491 |
-| 87 | Free-Hosting.org 免费虚拟主机：长期免费，3 个账户/5GB 空间/不限流量（免绑卡） |  | https://t.me/baipiaofl/64261 |
+| 87 | Free-Hosting.org 免费虚拟主机：长期免费，3 个账户/5GB 空间/不限流量（免绑卡） | None | https://t.me/baipiaofl/64261 |
 | 87 | AssemblyAI 新账号送 $50 免费额度：语音转写约 185 小时，不过期、免绑卡 | lovethelife2333 | https://x.com/lovethelife2333/status/2120377899224121773 |
 | 87 | Firefox 内置免费 VPN 限时无限流量：11 月 10 日–2027 年 1 月 31 日（Mozilla 官方博客） | Javary324 | https://x.com/Javary324/status/2120480200823820797 |
 | 87 | URnetwork 免费领每天 30GB 住宅 IP：多国出口、不绑卡 | Lovislexus | https://x.com/Lovislexus/status/2120652793786794405 |
@@ -977,7 +968,7 @@
 | 70 | 开源 PerkRadar：本地运行的羊毛线索聚合器，每 2 小时自动整理免费领取与限时优惠 | 白嫖福利推送 | https://t.me/baipiaofl/64190 |
 | 70 | 学生认证福利汇总：Azure $100、GlaDOS 每月100G、GitHub学生包3域名、JetBrains全家桶免费 | Lovislexus | https://x.com/Lovislexus/status/2119950665992560767 |
 | 70 | Zero Breach Toolkit：免费开源间谍软件自查工具（查 Pegasus 等痕迹） | lovethelife2333 | https://x.com/lovethelife2333/status/2120000265768337416 |
-| 70 | 腾讯云 11.11 秒杀：11 月 11 日 10 点开抢，每整点 1 场共 13 场（官方活动截图已确认） |  | https://x.com/yedabinbinah/status/2120067652353941696 |
+| 70 | 腾讯云 11.11 秒杀：11 月 11 日 10 点开抢，每整点 1 场共 13 场（官方活动截图已确认） | None | https://x.com/yedabinbinah/status/2120067652353941696 |
 | 70 | vbskycn/iptv：开源免费直播源，每 6 小时自动检测更新（TXT/M3U） | tantanyuli | https://x.com/tantanyuli/status/2120148973138886906 |
 | 70 | Nexo Card 双模式万事达卡：最高 2% 返现（仅欧洲，需 $5000 以上持仓） | Javary324 | https://x.com/Javary324/status/2120409730543915252 |
 | 70 | 韩国 AI 助手 Pickle 免费：注册送 1 张重置卡，邀好友双方各得 1 张（+86 号码不支持） | 白嫖福利推送 | https://t.me/baipiaofl/64562 |
