@@ -1,5 +1,5 @@
 {
-  "count": 1252,
+  "count": 1256,
   "items": [
     {
       "id": 651,
@@ -2563,6 +2563,17 @@
       "expiry_date": "2026-12-15",
       "value": "9900X新平台，终身价，评论订单号送额外vCPU",
       "notes": "85分（来源24/可验证24/价值16/时效13/风险8）。LET官方帖证实：Ryzen 9900X KVM NVMe VPS，1核/1GB DDR5/25GB GEN4 NVMe/2TB/1Gbps，$15.95/年或$2.50/月，码BF2026-VCXV，终身价；至12-15 23:59 PST；已二审重开LET帖复核无变化；与已收id1266 $10.95/年不同档。"
+    },
+    {
+      "id": 1321,
+      "title": "Anthropic招募Claude社区大使：每月免费API额度+活动经费（全球、滚动申请）",
+      "url": "https://x.com/0xjackkk/status/2127390323571834921",
+      "author": "0xjackkk",
+      "category": "免费额度",
+      "score": 85,
+      "expiry_date": null,
+      "value": "每月API额度+活动经费+新功能内测，免费申请；须社区经历、每季度1次贡献",
+      "notes": "85分（来源25/可验证25/价值15/时效15/风险5）。属实：官网claude.com/community/ambassadors核实（搜索+二审重读官网页，关键事实无变化）：全球招募、免费申请、每月API额度、活动经费、新功能内测、私密社区；须有社区带领经历与Claude实战经验、每季度至少1次贡献（工作坊/黑客松/Build Day）；滚动申请、无直接报酬。额度金额官网未写明，入选须审核。"
     },
     {
       "id": 113,
@@ -8923,6 +8934,17 @@
       "notes": "74分（来源22/可验证18/价值16/时效12/风险6）。部分属实：GitHub 仓库 Alishahryar1/free-claude-code 真实存在，Star 74.0k、Fork 11.5k，最新版 v6.19.58（2026-11-27），README 称 61 家服务商、1.3B+ 免费 token/月，服务商目录含 DeepSeek、Kimi API、Kimi Code 及 ZenMux/TokenRouter/NaraRoute 等 -free 模型；但帖子两处夸大：星标称“已突破 68 万”实为 7.4 万，服务商称“约 49 家免费”实为 61 家（含付费/订阅/本地）；每月约 13 亿免费 token 为项目方汇总宣称，未独立验证；免费额度与上限由各服务商控制、可能变化。来源：https://github.com/Alishahryar1/free-claude-code"
     },
     {
+      "id": 1322,
+      "title": "OpenUncensored GLM-5.3 Flash无审查API：$0.11/$0.45每百万Token，1M上下文",
+      "url": "https://x.com/BlockInsight214/status/2127367789774291126",
+      "author": "BlockInsight214",
+      "category": "免费额度",
+      "score": 74,
+      "expiry_date": null,
+      "value": "$0.11/$0.45每百万Token，1M上下文，预付$3起、无需账号",
+      "notes": "74分（来源20/可验证25/价值10/时效12/风险7）。属实：OpenUncensored官网价格页+多方核实：GLM-5.3 Flash Uncensored（320B总参/18B激活、1M上下文）在34个无审查模型中排第2（79.1分、非拒答率94.4%），$0.11输入/$0.045缓存/$0.45输出每百万Token；预付$3起、无需账号，OpenAI兼容接口api.openuncensored.com/v1。付费API非免费额度，按量计费。"
+    },
+    {
       "id": 27,
       "title": "Simular Box 免费云电脑：一次性 $5 额度（约 5000 credits，90 天有效），每日免费已结束",
       "url": "https://x.com/Lovislexus/status/2119725396023545953",
@@ -9350,6 +9372,17 @@
       "expiry_date": null,
       "value": "0月租、一次性4.99欧、送5欧话费、eSIM免费；接收短信免费未在官网明确",
       "notes": "73分：部分属实。O2官网证实0月租、4.99欧一次性开卡费、送5欧话费、eSIM免费、无合约；“接收短信免费”、护照能否办理未在该页明确，仅写开通需实名认证。"
+    },
+    {
+      "id": 1319,
+      "title": "Dotdotnetworks洛杉矶CN2 GIA VPS $29.9/年：2核1G/20G NVMe/500G流量，续费同价",
+      "url": "https://x.com/fwqgo_com/status/2127389945673429353",
+      "author": "fwqgo_com",
+      "category": "云服务器",
+      "score": 73,
+      "expiry_date": null,
+      "value": "$29.9/年，CN2 GIA线路，续费同价",
+      "notes": "73分（来源20/可验证20/价值12/时效13/风险8）。部分属实：Bing索引摘要与帖子逐字吻合；主机镇（2026-11-14）与gwvpsceping两家独立评测交叉证实：洛杉矶CN2 GIA限流量系列2C1G500GCN2，2核1G/20G NVMe/50Mbps/500G流量，年付$29.90、续费$29.90，全系AMD EPYC，电信CN2 GIA/移动CMIN2/联通4837；官网被Cloudflare拦截未直接核对。与id1018不同产品（id1018为月付8折6核4G $12.72/月）。"
     },
     {
       "id": 12,
@@ -11750,6 +11783,17 @@
       "notes": "68分：部分属实。linux.do帖3205988（nick10086，11-19）一人实测：payments.google.com加日本资料、删旧支付方式、绑卡后，one.google.com/ai订阅页刷出学生价720日元/月，截图有JPY720扣费记录；但“无需日区学生认证”未证实为普遍规律，反例：有用户学生认证通过后只刷出1280日元、无720价；另有帖称日区学生价须过SheerID认证。短链目标未确认（X 403未读原帖）。与在册id1001（日区学生优惠720）路径不同：本条称不用日区学生认证。"
     },
     {
+      "id": 1320,
+      "title": "SpaceXAI 146个Grok Bot模板免费放出（另有700+社区模板）",
+      "url": "https://x.com/tantanyuli/status/2127392453053260183",
+      "author": "tantanyuli",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "146个官方模板+700+社区模板免费；需Grok Bot付费订阅才能跑",
+      "notes": "68分（来源20/可验证20/价值10/时效10/风险8）。部分属实：Grok Bot模板免费属实，社区目录grokbottemplates.dev证实11045个公开模板、从不收费；“SpaceXAI官方146个模板”与“原价$29,200”未在官方页证实，系营销算法。注意：模板本身免费，但跑起来需Grok Bot付费订阅（约$30/月），无订阅用不上。"
+    },
+    {
       "id": 1,
       "title": "Muse 注册门槛放宽？邮箱注册，部分用户免绑卡",
       "url": "https://x.com/Lovislexus/status/2119475670468415544",
@@ -13774,8 +13818,8 @@
       "notes": "50分（来源20/可验证20/价值5/时效0/风险5；2026-11-16 晨报复核降分）。多家来源（dev.to、agentstacklist、hashnode、medium）引述 Google Cloud 官方文档原文证实：自 2026 年 11 月 16 日起，新注册免费试用或升级为付费账号的 $300 迎新赠金将不再抵扣 Gemini platform（Vertex AI）服务；关键在“注册+升级”都要在 11 月 16 日前完成——11 月 16 日前注册、但之后才点升级付费的，同样失去抵扣资格；升级不扣掉赠金，$300 仍保留 90 天有效期、优先抵扣。注意：①AI Studio 里的 Gemini API 本来就不在 $300 覆盖内（2026 年 3 月起排除），只走 Vertex AI 这条路；②仅限从未付费的新用户；③试用期不能加 GPU、用 Marketplace、提配额；④本轮未直接打开 Google Cloud 官方免费条款页原文，以上引述以官方页为准。原帖：x.com/KOF97AI/status/2121627082858106965。复核更新 2026-11-16：截止日已到，Vertex AI 抵扣已停止，$300 本身仍可抵其他 GCP 服务 90 天，本条改为信息记录。"
     }
   ],
-  "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
-  "source": "X 羊毛自动化收集 + 人工审计",
-  "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
-  "updated_at": "2026-11-30T20:44:46+08:00"
+  "scoring": "满分 100：来源 30 / 可验证 25 / 价值 20 / 时效 15 / 风险 10；60 分以上入册",
+  "source": "X 羊毛收集册（st12 twikit 扫描，本侧审计打分）",
+  "sync": "单向同步：本侧推送，另一侧只读；每小时审计一轮后更新，85 分以上立即推送",
+  "updated_at": "2026-11-30T22:09:06+08:00"
 }
