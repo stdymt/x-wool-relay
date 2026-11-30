@@ -2,11 +2,22 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-11-30 10:46:20 +08:00　|　条目数：1207　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-11-30 12:12:43 +08:00　|　条目数：1219　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-11-30 10:40 轮）
+## 本轮新增（2026-11-30 11:40 轮）
 
-- 75分 | 工行羊毛-JD：京东1元购19元省钱卡（限工行信用卡，至12-31） | 白嫖福利推送 | https://t.me/baipiaofl/66865
+- 84分 | RackNerd 黑五入门款 $15.98/年（终身续费同价） | fwqgo_com | https://x.com/fwqgo_com/status/2127221076425916593
+- 84分 | CloudCone 洛杉矶 VPS $12.24/年（黑五，终身续费同价） | Lovislexus | https://x.com/Lovislexus/status/2127205975765795126
+- 84分 | Tavily 搜索 API：Researcher 每月 1,000 credits 免费（免绑卡） | KOF97AI | https://x.com/KOF97AI/status/2127220187275645203
+- 84分 | Exa 搜索 API：Starter 每月 $10 免费额度（免绑卡） | KOF97AI | https://x.com/KOF97AI/status/2127224416694341774
+- 84分 | Daytona 注册送 $200 免费算力（免绑卡） | Lovislexus | https://x.com/Lovislexus/status/2127213524652884199
+- 82分 | U 卡黑五合集：etherfi / Wirex / OKX 均 11-30 到期 | SecJack96 | https://x.com/SecJack96/status/2127206969027252613
+- 80分 | AI 工具福利合集：秒悟 Meoo / Rime / Infercom / Hanzo 免费档 | BlockInsight214 | https://x.com/BlockInsight214/status/2127207728913449456
+- 78分 | DediRock 黑五大内存 VPS $24.99/年起（码后 $21.24） | fwqgo_com | https://x.com/fwqgo_com/status/2127213189540741398
+- 78分 | Hyperbrowser 云端浏览器：Free 档 5,000 credits 免费 | KOF97AI | https://x.com/KOF97AI/status/2127216062286680147
+- 76分 | Extended 空投：30% TGE 全解锁，今晚 23:00 上线 | duola_eth | https://x.com/duola_eth/status/2127204256851890619
+- 76分 | DartNode 黑五闪购独服 $99/年（双路 E5-2680 v4） | fwqgo_com | https://x.com/fwqgo_com/status/2127233210337947649
+- 76分 | Awesome ChatGPT Prompts（prompts.chat）免费开源提示词库 | tantanyuli | https://x.com/tantanyuli/status/2127208238575751345
 
 ## 全部条目（按分数从高到低）
 
@@ -242,6 +253,11 @@
 | 85 | 阿里云ESA+腾讯EdgeOne免费CDN：永久免费套餐，1个免费站点 | Lovislexus | https://x.com/Lovislexus/status/2119745142727074087 |
 | 85 | 开源 ccteam：把 Claude Code、Codex、Grok、Kimi 编成一队派活 | tantanyuli | https://x.com/tantanyuli/status/2119662014465532370 |
 | 85 | ClipSeek：一句话搜无版权免费视频、照片、插画素材 | tantanyuli | https://x.com/tantanyuli/status/2119646663044157466 |
+| 84 | RackNerd 黑五入门款 $15.98/年（终身续费同价） | fwqgo_com | https://x.com/fwqgo_com/status/2127221076425916593 |
+| 84 | CloudCone 洛杉矶 VPS $12.24/年（黑五，终身续费同价） | Lovislexus | https://x.com/Lovislexus/status/2127205975765795126 |
+| 84 | Tavily 搜索 API：Researcher 每月 1,000 credits 免费（免绑卡） | KOF97AI | https://x.com/KOF97AI/status/2127220187275645203 |
+| 84 | Exa 搜索 API：Starter 每月 $10 免费额度（免绑卡） | KOF97AI | https://x.com/KOF97AI/status/2127224416694341774 |
+| 84 | Daytona 注册送 $200 免费算力（免绑卡） | Lovislexus | https://x.com/Lovislexus/status/2127213524652884199 |
 | 84 | DeepAI Code：28 个 AI 编程模型免费，每天 250 积分（含 Claude Opus 5.5） | Lovislexus | https://x.com/Lovislexus/status/2127164450214182963 |
 | 84 | DartNode黑五独服休斯顿：双路E5-2650 v4/16G/256G SSD $47/月，续费同价 | fwqgo_com | https://x.com/fwqgo_com/status/2127079426420793554 |
 | 84 | DartNode 休斯顿 Ryzen VPS $12/年预售（1核1G/10GB，续费同价，剩 120 台） | NodeSeek官方频道 | https://t.me/nodeseekc/1043725 |
@@ -313,6 +329,7 @@
 | 83 | Oumi 免费送 $50 训练额度 + Vercel 免费 30B/501B 推理模型 | Ylj158852 | https://x.com/Ylj158852/status/2123265011111928188 |
 | 83 | Coarena 每天 $5 免费调 22 个模型：含 Opus 5.5、GPT-6.1 Sol、Gemini 4 Carbon，免绑卡 | lovethelife2333 | https://x.com/lovethelife2333/status/2121106000249827689 |
 | 83 | Pulsar Money 11月返现提到4%：Pro用户前$3000消费全按4%返积分（到11月30日） | SecJack96 | https://x.com/SecJack96/status/2120889366524698761 |
+| 82 | U 卡黑五合集：etherfi / Wirex / OKX 均 11-30 到期 | SecJack96 | https://x.com/SecJack96/status/2127206969027252613 |
 | 82 | NotebookLM API 与 MCP 服务器向个人用户开放（Public Preview，60 RPM） | 0xjackkk | https://x.com/0xjackkk/status/2127056696845754690 |
 | 82 | 千问 Go 代打电话全面免费开放（11-25 起，须授权、可定时外呼） | OnlyJettTian | https://x.com/OnlyJettTian/status/2126980739816173605 |
 | 82 | OpenDesign GO 黑五：年付享 MAGI-2 7天不限量，Go $7/月起（至12-04） | KOF97AI | https://x.com/KOF97AI/status/2126915454698741784 |
@@ -439,6 +456,7 @@
 | 81 | figures4papers：给 Codex/Claude Code/Cursor 的论文绘图 Skill（12.3k Star，CC BY-NC 仅限非商业） | tantanyuli | https://x.com/tantanyuli/status/2123791474378551637 |
 | 81 | LunaRoute Pro免费试用7天：$99/月档，含GLM 5.3/DeepSeek 4.1 Flash（需绑卡，到期自动扣费） | yedabinbinah | https://x.com/yedabinbinah/status/2123685996328054919 |
 | 81 | OpenFilm开源AI视频剪辑：把编程智能体变成视频智能体（MIT，8.6k Stars） | KOF97AI | https://x.com/KOF97AI/status/2123581474775658977 |
+| 80 | AI 工具福利合集：秒悟 Meoo / Rime / Infercom / Hanzo 免费档 | BlockInsight214 | https://x.com/BlockInsight214/status/2127207728913449456 |
 | 80 | SmartHost 黑五闪促：KVM NVMe VPS $10.95/年（1核1G/10GB/1TB，45%折，码 BF2026-LLRF，终身价） | NodeSeek官方频道 | https://t.me/nodeseekc/1044140 |
 | 80 | Vercel X 加速营：40 支 AI 创始人团队，900 万美元以上额度（截止北京时间 11-30 15:59） | Lniosytest | https://x.com/Lniosytest/status/2127042143709761632 |
 | 80 | You.com 搜索 API：注册送 $10、验证再得 $90，合计 $100 免费额度（30天有效） | BlockInsight214 | https://x.com/BlockInsight214/status/2127003076523614401 |
@@ -534,6 +552,8 @@
 | 79 | HeyGen Voice Turbo 语音 API 免费到 11 月 30 日：$0/百万字符，免绑卡 | lovethelife2333 | https://x.com/lovethelife2333/status/2120743437561438572 |
 | 79 | 美团LongCat 2.5在OpenCode限时免费：每天100次，零数据保留 | Lniosytest | https://x.com/Lniosytest/status/2119805912919515271 |
 | 79 | Kaggle免费GPU双T4跑30B编程大模型 | Lovislexus | https://x.com/Lovislexus/status/2119595831036960924 |
+| 78 | DediRock 黑五大内存 VPS $24.99/年起（码后 $21.24） | fwqgo_com | https://x.com/fwqgo_com/status/2127213189540741398 |
+| 78 | Hyperbrowser 云端浏览器：Free 档 5,000 credits 免费 | KOF97AI | https://x.com/KOF97AI/status/2127216062286680147 |
 | 78 | DeepSeek V4.1 Flash 免费 API 6 家合集（freedeepseek.surge.sh） | Lovislexus | https://x.com/Lovislexus/status/2126904810209518041 |
 | 78 | Krea 黑五：年付最高 70% off，Max Seedance 2.5 减 75%（倒计时约 11-29 23:59 结束） | KOF97AI | https://x.com/KOF97AI/status/2126691305246126178 |
 | 78 | Dedione洛杉矶KVM VPS $29.99/年（1核1G/10G NVMe/500G流量） | NodeSeek官方频道 | https://t.me/nodeseekc/1040804 |
@@ -684,6 +704,9 @@
 | 77 | 华为云小红书活动 200 元券有货了：6 个月国内/7 个月新加坡服务器 | yedabinbinah | https://x.com/yedabinbinah/status/2119575005327679850 |
 | 77 | 开源 Toonflow：两小时做一部 AI 短剧的工具 | tantanyuli | https://x.com/tantanyuli/status/2119493906794529019 |
 | 77 | 腾讯 LightVela 新用户首月免费：4500 AI 积分 | yedabinbinah | https://x.com/yedabinbinah/status/2119462302240121289 |
+| 76 | Extended 空投：30% TGE 全解锁，今晚 23:00 上线 | duola_eth | https://x.com/duola_eth/status/2127204256851890619 |
+| 76 | DartNode 黑五闪购独服 $99/年（双路 E5-2680 v4） | fwqgo_com | https://x.com/fwqgo_com/status/2127233210337947649 |
+| 76 | Awesome ChatGPT Prompts（prompts.chat）免费开源提示词库 | tantanyuli | https://x.com/tantanyuli/status/2127208238575751345 |
 | 76 | CentrixNodes 黑五：VPS 75% off 码 BF75，$0.64/月起、年付 $10 起（仅银行卡） | NodeSeek官方频道 | https://t.me/nodeseekc/1043235 |
 | 76 | DediRock 洛杉矶 Promo VPS $12.88/年（可工单申请 4TB+IPv6） | fwqgo_com | https://x.com/fwqgo_com/status/2126126107657433195 |
 | 76 | Visa卡免费领Travelgoogoo eSIM一年（1-2GB流量） | 白嫖福利推送 | https://t.me/baipiaofl/66463 |
