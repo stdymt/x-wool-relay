@@ -1,5 +1,5 @@
 {
-  "count": 1256,
+  "count": 1257,
   "items": [
     {
       "id": 651,
@@ -11233,6 +11233,17 @@
       "notes": "70分。属实：yihui-dev/awesome-opus5-5-videos公开免费，16.8k stars/1.8k forks，README称703条提示词、418条有原视频对照复刻、另精选100条，MIT协议，最近更新2026-10-12；另有中文整理仓库joeseesun/opus-video-prompts（54案例/18条完整提示词）。限制：提示词免费，但实测复刻需Claude订阅；原帖链接仓库未直接打开确认。"
     },
     {
+      "id": 1323,
+      "title": "MaynorAI文章同步扩展免费：30个平台一键进草稿箱（Chrome/Edge商店）",
+      "url": "https://t.me/baipiaofl/66955",
+      "author": "白嫖福利推送",
+      "category": "软件工具",
+      "score": 70,
+      "expiry_date": null,
+      "value": "免费扩展，30个平台同步到草稿箱；Chrome/Edge商店已上架",
+      "notes": "70分（来源20/可验证20/价值5/时效15/风险10）。属实：V2EX原帖全文可读，作者自述免费、已上架Chrome与Edge商店，附GitHub与产品页；支持30个平台同步到草稿箱（公众号/知乎/CSDN/B站/Medium/Dev.to等），默认只存草稿不直接发布，账号Cookie只存本机扩展、不上传。限制：仅Chrome/Edge；X长文需X付费订阅且只填内容不自动发。"
+    },
+    {
       "id": 148,
       "title": "Termini iOS 终端软件永久 Pro 限免：美区与国区 App Store 均为 0 元",
       "url": "https://t.me/baipiaofl/64394",
@@ -13821,5 +13832,5 @@
   "scoring": "满分 100：来源 30 / 可验证 25 / 价值 20 / 时效 15 / 风险 10；60 分以上入册",
   "source": "X 羊毛收集册（st12 twikit 扫描，本侧审计打分）",
   "sync": "单向同步：本侧推送，另一侧只读；每小时审计一轮后更新，85 分以上立即推送",
-  "updated_at": "2026-11-30T22:09:06+08:00"
+  "updated_at": "2026-11-30T22:53:35+08:00"
 }
