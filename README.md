@@ -2,11 +2,17 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-11-30 08:47:09 +08:00　|　条目数：1199　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-11-30T09:53:32+08:00　|　条目数：1206　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-11-30 08:40 轮）
+## 本轮新增（2026-11-30 09:40 轮）
 
-本轮无新增。
+- 81分 | CentrixNodes 黑五：VPS 七五折 $0.64/月起（码 BF75），年付套餐 $10/年起 | NodeSeek官方频道 | https://t.me/nodeseekc/1044045
+- 80分 | SmartHost 黑五闪促：KVM NVMe VPS $10.95/年（1核1G/10GB/1TB，45%折，码 BF2026-LLRF，终身价） | NodeSeek官方频道 | https://t.me/nodeseekc/1044140
+- 79分 | SpartanHost 闪购：2核 Ryzen 7950X/2GB/25GB NVMe $30/年（德州，限量8台，码 bf2026flash-63EQNA2WPE） | NodeSeek官方频道 | https://t.me/nodeseekc/1044062
+- 79分 | OpenMotion：Claude Motion / 剪映开源平替，参考视频转可编辑动效（Apache 2.0，17,588 star） | Ylj158852 | https://x.com/Ylj158852/status/2127197011439190298
+- 77分 | mobile-agent-testers：GitHub免费Runner上20个AI测试员并行跑iOS/Android模拟器（MIT，2,761 star） | KOF97AI | https://x.com/KOF97AI/status/2127202592476541203
+- 72分 | 100x-engineer-skill：前Cursor工程师的形式化验证编码Skill，开源免费（2,050 star） | KOF97AI | https://x.com/KOF97AI/status/2127198383307915743
+- 68分 | android2linux：旧安卓手机刷 postmarketOS/Ubuntu Touch 变 Linux 服务器（开源，263 star） | KOF97AI | https://x.com/KOF97AI/status/2127180511185641946
 
 ## 全部条目（按分数从高到低）
 
@@ -415,6 +421,7 @@
 | 82 | UnoRouter 新增 8 个免费端点（含 GPT 5.6 Luna），免绑卡 | BlockInsight214 | https://x.com/BlockInsight214/status/2119560092454699231 |
 | 82 | Kaggle 免费 2 张 T4 GPU（每张 16GB），每周约 30 小时 | Lovislexus | https://x.com/Lovislexus/status/2119573181153632464 |
 | 82 | Google Colab 免费版可用 16GB 显存 T4（另有 TPU） | Lovislexus | https://x.com/Lovislexus/status/2119465791674540075 |
+| 81 | CentrixNodes 黑五：VPS 七五折 $0.64/月起（码 BF75），年付套餐 $10/年起 | NodeSeek官方频道 | https://t.me/nodeseekc/1044045 |
 | 81 | CCode 终端编程助手：GitHub 注册每月 $10 免费额度（免绑卡，含 Claude Opus 4.5） | BlockInsight214 | https://x.com/BlockInsight214/status/2127048972896535028 |
 | 81 | Almond eSIM新注册送日本国内1GB（免实名免绑卡） | 白嫖福利推送 | https://t.me/baipiaofl/66755 |
 | 81 | LinkModel黑五：新号免绑卡领$1（最高55%仅个别模型，截止12-03） | KOF97AI | https://x.com/KOF97AI/status/2126592716750704921 |
@@ -438,6 +445,7 @@
 | 81 | figures4papers：给 Codex/Claude Code/Cursor 的论文绘图 Skill（12.3k Star，CC BY-NC 仅限非商业） | tantanyuli | https://x.com/tantanyuli/status/2123791474378551637 |
 | 81 | LunaRoute Pro免费试用7天：$99/月档，含GLM 5.3/DeepSeek 4.1 Flash（需绑卡，到期自动扣费） | yedabinbinah | https://x.com/yedabinbinah/status/2123685996328054919 |
 | 81 | OpenFilm开源AI视频剪辑：把编程智能体变成视频智能体（MIT，8.6k Stars） | KOF97AI | https://x.com/KOF97AI/status/2123581474775658977 |
+| 80 | SmartHost 黑五闪促：KVM NVMe VPS $10.95/年（1核1G/10GB/1TB，45%折，码 BF2026-LLRF，终身价） | NodeSeek官方频道 | https://t.me/nodeseekc/1044140 |
 | 80 | Vercel X 加速营：40 支 AI 创始人团队，900 万美元以上额度（截止北京时间 11-30 15:59） | Lniosytest | https://x.com/Lniosytest/status/2127042143709761632 |
 | 80 | You.com 搜索 API：注册送 $10、验证再得 $90，合计 $100 免费额度（30天有效） | BlockInsight214 | https://x.com/BlockInsight214/status/2127003076523614401 |
 | 80 | Cloudnium（牛马云）黑五 Basic-1 VPS $0.79/月（2核2G/20GB，码BFVPS，今日再次开启） | NodeSeek官方频道 | https://t.me/nodeseekc/1041993 |
@@ -504,6 +512,8 @@
 | 80 | 开源 Short-Video-Factory：AI 批量自动混剪短视频 | tantanyuli | https://x.com/tantanyuli/status/2119825340574949759 |
 | 80 | 开源 Seedance 2.0 Skill OS：把视频生成拉到影视工作流 | tantanyuli | https://x.com/tantanyuli/status/2119819301171417233 |
 | 80 | 讯飞Loomy免费领积分：每日登录送5000，邀请码再领10000 | yedabinbinah | https://x.com/yedabinbinah/status/2119807386294817083 |
+| 79 | SpartanHost 闪购：2核 Ryzen 7950X/2GB/25GB NVMe $30/年（德州，限量8台，码 bf2026flash-63EQNA2WPE） | NodeSeek官方频道 | https://t.me/nodeseekc/1044062 |
+| 79 | OpenMotion：Claude Motion / 剪映开源平替，参考视频转可编辑动效（Apache 2.0，17,588 star） | Ylj158852 | https://x.com/Ylj158852/status/2127197011439190298 |
 | 79 | C-Servers 黑五 FullVPS-1024 Essential：$9.09/年（1核1G/30GB NVMe/独享IPv4，阿姆斯特丹，码 LET35） | NodeSeek官方频道 | https://t.me/nodeseekc/1043865 |
 | 79 | DartNode黑五闪购VPS-3 $19/年（2核4G/100GB，续费同价，限时1小时） | NodeSeek官方频道 | https://t.me/nodeseekc/1041785 |
 | 79 | DediOne 洛杉矶三网精品 $35.88/年（1核1G/10G NVMe/不限流量/5Mbps） | fwqgo_com | https://x.com/fwqgo_com/status/2126692596516897194 |
@@ -563,6 +573,7 @@
 | 78 | Nomad 免费 1GB eSIM 试用：新用户 3 天，76–80 个目的地，免绑卡 | 白嫖福利推送 | https://t.me/baipiaofl/65065 |
 | 78 | Kolet 免费1GB eSIM：新用户免费试用2天，大陆可用（多地区） | 白嫖福利推送 | https://t.me/baipiaofl/64616 |
 | 78 | Upstash Box 免费层：每月 5 小时 AI Agent 云端电脑，内置 Claude Code（免绑卡） | lovethelife2333 | https://x.com/lovethelife2333/status/2121106000249827689 |
+| 77 | mobile-agent-testers：GitHub免费Runner上20个AI测试员并行跑iOS/Android模拟器（MIT，2,761 star） | KOF97AI | https://x.com/KOF97AI/status/2127202592476541203 |
 | 77 | MengMa AI 公益API：注册送100余额，每天加赠保底30 | 白嫖福利推送 | https://t.me/baipiaofl/66850 |
 | 77 | AdGuard VPN 免费版：每月 3GB 流量、4+ 位置、2 台设备 | BlockInsight214 | https://x.com/BlockInsight214/status/2127065799315865903 |
 | 77 | VPSNerds 独服 $90/年：E3-1230 V2/16G 实购测评（买SSD发HDD，正在开单） | NodeSeek官方频道 | https://t.me/nodeseekc/1043124 |
@@ -818,6 +829,7 @@
 | 73 | Polyester 测试网：每天领测试币练单，竞赛奖品是真加密货币（空投未官宣） | Ciciyingying | https://x.com/Ciciyingying/status/2121165745115857401 |
 | 73 | Claude Duet 研究预览入选送一次完整额度重置：5小时+周额度全满，11月30日前可用 | 白嫖福利推送 | https://t.me/baipiaofl/64552 |
 | 73 | Simular Box 免费云电脑：一次性 $5 额度（约 5000 credits，90 天有效），每日免费已结束 | Lovislexus | https://x.com/Lovislexus/status/2119725396023545953 |
+| 72 | 100x-engineer-skill：前Cursor工程师的形式化验证编码Skill，开源免费（2,050 star） | KOF97AI | https://x.com/KOF97AI/status/2127198383307915743 |
 | 72 | Gemini远程计算机：任务执行沙箱免费开放（2 vCPU/8GB，Debian 12） | 0xjackkk | https://x.com/0xjackkk/status/2127100014132609215 |
 | 72 | 华硕笔记本购机享 3 个月 Google AI Pro/Plus（MyASUS验证，试用后自动扣费） | NodeSeek官方频道 | https://t.me/nodeseekc/1042469 |
 | 72 | 丽萨主机西雅图 Atlas 住宅 IP：899元/年（1核1G/100M/1TB，9折码未证实） | fwqgo_com | https://x.com/fwqgo_com/status/2126708292336697828 |
@@ -1007,6 +1019,7 @@
 | 69 | DotDot Networks 6 核 EPYC VPS：6C/4G/40G NVMe 月付 $15.90，三网 CN2 GIA 回国 | fwqgo_com | https://x.com/fwqgo_com/status/2120815643893338237 |
 | 69 | RakSmart 硅谷裸金属云：E5/32G/1TB 月付 $69.90（续费同价），精品 CN2 10T 流量 | fwqgo_com | https://x.com/fwqgo_com/status/2120842372313682373 |
 | 69 | Termini iOS 终端软件永久 Pro 限免：美区与国区 App Store 均为 0 元 | 白嫖福利推送 | https://t.me/baipiaofl/64394 |
+| 68 | android2linux：旧安卓手机刷 postmarketOS/Ubuntu Touch 变 Linux 服务器（开源，263 star） | KOF97AI | https://x.com/KOF97AI/status/2127180511185641946 |
 | 68 | Hugging Face 无审查 Gemma 4 31B 模型免费下载（Apache 2.0，GGUF 18.7GB 起） | tantanyuli | https://x.com/tantanyuli/status/2127055734114500848 |
 | 68 | Grok Bot 线下见面会：现场签到送 1 个月 Grok Premium（仅限新用户、须绑卡） | 白嫖福利推送 | https://t.me/baipiaofl/66807 |
 | 68 | RAKsmart 硅谷裸机云闪购 $69.90/月（E5-2620/32G/1TB，精品 CN2） | fwqgo_com | https://x.com/fwqgo_com/status/2126974960375898283 |
