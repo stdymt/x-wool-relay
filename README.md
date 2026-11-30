@@ -2,17 +2,11 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-11-30T09:53:32+08:00　|　条目数：1206　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-11-30 10:46:20 +08:00　|　条目数：1207　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-11-30 09:40 轮）
+## 本轮新增（2026-11-30 10:40 轮）
 
-- 81分 | CentrixNodes 黑五：VPS 七五折 $0.64/月起（码 BF75），年付套餐 $10/年起 | NodeSeek官方频道 | https://t.me/nodeseekc/1044045
-- 80分 | SmartHost 黑五闪促：KVM NVMe VPS $10.95/年（1核1G/10GB/1TB，45%折，码 BF2026-LLRF，终身价） | NodeSeek官方频道 | https://t.me/nodeseekc/1044140
-- 79分 | SpartanHost 闪购：2核 Ryzen 7950X/2GB/25GB NVMe $30/年（德州，限量8台，码 bf2026flash-63EQNA2WPE） | NodeSeek官方频道 | https://t.me/nodeseekc/1044062
-- 79分 | OpenMotion：Claude Motion / 剪映开源平替，参考视频转可编辑动效（Apache 2.0，17,588 star） | Ylj158852 | https://x.com/Ylj158852/status/2127197011439190298
-- 77分 | mobile-agent-testers：GitHub免费Runner上20个AI测试员并行跑iOS/Android模拟器（MIT，2,761 star） | KOF97AI | https://x.com/KOF97AI/status/2127202592476541203
-- 72分 | 100x-engineer-skill：前Cursor工程师的形式化验证编码Skill，开源免费（2,050 star） | KOF97AI | https://x.com/KOF97AI/status/2127198383307915743
-- 68分 | android2linux：旧安卓手机刷 postmarketOS/Ubuntu Touch 变 Linux 服务器（开源，263 star） | KOF97AI | https://x.com/KOF97AI/status/2127180511185641946
+- 75分 | 工行羊毛-JD：京东1元购19元省钱卡（限工行信用卡，至12-31） | 白嫖福利推送 | https://t.me/baipiaofl/66865
 
 ## 全部条目（按分数从高到低）
 
@@ -709,6 +703,7 @@
 | 76 | 免费开源可视化提示词库：AI绘画服饰/姿态/机位（Deeyu/ai-costume-gallery-zh） | KOF97AI | https://x.com/KOF97AI/status/2123734998151008530 |
 | 76 | AlexHost黑五：VPS 30%循环折扣码30BF，仅英/罗/保三地，限量60台 | NodeSeek官方频道 | https://t.me/nodeseekc/1021343 |
 | 76 | TZERO 测试网空投：$T0 的 11% 用于空投（Season 0 占 5%，需 500 积分） | AirdropAlert-com | Crypto Airdrops for Everyone | https://t.me/airdrop_alert_dot_com/3653 |
+| 75 | 工行羊毛-JD：京东1元购19元省钱卡（限工行信用卡，至12-31） | 白嫖福利推送 | https://t.me/baipiaofl/66865 |
 | 75 | CloudServer 黑五闪购：$9/年 1核1G/20GB/5TB（洛杉矶/纽约，接近售罄） | fwqgo_com | https://x.com/fwqgo_com/status/2127070810708099097 |
 | 75 | NQ 再分享一个小拉鸡 Promo 2 GB KVM VPS LA dedirock $12.88 USD 年繳 | NodeSeek官方频道 | https://t.me/nodeseekc/1042871 |
 | 75 | TNAHosting Storage VPS：2TB $35/年、4TB $60/年（芝加哥） | NodeSeek官方频道 | https://t.me/nodeseekc/1042715 |
