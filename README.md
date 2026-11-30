@@ -2,14 +2,11 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-11-30T22:09:06+08:00　|　条目数：1256　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-11-30T22:53:35+08:00　|　条目数：1257　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-11-30 21:40 轮）
+## 本轮新增（2026-11-30 22:40 轮）
 
-- 85分 | Anthropic招募Claude社区大使：每月免费API额度+活动经费（全球、滚动申请） | 0xjackkk | https://x.com/0xjackkk/status/2127390323571834921
-- 74分 | OpenUncensored GLM-5.3 Flash无审查API：$0.11/$0.45每百万Token，1M上下文 | BlockInsight214 | https://x.com/BlockInsight214/status/2127367789774291126
-- 73分 | Dotdotnetworks洛杉矶CN2 GIA VPS $29.9/年：2核1G/20G NVMe/500G流量，续费同价 | fwqgo_com | https://x.com/fwqgo_com/status/2127389945673429353
-- 68分 | SpaceXAI 146个Grok Bot模板免费放出（另有700+社区模板） | tantanyuli | https://x.com/tantanyuli/status/2127392453053260183
+- 70分 | MaynorAI文章同步扩展免费：30个平台一键进草稿箱（Chrome/Edge商店） | 白嫖福利推送 | https://t.me/baipiaofl/66955
 
 ## 全部条目（按分数从高到低）
 
@@ -1036,6 +1033,7 @@
 | 70 | 汇丰香港线上开户攻略：HSBC HK App 申请、90天内赴港激活（凭港澳通行证） | OnlyJettTian | https://x.com/OnlyJettTian/status/2126961865003610547 |
 | 70 | Gemini 全球比价站 BetterOPC：土耳其 AI Plus ¥26.34/月，阿根廷更低约 ¥19.07 | Mileson07 | https://x.com/Mileson07/status/2127042435247452428 |
 | 70 | Claude Opus 5.5视频提示词合集：703条提示词GitHub公开免费仓库 | tantanyuli | https://x.com/tantanyuli/status/2127117389716464000 |
+| 70 | MaynorAI文章同步扩展免费：30个平台一键进草稿箱（Chrome/Edge商店） | 白嫖福利推送 | https://t.me/baipiaofl/66955 |
 | 69 | Termini iOS 终端软件永久 Pro 限免：美区与国区 App Store 均为 0 元 | 白嫖福利推送 | https://t.me/baipiaofl/64394 |
 | 69 | RakSmart 硅谷裸金属云：E5/32G/1TB 月付 $69.90（续费同价），精品 CN2 10T 流量 | fwqgo_com | https://x.com/fwqgo_com/status/2120842372313682373 |
 | 69 | DotDot Networks 6 核 EPYC VPS：6C/4G/40G NVMe 月付 $15.90，三网 CN2 GIA 回国 | fwqgo_com | https://x.com/fwqgo_com/status/2120815643893338237 |
