@@ -1,5 +1,5 @@
 {
-  "count": 1257,
+  "count": 1262,
   "items": [
     {
       "id": 651,
@@ -7988,6 +7988,17 @@
       "notes": "76分：部分属实。DIA官网Plans页证实Better Days $20/月、14天免费试用、无需绑卡；“含Claude Opus 5.5”未证实，官网列GPT-5.2、Claude Sonnet 4.5、Gemini 3 Pro。"
     },
     {
+      "id": 1324,
+      "title": "TinyFish免费搜索/抓取API：TinySearch与TinyFetch $0免绑卡（另有$8新人钱包额度）",
+      "url": "https://x.com/KOF97AI/status/2127415245945901093",
+      "author": "KOF97AI",
+      "category": "免费额度",
+      "score": 76,
+      "expiry_date": null,
+      "value": "搜索/抓取API免费不限量（限速内）；新账号送$8钱包额度",
+      "notes": "76分（来源20/可验证25/价值12/时效11/风险8）。属实：官网tinyfish.ai/pricing核实：TinySearch $0.00/次（30次/分钟、500次/小时）、TinyFetch $0.00/URL（150个/分钟、1000个/天），免绑卡、$0钱包余额仍可用；新账号送$8钱包额度（可试TinyAgent/Browser，充值$10起）。学生计划另有$35钱包额度（学术邮箱注册自动到账，个人Gmail不合格）。"
+    },
+    {
       "id": 38,
       "title": "Ondo Perps 每周 500 万积分 + USDC 池：交易量与持仓分奖励",
       "url": "https://x.com/AllForAirdrop/status/2080828560336679096",
@@ -8943,6 +8954,17 @@
       "expiry_date": null,
       "value": "$0.11/$0.45每百万Token，1M上下文，预付$3起、无需账号",
       "notes": "74分（来源20/可验证25/价值10/时效12/风险7）。属实：OpenUncensored官网价格页+多方核实：GLM-5.3 Flash Uncensored（320B总参/18B激活、1M上下文）在34个无审查模型中排第2（79.1分、非拒答率94.4%），$0.11输入/$0.045缓存/$0.45输出每百万Token；预付$3起、无需账号，OpenAI兼容接口api.openuncensored.com/v1。付费API非免费额度，按量计费。"
+    },
+    {
+      "id": 1326,
+      "title": "汇立银行冬日赏：寰球钱包借记卡消费2%回赠（12-01至02-28，月上限150港元）",
+      "url": "https://x.com/SecJack96/status/2127400525029355581",
+      "author": "SecJack96",
+      "category": "金融卡券",
+      "score": 74,
+      "expiry_date": "2027-02-28",
+      "value": "借记卡消费2%回赠（须日均结存5万港元），月上限150港元",
+      "notes": "74分（来源20/可验证24/价值11/时效13/风险6）。属实：WeLab Bank官网条款核实（5周年2%借记卡优惠页）：2026-12-01至2027-02-28，寰球钱包借记卡消费回赠：当月日均港币结存HK$50,000+享2%、否则1%，单笔须HK$100+，每月上限HK$150、整个推广期上限HK$900；须先在App登记（全年回赠登一次）。"
     },
     {
       "id": 27,
@@ -10485,6 +10507,17 @@
       "notes": "72分（来源21/可验证20/价值13/时效11/风险7）。属实：DeadInternetStudios/100x-engineer-skill，2026-11-23建仓，约2,050 star（X帖）、GitStars 11-29记2,280 star、293 fork；前Cursor工程师作品，Claude Code/Cursor/Codex通用Skill，npm install -g github:DeadInternetStudios/100x-engineer-skill。限制：作者自述“每月1,000+ PR、回滚率<2%、136B tokens/30天”未独立证实；0.1.0 beta，较新。X原帖未直接读到，以GitHub与多家第三方核实为准。"
     },
     {
+      "id": 1325,
+      "title": "万兴Filmora日本黑五：永续授权减¥1,500、10万AI积分减¥17,500（至12-08）",
+      "url": "https://x.com/KOF97AI/status/2127421505919451572",
+      "author": "KOF97AI",
+      "category": "订阅优惠",
+      "score": 72,
+      "expiry_date": "2026-12-08",
+      "value": "永续授权8,480日元；10万AI积分43,380日元",
+      "notes": "72分（来源20/可验证25/价值10/时效12/风险5）。属实：PR TIMES官方新闻稿+多家日媒核实：2026-11-24至12-08，永续授权¥1,500 OFF（¥9,980→¥8,480）、Creative Assets年付¥2,000 OFF、10万AI积分¥17,500 OFF（¥60,880→¥43,380）；注意：最大减免只对应10万积分包、非软件本体，积分有效期1年，日本站税込价。"
+    },
+    {
       "id": 550,
       "title": "搬瓦工大阪 Equinix Ultra：$49.99/月，2核2G/40G SSD/500G流量（延迟与流媒体说法未证实）",
       "url": "https://x.com/fwqgo_com/status/2123634943838564863",
@@ -11242,6 +11275,17 @@
       "expiry_date": null,
       "value": "免费扩展，30个平台同步到草稿箱；Chrome/Edge商店已上架",
       "notes": "70分（来源20/可验证20/价值5/时效15/风险10）。属实：V2EX原帖全文可读，作者自述免费、已上架Chrome与Edge商店，附GitHub与产品页；支持30个平台同步到草稿箱（公众号/知乎/CSDN/B站/Medium/Dev.to等），默认只存草稿不直接发布，账号Cookie只存本机扩展、不上传。限制：仅Chrome/Edge；X长文需X付费订阅且只填内容不自动发。"
+    },
+    {
+      "id": 1328,
+      "title": "Xapo银行借记卡2% BTC返现：额度=上月美元日均余额20%（首笔12-01到账）",
+      "url": "https://x.com/Javary324/status/2127417402535342368",
+      "author": "Javary324",
+      "category": "金融卡券",
+      "score": 70,
+      "expiry_date": null,
+      "value": "2% BTC返现，额度=上月美元余额20%；会员年费$1,000",
+      "notes": "70分（来源20/可验证24/价值10/时效12/风险4）。属实：Xapo官网博客核实（11-09上线）：每月返现额度=上月美元日均余额20%，额度内消费返2% BTC、次月1日到账；11月仅9日后消费计入，12月起整月计入。注意：Xapo会员年费$1,000（官网FAQ），余额$10,000每月最多返$40，低余额用户回本难；仅美元账户余额计入，返的是BTC、币价波动。"
     },
     {
       "id": 148,
@@ -12784,6 +12828,17 @@
       "notes": "65分：部分属实。众安App内拼团满50人体验30天LV2有多篇用户帖佐证（V2EX、LINUX DO）；“LV2免费申请实体卡邮寄到内地”未在众安官网公开资料证实，群组认证属App内活动。"
     },
     {
+      "id": 1327,
+      "title": "Perchance免费AI生图/视频工具合集：免注册免付费（无审查生成器，质量参差）",
+      "url": "https://x.com/0xjackkk/status/2127406335235141765",
+      "author": "0xjackkk",
+      "category": "软件工具",
+      "score": 65,
+      "expiry_date": null,
+      "value": "免费AI生图/视频，免注册；短片2-4秒",
+      "notes": "65分（来源18/可验证22/价值10/时效10/风险5）。属实：多方评测核实perchance.org社区生成器免费、免注册、免信用卡、无积分制、无水印；短片一般2-4秒。注意：内置多个无审查/NSFW生成器，社区生成器质量参差、个别含成人内容，输出不稳定、无客服；仅适合尝鲜。"
+    },
+    {
       "id": 123,
       "title": "DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90",
       "url": "https://x.com/fwqgo_com/status/2120313054583988549",
@@ -13829,8 +13884,8 @@
       "notes": "50分（来源20/可验证20/价值5/时效0/风险5；2026-11-16 晨报复核降分）。多家来源（dev.to、agentstacklist、hashnode、medium）引述 Google Cloud 官方文档原文证实：自 2026 年 11 月 16 日起，新注册免费试用或升级为付费账号的 $300 迎新赠金将不再抵扣 Gemini platform（Vertex AI）服务；关键在“注册+升级”都要在 11 月 16 日前完成——11 月 16 日前注册、但之后才点升级付费的，同样失去抵扣资格；升级不扣掉赠金，$300 仍保留 90 天有效期、优先抵扣。注意：①AI Studio 里的 Gemini API 本来就不在 $300 覆盖内（2026 年 3 月起排除），只走 Vertex AI 这条路；②仅限从未付费的新用户；③试用期不能加 GPU、用 Marketplace、提配额；④本轮未直接打开 Google Cloud 官方免费条款页原文，以上引述以官方页为准。原帖：x.com/KOF97AI/status/2121627082858106965。复核更新 2026-11-16：截止日已到，Vertex AI 抵扣已停止，$300 本身仍可抵其他 GCP 服务 90 天，本条改为信息记录。"
     }
   ],
-  "scoring": "满分 100：来源 30 / 可验证 25 / 价值 20 / 时效 15 / 风险 10；60 分以上入册",
-  "source": "X 羊毛收集册（st12 twikit 扫描，本侧审计打分）",
-  "sync": "单向同步：本侧推送，另一侧只读；每小时审计一轮后更新，85 分以上立即推送",
-  "updated_at": "2026-11-30T22:53:35+08:00"
+  "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
+  "source": "X 羊毛自动化收集 + 人工审计",
+  "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
+  "updated_at": "2026-12-01T00:54:34+08:00"
 }
