@@ -2,15 +2,13 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-01T00:54:34+08:00　|　条目数：1262　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-01T02:50:27+08:00　|　条目数：1265　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-01 00:40 轮）
+## 本轮新增（2026-12-01 02:40 轮）
 
-- 76分 | TinyFish免费搜索/抓取API：TinySearch与TinyFetch $0免绑卡（另有$8新人钱包额度） | KOF97AI | https://x.com/KOF97AI/status/2127415245945901093
-- 74分 | 汇立银行冬日赏：寰球钱包借记卡消费2%回赠（12-01至02-28，月上限150港元） | SecJack96 | https://x.com/SecJack96/status/2127400525029355581
-- 72分 | 万兴Filmora日本黑五：永续授权减¥1,500、10万AI积分减¥17,500（至12-08） | KOF97AI | https://x.com/KOF97AI/status/2127421505919451572
-- 70分 | Xapo银行借记卡2% BTC返现：额度=上月美元日均余额20%（首笔12-01到账） | Javary324 | https://x.com/Javary324/status/2127417402535342368
-- 65分 | Perchance免费AI生图/视频工具合集：免注册免付费（无审查生成器，质量参差） | 0xjackkk | https://x.com/0xjackkk/status/2127406335235141765
+- 78分 | PixVerse国际版黑五：年付首年最高59% off（至12-01 15:59），会员模型最高9折延至12-07 | KOF97AI | https://x.com/KOF97AI/status/2127430272622993494
+- 70分 | GitHub Copilot免费/学生档可用MAI Code 2 Flash：仅Auto自动选择，$0.05/$0.25每百万Token（优惠价至2027-05-17） | KOF97AI | https://x.com/KOF97AI/status/2127446415333056944
+- 70分 | Gemini 3.8/3.6 Flash API免费档：输入输出全免（Free of charge），付费优惠价延至12-31 | KOF97AI | https://x.com/KOF97AI/status/2127427540285603884
 
 ## 全部条目（按分数从高到低）
 
@@ -601,6 +599,7 @@
 | 78 | DeepSeek V4.1 Flash 免费 API 6 家合集（freedeepseek.surge.sh） | Lovislexus | https://x.com/Lovislexus/status/2126904810209518041 |
 | 78 | Hyperbrowser 云端浏览器：Free 档 5,000 credits 免费 | KOF97AI | https://x.com/KOF97AI/status/2127216062286680147 |
 | 78 | DediRock 黑五大内存 VPS $24.99/年起（码后 $21.24） | fwqgo_com | https://x.com/fwqgo_com/status/2127213189540741398 |
+| 78 | PixVerse国际版黑五：年付首年最高59% off（至12-01 15:59），会员模型最高9折延至12-07 | KOF97AI | https://x.com/KOF97AI/status/2127430272622993494 |
 | 77 | 腾讯 LightVela 新用户首月免费：4500 AI 积分 | yedabinbinah | https://x.com/yedabinbinah/status/2119462302240121289 |
 | 77 | 开源 Toonflow：两小时做一部 AI 短剧的工具 | tantanyuli | https://x.com/tantanyuli/status/2119493906794529019 |
 | 77 | 华为云小红书活动 200 元券有货了：6 个月国内/7 个月新加坡服务器 | yedabinbinah | https://x.com/yedabinbinah/status/2119575005327679850 |
@@ -1042,6 +1041,8 @@
 | 70 | Claude Opus 5.5视频提示词合集：703条提示词GitHub公开免费仓库 | tantanyuli | https://x.com/tantanyuli/status/2127117389716464000 |
 | 70 | MaynorAI文章同步扩展免费：30个平台一键进草稿箱（Chrome/Edge商店） | 白嫖福利推送 | https://t.me/baipiaofl/66955 |
 | 70 | Xapo银行借记卡2% BTC返现：额度=上月美元日均余额20%（首笔12-01到账） | Javary324 | https://x.com/Javary324/status/2127417402535342368 |
+| 70 | GitHub Copilot免费/学生档可用MAI Code 2 Flash：仅Auto自动选择，$0.05/$0.25每百万Token（优惠价至2027-05-17） | KOF97AI | https://x.com/KOF97AI/status/2127446415333056944 |
+| 70 | Gemini 3.8/3.6 Flash API免费档：输入输出全免（Free of charge），付费优惠价延至12-31 | KOF97AI | https://x.com/KOF97AI/status/2127427540285603884 |
 | 69 | Termini iOS 终端软件永久 Pro 限免：美区与国区 App Store 均为 0 元 | 白嫖福利推送 | https://t.me/baipiaofl/64394 |
 | 69 | RakSmart 硅谷裸金属云：E5/32G/1TB 月付 $69.90（续费同价），精品 CN2 10T 流量 | fwqgo_com | https://x.com/fwqgo_com/status/2120842372313682373 |
 | 69 | DotDot Networks 6 核 EPYC VPS：6C/4G/40G NVMe 月付 $15.90，三网 CN2 GIA 回国 | fwqgo_com | https://x.com/fwqgo_com/status/2120815643893338237 |
