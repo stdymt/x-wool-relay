@@ -2,11 +2,14 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-11-30T20:44:46+08:00　|　条目数：1252　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-11-30T22:09:06+08:00　|　条目数：1256　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-11-30 19:40 轮）
+## 本轮新增（2026-11-30 21:40 轮）
 
-本轮新增 0 条。
+- 85分 | Anthropic招募Claude社区大使：每月免费API额度+活动经费（全球、滚动申请） | 0xjackkk | https://x.com/0xjackkk/status/2127390323571834921
+- 74分 | OpenUncensored GLM-5.3 Flash无审查API：$0.11/$0.45每百万Token，1M上下文 | BlockInsight214 | https://x.com/BlockInsight214/status/2127367789774291126
+- 73分 | Dotdotnetworks洛杉矶CN2 GIA VPS $29.9/年：2核1G/20G NVMe/500G流量，续费同价 | fwqgo_com | https://x.com/fwqgo_com/status/2127389945673429353
+- 68分 | SpaceXAI 146个Grok Bot模板免费放出（另有700+社区模板） | tantanyuli | https://x.com/tantanyuli/status/2127392453053260183
 
 ## 全部条目（按分数从高到低）
 
@@ -245,6 +248,7 @@
 | 85 | 中国电信 Xing4.1-Preview TokenPlus 限时免费调用（1M上下文） | Lovislexus | https://x.com/Lovislexus/status/2126329398412640741 |
 | 85 | ServaRica黑五2026：最高26% off，$4/月起或$36/年，黑五价=续费价（截止12-26） | NodeSeek官方频道 | https://t.me/nodeseekc/1041246 |
 | 85 | SmartHost Ryzen 9900X VPS $15.95/年：1核1G/25GB GEN4，码BF2026-VCXV终身价 | NodeSeek官方频道 | https://t.me/nodeseekc/1045474 |
+| 85 | Anthropic招募Claude社区大使：每月免费API额度+活动经费（全球、滚动申请） | 0xjackkk | https://x.com/0xjackkk/status/2127390323571834921 |
 | 84 | Hermes Agent：会越用越懂你的开源 AI Agent（NousResearch，MIT 免费） | tantanyuli | https://x.com/tantanyuli/status/2120234285034856479 |
 | 84 | Bolt.new 免费档：每天 30 万 token、每月 100 万 token，免绑卡 | Aisiverto | https://x.com/Aisiverto/status/2120958557348847806 |
 | 84 | Cloudflare Workers AI 每天免费 1 万 Neurons | Aisiverto | https://x.com/Aisiverto/status/2122431261239328955 |
@@ -823,6 +827,7 @@
 | 74 | 诺联主机多伦多 Beanfield VPS $24.99 CAD/月 | fwqgo_com | https://x.com/fwqgo_com/status/2126260104878236097 |
 | 74 | Gemini 4 Carbon/Argon API 引入价 11-30 到期，12-01 起翻倍（输入$2→$4、输出$10→$20） | Lniosytest | https://x.com/Lniosytest/status/2126704800406610029 |
 | 74 | free-claude-code：Claude Code 直连免费模型，开源仓库 74k Star（61 家服务商） | tantanyuli | https://x.com/tantanyuli/status/2127009692090265701 |
+| 74 | OpenUncensored GLM-5.3 Flash无审查API：$0.11/$0.45每百万Token，1M上下文 | BlockInsight214 | https://x.com/BlockInsight214/status/2127367789774291126 |
 | 73 | Simular Box 免费云电脑：一次性 $5 额度（约 5000 credits，90 天有效），每日免费已结束 | Lovislexus | https://x.com/Lovislexus/status/2119725396023545953 |
 | 73 | Claude Duet 研究预览入选送一次完整额度重置：5小时+周额度全满，11月30日前可用 | 白嫖福利推送 | https://t.me/baipiaofl/64552 |
 | 73 | Polyester 测试网：每天领测试币练单，竞赛奖品是真加密货币（空投未官宣） | Ciciyingying | https://x.com/Ciciyingying/status/2121165745115857401 |
@@ -862,6 +867,7 @@
 | 73 | Joysol（悦阳数据）洛杉矶精品 A VPS：4核/4GB 不限流量 ¥34.99/月（仅剩 1 件） | fwqgo_com | https://x.com/fwqgo_com/status/2126998919599263897 |
 | 73 | 克罗地亚 A1 eSIM 保号卡：€3 开卡返 €3，首周期 450 天、续费 €2/92 天 | NodeSeek官方频道 | https://t.me/nodeseekc/1043742 |
 | 73 | 德国O2预付卡：4.99欧开卡、0月租、送5欧话费（eSIM） | Lovislexus | https://x.com/Lovislexus/status/2127236191129063714 |
+| 73 | Dotdotnetworks洛杉矶CN2 GIA VPS $29.9/年：2核1G/20G NVMe/500G流量，续费同价 | fwqgo_com | https://x.com/fwqgo_com/status/2127389945673429353 |
 | 72 | AI 免费资源清单：Simular Box、Kaggle、Codespaces 等 6 项 | Lovislexus | https://x.com/Lovislexus/status/2119565631079219294 |
 | 72 | Cloady 免费小服务器跑 24 小时青龙面板（不绑卡） | leeking420 | https://x.com/leeking420/status/2119621455420026882 |
 | 72 | OpenRouter 免费隐秘模型 stealth/crouton-alpha，1M 上下文写代码 | Aisiverto | https://x.com/Aisiverto/status/2119624900797440055 |
@@ -1080,6 +1086,7 @@
 | 68 | android2linux：旧安卓手机刷 postmarketOS/Ubuntu Touch 变 Linux 服务器（开源，263 star） | KOF97AI | https://x.com/KOF97AI/status/2127180511185641946 |
 | 68 | 甲骨文免费A1抢不到2C12G：从1C1G开小机再扩容（原理有官方依据，具体脚本未证实） | Lovislexus | https://x.com/Lovislexus/status/2127286460416229578 |
 | 68 | Google One Pro 日区720日元/月：非日区学生号+日区支付资料实测（单例，普遍适用未证实） | 0xjackkk | https://x.com/0xjackkk/status/2127289669453017105 |
+| 68 | SpaceXAI 146个Grok Bot模板免费放出（另有700+社区模板） | tantanyuli | https://x.com/tantanyuli/status/2127392453053260183 |
 | 67 | Muse 注册门槛放宽？邮箱注册，部分用户免绑卡 | Lovislexus | https://x.com/Lovislexus/status/2119475670468415544 |
 | 67 | 京东PLUS 1积分+0.1元兑智谱AI会员周卡（5000积分，约2000万+tokens） | NodeSeek官方频道 | https://t.me/nodeseekc/999068 |
 | 67 | Plasma One 会员调整 11 月 11 日生效：免费 Core 11 月 16 日到期降级（返现口径待官方确认） | mjjwiki | https://x.com/mjjwiki/status/2120142277171667356 |
