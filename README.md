@@ -2,20 +2,11 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-11-30 14:12:43 +08:00　|　条目数：1229　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-11-30 14:45:42 +08:00　|　条目数：1230　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-11-30 13:40 轮）
+## 本轮新增（2026-11-30 14:40 轮）
 
-- 87分 | DediRock纽约存储VPS补货：$12.88/年起（256GB），2TB $29.88/年 | fwqgo_com | https://x.com/fwqgo_com/status/2127238222510248075
-- 83分 | 免费云电脑合集：UpCloud黑五$500额度 / AccuWeb首月免费 / Fly.io每月$5 | BlockInsight214 | https://x.com/BlockInsight214/status/2127238437539356782
-- 81分 | UU远程免费版权益提升：不限分辨率30帧、可关闭显示器 | 白嫖福利推送 | https://t.me/baipiaofl/66890
-- 80分 | 免费号码合集：Almond eSIM送1GB日本流量 / Jetpac Eterna终身免费 | BlockInsight214 | https://x.com/BlockInsight214/status/2127253284834382190
-- 80分 | Coursera Google AI证书课：送3个月Google AI Pro（须绑卡、自动续费） | OnlyJettTian | https://x.com/OnlyJettTian/status/2127261338049360359
-- 76分 | DIA浏览器：14天免费试用高级订阅（免绑卡，Opus 5.5未证实） | yedabinbinah | https://x.com/yedabinbinah/status/2127251019721814147
-- 73分 | 德国O2预付卡：4.99欧开卡、0月租、送5欧话费（eSIM） | Lovislexus | https://x.com/Lovislexus/status/2127236191129063714
-- 69分 | Google人工解封申诉入口：Antigravity停用申诉表（官方表单） | 0xjackkk | https://x.com/0xjackkk/status/2127255282267066747
-- 65分 | 众安银行：拼团满50人体验30天LV2、可免费申请实体卡（未官网证实） | SecJack96 | https://x.com/SecJack96/status/2127258246906077217
-- 62分 | Dotdotnetworks美西年付：三网回国优化，月均不到$2.50（官网价未核实） | fwqgo_com | https://x.com/fwqgo_com/status/2127266375156564159
+- 77分 | Google AI Pro 土区前3个月每月219.99里拉（约30元/月） | NodeSeek官方频道 | https://t.me/nodeseekc/1045052
 
 ## 全部条目（按分数从高到低）
 
@@ -707,6 +698,7 @@
 | 77 | AdGuard VPN 免费版：每月 3GB 流量、4+ 位置、2 台设备 | BlockInsight214 | https://x.com/BlockInsight214/status/2127065799315865903 |
 | 77 | MengMa AI 公益API：注册送100余额，每天加赠保底30 | 白嫖福利推送 | https://t.me/baipiaofl/66850 |
 | 77 | mobile-agent-testers：GitHub免费Runner上20个AI测试员并行跑iOS/Android模拟器（MIT，2,761 star） | KOF97AI | https://x.com/KOF97AI/status/2127202592476541203 |
+| 77 | Google AI Pro 土区前3个月每月219.99里拉（约30元/月） | NodeSeek官方频道 | https://t.me/nodeseekc/1045052 |
 | 76 | TZERO 测试网空投：$T0 的 11% 用于空投（Season 0 占 5%，需 500 积分） | AirdropAlert-com | Crypto Airdrops for Everyone | https://t.me/airdrop_alert_dot_com/3653 |
 | 76 | AlexHost黑五：VPS 30%循环折扣码30BF，仅英/罗/保三地，限量60台 | NodeSeek官方频道 | https://t.me/nodeseekc/1021343 |
 | 76 | 免费开源可视化提示词库：AI绘画服饰/姿态/机位（Deeyu/ai-costume-gallery-zh） | KOF97AI | https://x.com/KOF97AI/status/2123734998151008530 |
