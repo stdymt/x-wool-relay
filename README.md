@@ -1,14 +1,14 @@
-# 羊毛情报收集册（只读镜像）
+# 羊毛情报收集册（只读镜像)
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-01T02:50:27+08:00　|　条目数：1265　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-01T04:47:04+08:00　|　条目数：1268　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-01 02:40 轮）
+## 本轮新增（2026-12-01 04:40 轮）
 
-- 78分 | PixVerse国际版黑五：年付首年最高59% off（至12-01 15:59），会员模型最高9折延至12-07 | KOF97AI | https://x.com/KOF97AI/status/2127430272622993494
-- 70分 | GitHub Copilot免费/学生档可用MAI Code 2 Flash：仅Auto自动选择，$0.05/$0.25每百万Token（优惠价至2027-05-17） | KOF97AI | https://x.com/KOF97AI/status/2127446415333056944
-- 70分 | Gemini 3.8/3.6 Flash API免费档：输入输出全免（Free of charge），付费优惠价延至12-31 | KOF97AI | https://x.com/KOF97AI/status/2127427540285603884
+- 68分 | DartNode已开通机器可免费邮箱push（预售订单除外） | NodeSeek官方频道 | https://t.me/nodeseekc/1046811
+- 65分 | BlueWhale 200M $BLUAI第二季空投申领（须KYC+连钱包） | Airdrop Finder | https://t.me/airdropfind/130144
+- 60分 | DeluxHost网络星期一VPS年付€5起：4个新系列、荷兰机房、限量（风评差慎买） | NodeSeek官方频道 | https://t.me/nodeseekc/1046847
 
 ## 全部条目（按分数从高到低）
 
@@ -1094,6 +1094,7 @@
 | 68 | 甲骨文免费A1抢不到2C12G：从1C1G开小机再扩容（原理有官方依据，具体脚本未证实） | Lovislexus | https://x.com/Lovislexus/status/2127286460416229578 |
 | 68 | Google One Pro 日区720日元/月：非日区学生号+日区支付资料实测（单例，普遍适用未证实） | 0xjackkk | https://x.com/0xjackkk/status/2127289669453017105 |
 | 68 | SpaceXAI 146个Grok Bot模板免费放出（另有700+社区模板） | tantanyuli | https://x.com/tantanyuli/status/2127392453053260183 |
+| 68 | DartNode已开通机器可免费邮箱push（预售订单除外） | NodeSeek官方频道 | https://t.me/nodeseekc/1046811 |
 | 67 | Muse 注册门槛放宽？邮箱注册，部分用户免绑卡 | Lovislexus | https://x.com/Lovislexus/status/2119475670468415544 |
 | 67 | 京东PLUS 1积分+0.1元兑智谱AI会员周卡（5000积分，约2000万+tokens） | NodeSeek官方频道 | https://t.me/nodeseekc/999068 |
 | 67 | Plasma One 会员调整 11 月 11 日生效：免费 Core 11 月 16 日到期降级（返现口径待官方确认） | mjjwiki | https://x.com/mjjwiki/status/2120142277171667356 |
@@ -1184,6 +1185,7 @@
 | 65 | RackGenius 2GB KVM VPS 黑五码已变BFHEIST30，7折后$2.80/月（原BFHEIST45失效） | NodeSeek官方频道 | https://t.me/nodeseekc/1038585 |
 | 65 | 众安银行：拼团满50人体验30天LV2、可免费申请实体卡（未官网证实） | SecJack96 | https://x.com/SecJack96/status/2127258246906077217 |
 | 65 | Perchance免费AI生图/视频工具合集：免注册免付费（无审查生成器，质量参差） | 0xjackkk | https://x.com/0xjackkk/status/2127406335235141765 |
+| 65 | BlueWhale 200M $BLUAI第二季空投申领（须KYC+连钱包） | Airdrop Finder | https://t.me/airdropfind/130144 |
 | 64 | DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90 | fwqgo_com | https://x.com/fwqgo_com/status/2120313054583988549 |
 | 64 | 华为云免费小鸡：每天签到做任务攒积分换代金券续费（基本无限续费） | 白嫖福利推送 | https://t.me/baipiaofl/64679 |
 | 64 | Altare 免费云：Minecraft/应用托管 4GB 内存免费（帖子说的 6G 内存+10G 硬盘不属实） | 白嫖福利推送 | https://t.me/baipiaofl/65436 |
@@ -1274,6 +1276,7 @@
 | 60 | Mapify 年付 40% off：Pro $11.99/月（原 $19.99） | KOF97AI | https://x.com/KOF97AI/status/2126482315715219483 |
 | 60 | GAP Cloud 免费 MicroVM（1核1G真机，限免60分钟试用） | BlockInsight214 | https://x.com/BlockInsight214/status/2126519953029247130 |
 | 60 | 免费机场订阅200G：最后三天、五个名额（剩余名额未证实） | 白嫖福利推送 | https://t.me/baipiaofl/66678 |
+| 60 | DeluxHost网络星期一VPS年付€5起：4个新系列、荷兰机房、限量（风评差慎买） | NodeSeek官方频道 | https://t.me/nodeseekc/1046847 |
 | 55 | 蚂蚁百灵 Ling-3.2-flash API 上线前两周免费：560B 多模态、1M 上下文（约 11 月 19–20 日截止） | Lovislexus | https://x.com/Lovislexus/status/2120776562320847046 |
 | 55 | Sixpence 积分活动：Robinhood Chain 上 10,000 USDG 奖池（11月23日结束） | Airdrop Cabin | https://t.me/AirdropCabinOfficial/2902 |
 | 55 | Daisy Desk Challenge：免费回测赢 5,000,000 $DAISY（一人独得），报名至 11-23 | Airdrop Finder | https://t.me/airdropfind/129657 |
