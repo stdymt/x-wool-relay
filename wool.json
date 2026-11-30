@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T10:46:20+08:00",
-  "count": 1207,
+  "updated_at": "2026-11-30T12:12:43+08:00",
+  "count": 1219,
   "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
   "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
   "source": "X 羊毛自动化收集 + 人工审计",
@@ -2536,6 +2536,61 @@
       "notes": "85分（来源25/可验证25/价值10/时效15/风险10）。原帖与 clipseek.ai 官网均已核实：ClipSeek 可用自然语言搜无版权免费素材（视频、照片、插画），Free media 页明确写明 royalty-free；桌面应用 Free 版 $0、本地运行、不用登录不用绑卡，可导入最多 5 GiB。注意：桌面端超过 5 GiB 导入量需 Pro（一次性付费、早鸟价 $15，原价 $29，终身使用、14 天退款）。"
     },
     {
+      "id": 1280,
+      "title": "RackNerd 黑五入门款 $15.98/年（终身续费同价）",
+      "url": "https://x.com/fwqgo_com/status/2127221076425916593",
+      "author": "fwqgo_com",
+      "category": "云服务器",
+      "score": 84,
+      "expiry_date": "2026-11-30",
+      "value": "1核1GB/20GB SSD/3TB月流量/1Gbps/独立IPv4，终身续费同价",
+      "notes": "84分：官网黑五页证实 $15.98/年在售，FAQ 写明终身价续费同价；核实 12:05 时页面倒计时仅剩约 11 分钟，活动临近结束，须尽快。"
+    },
+    {
+      "id": 1278,
+      "title": "CloudCone 洛杉矶 VPS $12.24/年（黑五，终身续费同价）",
+      "url": "https://x.com/Lovislexus/status/2127205975765795126",
+      "author": "Lovislexus",
+      "category": "云服务器",
+      "score": 84,
+      "expiry_date": null,
+      "value": "1核1GB/50GB SSD-Cached/3TB月流量/1Gbps/洛杉矶，终身续费同价",
+      "notes": "84分：官网黑五页证实 $12.24/年在售，终身续费同价；注：此为存储型 VPS（SSD-Cached RAID-10），非纯 SSD，纯 SSD 入门款 $13.89/年。"
+    },
+    {
+      "id": 1277,
+      "title": "Tavily 搜索 API：Researcher 每月 1,000 credits 免费（免绑卡）",
+      "url": "https://x.com/KOF97AI/status/2127220187275645203",
+      "author": "KOF97AI",
+      "category": "免费额度",
+      "score": 84,
+      "expiry_date": null,
+      "value": "每月1,000 credits（1,000次基础搜索或500次高级搜索），每月1日重置，免绑卡",
+      "notes": "84分：官方定价页 tavily.com/pricing 直读证实，Tavily Researcher 免费，每月1,000 API credits（1,000次基础搜索或500次高级搜索），每月1日重置，免绑卡，与帖子一致。"
+    },
+    {
+      "id": 1276,
+      "title": "Exa 搜索 API：Starter 每月 $10 免费额度（免绑卡）",
+      "url": "https://x.com/KOF97AI/status/2127224416694341774",
+      "author": "KOF97AI",
+      "category": "免费额度",
+      "score": 84,
+      "expiry_date": null,
+      "value": "每月$10额度（约2,500次 Lite 搜索），每月1日重置，另一次性$10入门奖励，免绑卡",
+      "notes": "84分：官方定价页+多家11月核查证实，Exa Starter 免费、每月$10额度（约2,500次 Lite 搜索）、每月1日重置不累计，另一次性$10入门奖励，免绑卡，与帖子一致。"
+    },
+    {
+      "id": 1275,
+      "title": "Daytona 注册送 $200 免费算力（免绑卡）",
+      "url": "https://x.com/Lovislexus/status/2127213524652884199",
+      "author": "Lovislexus",
+      "category": "免费额度",
+      "score": 84,
+      "expiry_date": null,
+      "value": "$200 免费算力，免绑卡，按秒计费；不可用于 GPU 沙箱",
+      "notes": "84分：公开搜索多方证实，Daytona 官网定价页写明新用户 $200 免费算力、免绑卡，按秒计费；免费额度不可用于 GPU 沙箱，有效期见账户钱包。帖子正文截断，核心主张证实。"
+    },
+    {
       "id": 1264,
       "title": "DeepAI Code：28 个 AI 编程模型免费，每天 250 积分（含 Claude Opus 5.5）",
       "url": "https://x.com/Lovislexus/status/2127164450214182963",
@@ -3315,6 +3370,17 @@
       "expiry_date": "2026-11-30",
       "value": "11月内Pro用户前$3000消费返4%积分（最高约$120积分）",
       "notes": "83分（来源25/可验证23/价值15/时效13/风险7）：Pulsar官方帮助中心“Pulsar Points Explained”（2026-11-12更新）原文核实：11月剩余时间Pro用户前$3000合规消费按4%返Pulsar Points（$0–$1000/$1000–$2000/$2000–$3000三档均为4%，$3000以上回落至0.5%），新老Pro用户同享，返现按月计算、次月10日前到账；另有Beyond Friday活动11月3–30日指定商户（Amazon/eBay/SHEIN/TEMU/Steam等）双倍返现。注意：①须Pro订阅$9.99/月（年付$99.99），返的是积分（100积分=$1，可抵扣消费），不是现金；②与在册id104（首开Pro返$10积分）是同一产品的不同活动：本条是11月限时返现档位提升；③“首月会员费返还”只见于10月活动（限前100名、已于2026-11-01截止），11月官方页未见此口径，不要按11月权益算；④积分Pro有效期6个月；⑤Pulsar为罗马尼亚公司、Wirex提供Visa发卡，属小牌照预付产品，别大额充值；⑥另有11月推荐返现（推荐人对被推荐人合计前$3000享3%、上限$90）与本人消费4%是两回事，别混淆。补充（2026-11-16 10:40轮，Javary324帖 + 官网帮助中心复核）：Free前$3000分档为$0–$1000 0.5%、$1000–$2000 1%、$2000–$3000 2%，Pro前$3000统一4%，超$3000后Free 0.25%、Pro 0.5%；但《Pulsar Pro》同页对照表写Free首$500为0.5%、之后一律0.25%，与前表Free 1%/2%分档互相矛盾，两篇均标“Updated this week”，以哪篇为准未定；Pro的4%是11月活动价、非标准费率；特定商户翻倍仅ChatGPT、Claude、X、Uber、Bolt五家，翻倍后Free 2%→4%（仅$2000–$3000档）、Pro 4%→8%；积分抵扣：25%/50%档100积分=$1、75%档112积分=$1、全额100%档125积分=$1（全额抵只值8折），单笔抵扣至少$0.5，退款以USDC到账。补充（2026-11-17 00:40轮，SecJack96帖 + Pulsar官网博客/活动条款复核）：Beyond Friday 11-16–22 为 Tech and gaming 周，参与品牌 PlayStation Store、Steam、MediaMarkt、Worten，Pro 会员在这些品牌消费享双倍返现（以 Pulsar Points 发放），每个商家最多 2 笔合规消费享双倍；“8%”为按 Pro 标准 4% 双倍推算，官方条款只写“双倍于适用标准返现率”，未直接写 8%。帖内首月返 10U、白色 Pro 卡、每月返现上限 100U 本次未在 Beyond Friday 公告/条款中逐条核查。"
+    },
+    {
+      "id": 1284,
+      "title": "U 卡黑五合集：etherfi / Wirex / OKX 均 11-30 到期",
+      "url": "https://x.com/SecJack96/status/2127206969027252613",
+      "author": "SecJack96",
+      "category": "金融卡券",
+      "score": 82,
+      "expiry_date": "2026-11-30",
+      "value": "etherfi 首$250返20%最高$50；Wirex 抽奖；OKX 额外返2%上限€20",
+      "notes": "82分：部分属实，三项均 11-30 到期。etherfi 属实（新 Cash 会员首$250消费返20%、最高返$50，注册期11-16–30、消费期11-23–30）；Wirex 属实但修正：共11名中奖者，仅1名大奖最高返$5000（返还最大一笔合格消费），其余10名各最高$250；OKX 属实（11-23–30，EEA 用户额外返2%、上限€20，官网页未直接打开、依据搜索摘要）。合集其余项目未证实。"
     },
     {
       "id": 1251,
@@ -4703,6 +4769,17 @@
       "notes": "81分（来源20/可验证25/价值13/时效15/风险8）。GitHub仓库 openfilm/openfilm 核实：MIT协议开源，最新版0.4.1，8.6k Stars、848 Forks（帖称“约4.4K Stars”已过时、实际更高）；中文README称“开源的 AI 视频智能体”，把Claude Code、Codex等任意编程智能体变成视频智能体，配放映/剪辑/画布/调色四个编辑器，可导出视频或把时间线带到Final Cut Pro、Premiere Pro、DaVinci Resolve。注意：①“国产”一说仓库未明示公司国籍，中文README与中文社区入口可作旁证、未证实；②用编程智能体做视频可能另需模型API费用。原帖全文未读到（X 403）。"
     },
     {
+      "id": 1279,
+      "title": "AI 工具福利合集：秒悟 Meoo / Rime / Infercom / Hanzo 免费档",
+      "url": "https://x.com/BlockInsight214/status/2127207728913449456",
+      "author": "BlockInsight214",
+      "category": "免费额度",
+      "score": 80,
+      "expiry_date": null,
+      "value": "Meoo 每日登录送2000积分+新人5000；Rime 每月$50额度免绑卡；Infercom €5免绑卡；Hanzo 免费档",
+      "notes": "80分：部分属实。Meoo 阿里云官方页证实（新人5000积分+每日登录2000积分）；Rime 官网证实每月$50额度免绑卡、按月重置不结转；Infercom €5免绑卡属实，90天过期未证实；Hanzo 免费档属实但具体金额未证实。原帖 X 打不开，合集后半部分未重抓。"
+    },
+    {
       "id": 1266,
       "title": "SmartHost 黑五闪促：KVM NVMe VPS $10.95/年（1核1G/10GB/1TB，45%折，码 BF2026-LLRF，终身价）",
       "url": "https://t.me/nodeseekc/1044140",
@@ -5746,6 +5823,28 @@
       "expiry_date": null,
       "value": "每周约30小时免费GPU，双T4合计32GB显存，不用绑卡；可跑Qwen3-Coder 30B量化版",
       "notes": "79分（来源22/可验证20/价值15/时效15/风险7）。已核实：Kaggle官方文档确认T4 x2（2×16GB）、每周约30小时、单次最长12小时、需手机验证、无需绑卡。注意：Kaggle可接受使用政策把与机器学习无关的跑服务列为滥用，长期挂Ollama对外提供接口有封号风险；30B量化版需自行调显存。"
+    },
+    {
+      "id": 1285,
+      "title": "DediRock 黑五大内存 VPS $24.99/年起（码后 $21.24）",
+      "url": "https://x.com/fwqgo_com/status/2127213189540741398",
+      "author": "fwqgo_com",
+      "category": "云服务器",
+      "score": 78,
+      "expiry_date": "2026-11-30",
+      "value": "1核8GB/20GB HDD/2TB月流量，码 BF2026 经常性85折后 $21.24/年；16GB $59.99、32GB $89.99",
+      "notes": "78分：部分属实。LowEndBox 与汇总文章确认 High-RAM 系列 $24.99/年起；修正：码 BF2026 后 8GB 实际 $21.24/年；官网黑五页未列 High-RAM 系列；流量翻倍是回官方 LET 活动帖附发票号申请（非工单），8GB 档翻倍后为 4TB（8TB 只对应 32GB 档）。"
+    },
+    {
+      "id": 1281,
+      "title": "Hyperbrowser 云端浏览器：Free 档 5,000 credits 免费",
+      "url": "https://x.com/KOF97AI/status/2127216062286680147",
+      "author": "KOF97AI",
+      "category": "免费额度",
+      "score": 78,
+      "expiry_date": null,
+      "value": "一次性5,000 credits（=$5，约50浏览器小时），1,000 credits=$1",
+      "notes": "78分：官方定价页证实，Hyperbrowser Free 档 $0 含 5,000 credits（=$5，约50浏览器小时）；注：一次性额度，用完须升级，非每月重置。"
     },
     {
       "id": 1225,
@@ -7396,6 +7495,39 @@
       "expiry_date": null,
       "value": "首月免费，约 10 美元；.env 外用法有风险",
       "notes": "评分 77 分（来源25/可验证20/价值12/时效15/风险5）。原帖与多方来源均已核实：腾讯 LightVela（轻量云云端 Agent）新用户首单免费 1 个月启航 AI 套餐，每月含 4500 AI 积分，平时标价 10 美元/月；国内站需实名认证，国际站免 KYC。注意两点：①原帖“4500积分3个月”未证实，官方口径是首月免费、每月 4500 积分；②原帖教的“从云存储下载 .env 文件当 API key 外用”属非官方用法，有被封号风险，不建议照搬。"
+    },
+    {
+      "id": 1283,
+      "title": "Extended 空投：30% TGE 全解锁，今晚 23:00 上线",
+      "url": "https://x.com/duola_eth/status/2127204256851890619",
+      "author": "duola_eth",
+      "category": "其他",
+      "score": 76,
+      "expiry_date": "2026-12-31",
+      "value": "3亿 XTEN 占总量30%，TGE 全解锁；盘前价约$0.15",
+      "notes": "76分：部分属实。Extended 空投规则证实（3亿 XTEN 占总量30%、TGE 全解锁；快照 11-06 已过，仅限快照前参与者申领；申领 11-29 开始，现货 11-30 15:00 UTC 即北京时间今晚 23:00 上线，须 12-31 前签署条款；盘前价约 $0.15）。Globe 及之后内容未证实。"
+    },
+    {
+      "id": 1282,
+      "title": "DartNode 黑五闪购独服 $99/年（双路 E5-2680 v4）",
+      "url": "https://x.com/fwqgo_com/status/2127233210337947649",
+      "author": "fwqgo_com",
+      "category": "云服务器",
+      "score": 76,
+      "expiry_date": "2026-12-01",
+      "value": "双路 E5-2680 v4（28核/56线程），1Gbps 无限流量；另有 $49/年闪购曾出现",
+      "notes": "76分：部分属实。第三方汇总证实 $99/年 Dual E5-2680 v4/16GB/256GB SSD 闪购存在，CPU 规格与帖子一致；官网黑五页被 Cloudflare 拦截未直接打开，续费价与“硬件升级一次性买断、续费锁死原价”、无限流量未证实。另：NodeSeek 摘要显示 $49/年同款闪购曾出现。"
+    },
+    {
+      "id": 1274,
+      "title": "Awesome ChatGPT Prompts（prompts.chat）免费开源提示词库",
+      "url": "https://x.com/tantanyuli/status/2127208238575751345",
+      "author": "tantanyuli",
+      "category": "软件工具",
+      "score": 76,
+      "expiry_date": null,
+      "value": "17.9万星免费开源提示词库，源码 MIT、提示词数据 CC0",
+      "notes": "76分：GitHub f/prompts.chat 核实，178,870 stars、22,779 forks，免费开源（源码 MIT、提示词数据 CC0），与帖子数据一致。"
     },
     {
       "id": 1249,
