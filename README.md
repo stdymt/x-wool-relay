@@ -2,13 +2,12 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-02T02:45:05+08:00　|　条目数：1294　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-02T04:46:40+08:00　|　条目数：1296　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-02 02:40 轮）
+## 本轮新增（2026-12-02 04:40 轮）
 
-- 83 分：book-to-skill：把技术书转成 Agent Skill 的开源工具（GitHub 3.6 万星） — https://x.com/tantanyuli/status/2127814734942544121
-- 77 分：Ghostdrive 激励测试网：做任务赚积分，主网按 9.63% 社区份额兑换 DRIVE — https://t.me/airdrop_alert_dot_com/3685
-- 65 分：ZZ公益站：Linux.do 登录送 5 额度，可用 GPT-6.2 Astra/Sol（抽 100 额度至 12-05） — https://t.me/baipiaofl/67146
+- 80 分：Antigravity 条款更新：违规只暂停 Antigravity，不影响整个 Google 账号 — https://x.com/Xigle8/status/2127807678261117230
+- 75 分：600元起步自建出海物理专机：二手 Pixel 7 + 内置免费 Google VPN — https://x.com/KOF97AI/status/2127808199323681101
 
 ## 全部条目（按分数从高到低）
 
@@ -533,6 +532,7 @@
 | 80 | Google Gemini Notebook API 公开预览期免费（个人账号，含 MCP） | OnlyJettTian | https://x.com/OnlyJettTian/status/2127651409550336093 |
 | 80 | Jtti站长赞助计划：月访1000起领免费云服务器（港/美/新/日，3~36个月） | 404jsh | https://x.com/404jsh/status/2127696259792425433 |
 | 80 | NodeSupport 免费香港VPS赞助计划（NodeSeek×YxVM，博客/开源/频道/App可申，四档1C~4C） | 404jsh | https://x.com/404jsh/status/2127693917298872459 |
+| 80 | Antigravity 条款更新：违规只暂停 Antigravity，不影响整个 Google 账号 | Xigle8 | https://x.com/Xigle8/status/2127807678261117230 |
 | 79 | Kaggle免费GPU双T4跑30B编程大模型 | Lovislexus | https://x.com/Lovislexus/status/2119595831036960924 |
 | 79 | 美团LongCat 2.5在OpenCode限时免费：每天100次，零数据保留 | Lniosytest | https://x.com/Lniosytest/status/2119805912919515271 |
 | 79 | HeyGen Voice Turbo 语音 API 免费到 11 月 30 日：$0/百万字符，免绑卡 | lovethelife2333 | https://x.com/lovethelife2333/status/2120743437561438572 |
@@ -810,6 +810,7 @@
 | 75 | OpenAI美加大学生领$100 Codex积分（ChatGPT用量包、非API余额） | KOF97AI | https://x.com/KOF97AI/status/2127545047067635933 |
 | 75 | ExtraOrbital免费档免绑卡（一键配数据库/存储/模型网关） | KOF97AI | https://x.com/KOF97AI/status/2127564763354005836 |
 | 75 | 招行万事达人民币IC借记卡：0年费0货币转换费，境外消费返0.5% | OnlyJettTian | https://x.com/OnlyJettTian/status/2127603593553363244 |
+| 75 | 600元起步自建出海物理专机：二手 Pixel 7 + 内置免费 Google VPN | KOF97AI | https://x.com/KOF97AI/status/2127808199323681101 |
 | 74 | 10个免费工具凑一套AI工作室 | Lovislexus | https://x.com/Lovislexus/status/2119610928572350576 |
 | 74 | RackNerd 年付 $21.99：1核1G/20G SSD/每月3TB 流量 KVM（续费同价） | Lovislexus | https://x.com/Lovislexus/status/2120371448170881199 |
 | 74 | VPS.Taxi 新加坡 ISP VPS：1核1G/4TB 年付$40（续费同价） | fwqgo_com | https://x.com/fwqgo_com/status/2120709533999968354 |
