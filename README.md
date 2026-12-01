@@ -2,15 +2,11 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-01 08:59:22 +08:00　|　条目数：1250　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-01 09:44:59 +08:00　|　条目数：1251　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-01 08:40 轮）
+## 本轮新增（2026-12-01 09:40 轮）
 
-- 80分 | DartNode网一闪购：双路E5-2680 v4独服$129/年（续费同价，仅10台） | fwqgo_com | https://x.com/fwqgo_com/status/2127555074109177908
-- 80分 | DediRock 4K Write 256GB SSD年付$28.99（码后$24.64） | fwqgo_com | https://x.com/fwqgo_com/status/2127545714334953814
-- 75分 | OpenAI美加大学生领$100 Codex积分（ChatGPT用量包、非API余额） | KOF97AI | https://x.com/KOF97AI/status/2127545047067635933
-- 72分 | 中银内地银联卡Apple Pay充值八达通立减HK$46.96 | 白嫖福利推送 | https://t.me/baipiaofl/66986
-- 60分 | Grok Bot免费用户云电脑7/24运行（8CPU/16G/128G） | BlockInsight214 | https://x.com/BlockInsight214/status/2127541906200842474
+- 80分 | bero-host圣诞日历：签到开满15扇门领€3余额（首日.de域名€2.99/年） | NodeSeek官方频道 | https://t.me/nodeseekc/1046998
 
 ## 全部条目（按分数从高到低）
 
@@ -440,6 +436,7 @@
 | 81 | figures4papers：给 Codex/Claude Code/Cursor 的论文绘图 Skill（12.3k Star，CC BY-NC 仅限非商业） | tantanyuli | https://x.com/tantanyuli/status/2123791474378551637 |
 | 81 | LunaRoute Pro免费试用7天：$99/月档，含GLM 5.3/DeepSeek 4.1 Flash（需绑卡，到期自动扣费） | yedabinbinah | https://x.com/yedabinbinah/status/2123685996328054919 |
 | 81 | OpenFilm开源AI视频剪辑：把编程智能体变成视频智能体（MIT，8.6k Stars） | KOF97AI | https://x.com/KOF97AI/status/2123581474775658977 |
+| 80 | bero-host圣诞日历：签到开满15扇门领€3余额（首日.de域名€2.99/年） | NodeSeek官方频道 | https://t.me/nodeseekc/1046998 |
 | 80 | DartNode网一闪购：双路E5-2680 v4独服$129/年（续费同价，仅10台） | fwqgo_com | https://x.com/fwqgo_com/status/2127555074109177908 |
 | 80 | DediRock 4K Write 256GB SSD年付$28.99（码后$24.64） | fwqgo_com | https://x.com/fwqgo_com/status/2127545714334953814 |
 | 80 | RakSmart硅谷精品CN2 VPS $49.90/年：2核4G/50G NVMe/1T流量 | fwqgo_com | https://x.com/fwqgo_com/status/2127305242861764811 |
