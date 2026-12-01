@@ -1,5 +1,5 @@
 {
-  "count": 1294,
+  "count": 1296,
   "items": [
     {
       "id": 651,
@@ -5711,6 +5711,17 @@
       "notes": "80分（来源25/可验证22/价值14/时效10/风险9）。核实：NodeSeek官方公告post-305185+StockVPS测评证实：NodeSeek社区与YxVM合办免费赞助计划，四档HKECO（1C/767MB~4C/4G），博客/频道/开源项目/App四类可申，开源200星起基础档；X原文截断（'1核'处断），核心事实已由官方来源核实。"
     },
     {
+      "id": 1386,
+      "title": "Antigravity 条款更新：违规只暂停 Antigravity，不影响整个 Google 账号",
+      "url": "https://x.com/Xigle8/status/2127807678261117230",
+      "author": "Xigle8",
+      "category": "软件工具",
+      "score": 80,
+      "expiry_date": null,
+      "value": "主号登 Antigravity 的封号风险解除：违规只影响 Antigravity 本身，可申诉",
+      "notes": "80分（来源25/可验证22/价值10/时效13/风险10）。核实：9to5Google / Android Police / Dealroom / FourWeekMBA 证实：Google 12-01 更新 Antigravity 服务条款第 6 条，违规只暂停 Antigravity 使用权、有申诉恢复路，不影响整个 Google 账号；另明确允许经支持接口在第三方 harness 中调用。原文后半截截断，关键事实已由多家媒体证实。"
+    },
+    {
       "id": 16,
       "title": "Kaggle免费GPU双T4跑30B编程大模型",
       "url": "https://x.com/Lovislexus/status/2119595831036960924",
@@ -8756,6 +8767,17 @@
       "expiry_date": null,
       "value": "0年费、0货币转换费、境外消费返0.5%，人民币直接结算",
       "notes": "75分（来源25/可验证20/价值12/时效10/风险8）。核实：多方印证（xiaoz.org实测攻略+LINUX DO讨论）——招行万事达人民币IC借记卡（534293开头，白金卡组织等级）：0年费、境外消费直接人民币结算无货币转换费、境外消费返0.5%，可绑PayPal/支付宝/微信，境外每月首笔取现免费。注意：0.5%返现为限时活动、非长期政策；是借记卡非信用卡，须有招行账户；与中行2233卡相比返现低但政策稳定。"
+    },
+    {
+      "id": 1387,
+      "title": "600元起步自建出海物理专机：二手 Pixel 7 + 内置免费 Google VPN",
+      "url": "https://x.com/KOF97AI/status/2127808199323681101",
+      "author": "KOF97AI",
+      "category": "其他",
+      "score": 75,
+      "expiry_date": null,
+      "value": "二手 Pixel 7 约¥600起，内置 Google VPN 免费（免订阅）；不可选服务器国家",
+      "notes": "75分（来源25/可验证20/价值12/时效10/风险8）。核实：搜索证实 Google One VPN 已于 2024-06-20 停用，但 Pixel 7+ 系统级 Google VPN 仍免费（2026-12-01 更新文章）；帖中“Google One VPN”叫法过时、实质成立。注意：Google VPN 不可选服务器国家，出海用途有限；二手 Pixel 7 约¥600起，物理 SIM+eSIM 双卡、接码漫游方便。无截止。"
     },
     {
       "id": 15,
@@ -14239,5 +14261,5 @@
   "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
   "source": "X 羊毛自动化收集 + 人工审计",
   "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
-  "updated_at": "2026-12-02T02:45:05+08:00"
+  "updated_at": "2026-12-02T04:46:40+08:00"
 }
