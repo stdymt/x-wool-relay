@@ -2,11 +2,11 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-01T17:42:46+08:00　|　条目数：1276　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-01T18:44:00+08:00　|　条目数：1282　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-01 15:40 轮）
+## 本轮新增（2026-12-01 18:40 轮）
 
-本轮新增 1 条：id1367 Zilch 英国卡开户领 £10 Rewards、可绑甲骨文（73分）。
+本轮新增 6 条：id1368 Jtti站长赞助计划：月访1000起领免费云服务器（港/美/新/日，3~36个月）（80分）、id1369 NodeLoc预告：12-02晚8点放免费2C6G机（洛杉矶9950X，VPS+容器两种）（73分）、id1370 is*hosting Hosting for Good：开源项目/非营利免费VPS或独服12个月（可续）（82分）、id1371 puff.ee免费设备样机生成：免注册、本地渲染、无水印（68分）、id1372 NodeSupport 免费香港VPS赞助计划（NodeSeek×YxVM，博客/开源/频道/App可申，四档1C~4C）（80分）、id1373 CubePath开源赞助：每月最高$100 VPS额度，发12个月（GitHub 100星起）（82分）。
 
 ## 全部条目（按分数从高到低）
 
@@ -415,6 +415,8 @@
 | 82 | Prized云电脑：新号送$30额度，免绑卡 | 白嫖福利推送 | https://t.me/baipiaofl/67008 |
 | 82 | Live2D学割新增nizima LIVE年付80% OFF（至2027-03-31） | KOF97AI | https://x.com/KOF97AI/status/2127573787076178287 |
 | 82 | WorkBuddy 12月礼物：DeepSeek V4.1 Flash 与 Hy4 Flash 限时免费（12-01至12-14） | yedabinbinah | https://x.com/yedabinbinah/status/2127635566443569389 |
+| 82 | is*hosting Hosting for Good：开源项目/非营利免费VPS或独服12个月（可续） | 404jsh | https://x.com/404jsh/status/2127694177404428723 |
+| 82 | CubePath开源赞助：每月最高$100 VPS额度，发12个月（GitHub 100星起） | 404jsh | https://x.com/404jsh/status/2127693759605551451 |
 | 81 | OpenFilm开源AI视频剪辑：把编程智能体变成视频智能体（MIT，8.6k Stars） | KOF97AI | https://x.com/KOF97AI/status/2123581474775658977 |
 | 81 | LunaRoute Pro免费试用7天：$99/月档，含GLM 5.3/DeepSeek 4.1 Flash（需绑卡，到期自动扣费） | yedabinbinah | https://x.com/yedabinbinah/status/2123685996328054919 |
 | 81 | figures4papers：给 Codex/Claude Code/Cursor 的论文绘图 Skill（12.3k Star，CC BY-NC 仅限非商业） | tantanyuli | https://x.com/tantanyuli/status/2123791474378551637 |
@@ -521,6 +523,8 @@
 | 80 | You.com API免费$100额度（注册$10+验证$90，免绑卡） | KOF97AI | https://x.com/KOF97AI/status/2127562095722201480 |
 | 80 | 永久免费二级域名 kdns.fr，可托管 Cloudflare | 白嫖福利推送 | https://t.me/baipiaofl/67011 |
 | 80 | Google Gemini Notebook API 公开预览期免费（个人账号，含 MCP） | OnlyJettTian | https://x.com/OnlyJettTian/status/2127651409550336093 |
+| 80 | Jtti站长赞助计划：月访1000起领免费云服务器（港/美/新/日，3~36个月） | 404jsh | https://x.com/404jsh/status/2127696259792425433 |
+| 80 | NodeSupport 免费香港VPS赞助计划（NodeSeek×YxVM，博客/开源/频道/App可申，四档1C~4C） | 404jsh | https://x.com/404jsh/status/2127693917298872459 |
 | 79 | Kaggle免费GPU双T4跑30B编程大模型 | Lovislexus | https://x.com/Lovislexus/status/2119595831036960924 |
 | 79 | 美团LongCat 2.5在OpenCode限时免费：每天100次，零数据保留 | Lniosytest | https://x.com/Lniosytest/status/2119805912919515271 |
 | 79 | HeyGen Voice Turbo 语音 API 免费到 11 月 30 日：$0/百万字符，免绑卡 | lovethelife2333 | https://x.com/lovethelife2333/status/2120743437561438572 |
@@ -867,6 +871,7 @@
 | 73 | Dotdotnetworks洛杉矶CN2 GIA VPS $29.9/年：2核1G/20G NVMe/500G流量，续费同价 | fwqgo_com | https://x.com/fwqgo_com/status/2127389945673429353 |
 | 73 | Opper 上线 Kolibri 1.1：免费试用一周（75B 开源 MoE） | KOF97AI | https://x.com/KOF97AI/status/2127646272844968167 |
 | 73 | Zilch 英国卡开户领 £10 Rewards，可绑甲骨文 | NodeSeek官方频道 | https://t.me/nodeseekc/1048450 |
+| 73 | NodeLoc预告：12-02晚8点放免费2C6G机（洛杉矶9950X，VPS+容器两种） | 白嫖福利推送 | https://t.me/baipiaofl/67085 |
 | 72 | AI 免费资源清单：Simular Box、Kaggle、Codespaces 等 6 项 | Lovislexus | https://x.com/Lovislexus/status/2119565631079219294 |
 | 72 | Cloady 免费小服务器跑 24 小时青龙面板（不绑卡） | leeking420 | https://x.com/leeking420/status/2119621455420026882 |
 | 72 | OpenRouter 免费隐秘模型 stealth/crouton-alpha，1M 上下文写代码 | Aisiverto | https://x.com/Aisiverto/status/2119624900797440055 |
@@ -1100,6 +1105,7 @@
 | 68 | SpaceXAI 146个Grok Bot模板免费放出（另有700+社区模板） | tantanyuli | https://x.com/tantanyuli/status/2127392453053260183 |
 | 68 | DartNode已开通机器可免费邮箱push（预售订单除外） | NodeSeek官方频道 | https://t.me/nodeseekc/1046811 |
 | 68 | 德国 Uberspace 首月免费 Linux Shell（免绑卡，之后自选月费 €6 起） | 404jsh | https://x.com/404jsh/status/2127625545668325729 |
+| 68 | puff.ee免费设备样机生成：免注册、本地渲染、无水印 | 白嫖福利推送 | https://t.me/baipiaofl/67082 |
 | 67 | Muse 注册门槛放宽？邮箱注册，部分用户免绑卡 | Lovislexus | https://x.com/Lovislexus/status/2119475670468415544 |
 | 67 | 京东PLUS 1积分+0.1元兑智谱AI会员周卡（5000积分，约2000万+tokens） | NodeSeek官方频道 | https://t.me/nodeseekc/999068 |
 | 67 | Plasma One 会员调整 11 月 11 日生效：免费 Core 11 月 16 日到期降级（返现口径待官方确认） | mjjwiki | https://x.com/mjjwiki/status/2120142277171667356 |
