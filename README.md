@@ -2,12 +2,17 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-01T11:46:37+08:00　|　条目数：1259　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-01T12:51:47+08:00　|　条目数：1266　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-01 11:40 轮）
+## 本轮新增（2026-12-01 12:40 轮）
 
-- 80分 | 永久免费二级域名 kdns.fr，可托管 Cloudflare | 白嫖福利推送 | https://t.me/baipiaofl/67011
-- 79分 | DartNode Mac mini M4 24GB/512GB $799/年补货（32GB/256GB $899/年） | NodeSeek官方频道 | https://t.me/nodeseekc/1047350
+- 86分 | DartNode网一闪购：Ryzen 9 9950X独享2核VDS $119/年（12-14GB/130-158GB，续费同价，仅剩1台） | fwqgo_com | https://x.com/fwqgo_com/status/2127615678723326144
+- 86分 | DartNode网一闪购：VDS Pro 5核独享Xeon $99/年（18GB/70-140GB，续费同价，仅剩7台） | fwqgo_com | https://x.com/fwqgo_com/status/2127615002635018329
+- 78分 | LiveKit Cloud免费Build档：每月1000分钟语音Agent+$2.50推理额度，免绑卡 | BlockInsight214 | https://x.com/BlockInsight214/status/2127596295254687986
+- 75分 | 招行万事达人民币IC借记卡：0年费0货币转换费，境外消费返0.5% | OnlyJettTian | https://x.com/OnlyJettTian/status/2127603593553363244
+- 72分 | X Premium 12月特惠：前2个月5折，Grok套餐$30包2个月（含Grok Bot/Chat/Build+蓝标） | yedabinbinah | https://x.com/yedabinbinah/status/2127605179436699716
+- 71分 | 英国Zopa银行开户：走邀请链接开Biscuit账户，30天内刷满3笔得£20（至12-30） | 白嫖福利推送 | https://t.me/baipiaofl/67033
+- 69分 | 西班牙Simyo eSIM保号卡：开卡€3.5起，月租可调0€，每3个月充€1保号（护照实名） | DocOfCard Channel | https://t.me/DocOfCard_Channel/2582
 
 ## 全部条目（按分数从高到低）
 
@@ -173,6 +178,8 @@
 | 86 | OpenArt 黑五最高 40% off（年付，视频模型 Pro/Wonder 5 折） | KOF97AI | https://x.com/KOF97AI/status/2126355364052611532 |
 | 86 | SMTPDog黑五Lite $4：11000封/12个月/1000域名（截止11-30） | 白嫖福利推送 | https://t.me/baipiaofl/66669 |
 | 86 | DeepSeek V4.1 Flash 在 WorkBuddy 国际版免费使用（12月1日–12月14日） | 白嫖福利推送 | https://t.me/baipiaofl/66984 |
+| 86 | DartNode网一闪购：Ryzen 9 9950X独享2核VDS $119/年（12-14GB/130-158GB，续费同价，仅剩1台） | fwqgo_com | https://x.com/fwqgo_com/status/2127615678723326144 |
+| 86 | DartNode网一闪购：VDS Pro 5核独享Xeon $99/年（18GB/70-140GB，续费同价，仅剩7台） | fwqgo_com | https://x.com/fwqgo_com/status/2127615002635018329 |
 | 85 | ClipSeek：一句话搜无版权免费视频、照片、插画素材 | tantanyuli | https://x.com/tantanyuli/status/2119646663044157466 |
 | 85 | 开源 ccteam：把 Claude Code、Codex、Grok、Kimi 编成一队派活 | tantanyuli | https://x.com/tantanyuli/status/2119662014465532370 |
 | 85 | 阿里云ESA+腾讯EdgeOne免费CDN：永久免费套餐，1个免费站点 | Lovislexus | https://x.com/Lovislexus/status/2119745142727074087 |
@@ -585,6 +592,7 @@
 | 78 | DediRock 黑五大内存 VPS $24.99/年起（码后 $21.24） | fwqgo_com | https://x.com/fwqgo_com/status/2127213189540741398 |
 | 78 | PixVerse国际版黑五：年付首年最高59% off（至12-01 15:59），会员模型最高9折延至12-07 | KOF97AI | https://x.com/KOF97AI/status/2127430272622993494 |
 | 78 | Kiro个人付费订阅用户送10000积分（12-02到账，2027-01-31前有效） | yedabinbinah | https://x.com/yedabinbinah/status/2127574655464862164 |
+| 78 | LiveKit Cloud免费Build档：每月1000分钟语音Agent+$2.50推理额度，免绑卡 | BlockInsight214 | https://x.com/BlockInsight214/status/2127596295254687986 |
 | 77 | 腾讯 LightVela 新用户首月免费：4500 AI 积分 | yedabinbinah | https://x.com/yedabinbinah/status/2119462302240121289 |
 | 77 | 开源 Toonflow：两小时做一部 AI 短剧的工具 | tantanyuli | https://x.com/tantanyuli/status/2119493906794529019 |
 | 77 | 华为云小红书活动 200 元券有货了：6 个月国内/7 个月新加坡服务器 | yedabinbinah | https://x.com/yedabinbinah/status/2119575005327679850 |
@@ -789,6 +797,7 @@
 | 75 | DartNode开源赞助：GitHub仓库1000+星申免费VPS（须审核） | 404jsh | https://x.com/404jsh/status/2127359729362145373 |
 | 75 | OpenAI美加大学生领$100 Codex积分（ChatGPT用量包、非API余额） | KOF97AI | https://x.com/KOF97AI/status/2127545047067635933 |
 | 75 | ExtraOrbital免费档免绑卡（一键配数据库/存储/模型网关） | KOF97AI | https://x.com/KOF97AI/status/2127564763354005836 |
+| 75 | 招行万事达人民币IC借记卡：0年费0货币转换费，境外消费返0.5% | OnlyJettTian | https://x.com/OnlyJettTian/status/2127603593553363244 |
 | 74 | 10个免费工具凑一套AI工作室 | Lovislexus | https://x.com/Lovislexus/status/2119610928572350576 |
 | 74 | RackNerd 年付 $21.99：1核1G/20G SSD/每月3TB 流量 KVM（续费同价） | Lovislexus | https://x.com/Lovislexus/status/2120371448170881199 |
 | 74 | VPS.Taxi 新加坡 ISP VPS：1核1G/4TB 年付$40（续费同价） | fwqgo_com | https://x.com/fwqgo_com/status/2120709533999968354 |
@@ -959,6 +968,7 @@
 | 72 | 100x-engineer-skill：前Cursor工程师的形式化验证编码Skill，开源免费（2,050 star） | KOF97AI | https://x.com/KOF97AI/status/2127198383307915743 |
 | 72 | 万兴Filmora日本黑五：永续授权减¥1,500、10万AI积分减¥17,500（至12-08） | KOF97AI | https://x.com/KOF97AI/status/2127421505919451572 |
 | 72 | 中银内地银联卡Apple Pay充值八达通立减HK$46.96 | 白嫖福利推送 | https://t.me/baipiaofl/66986 |
+| 72 | X Premium 12月特惠：前2个月5折，Grok套餐$30包2个月（含Grok Bot/Chat/Build+蓝标） | yedabinbinah | https://x.com/yedabinbinah/status/2127605179436699716 |
 | 71 | 搬瓦工大阪 Equinix Ultra：$49.99/月，2核2G/40G SSD/500G流量（延迟与流媒体说法未证实） | fwqgo_com | https://x.com/fwqgo_com/status/2123634943838564863 |
 | 71 | buzzchain测试网：质押领验证者NFT分$BUZZ（发帖无奖励，BGE待定） | duola_eth | https://x.com/duola_eth/status/2123685840467702247 |
 | 71 | AWS Quick 免费档+30天Plus试用 | fwqgo_com | https://x.com/fwqgo_com/status/2124179865880641740 |
@@ -969,6 +979,7 @@
 | 71 | BudgetPixel免费档每月300 credits（仅够约5-6张图） | KOF97AI | https://x.com/KOF97AI/status/2126586309666025692 |
 | 71 | switched.cloud 免费 VPS：3 天 Runtime 开局，做任务赚币续命 | 白嫖福利推送 | https://t.me/baipiaofl/66809 |
 | 71 | FreeModel免费AI API：每月100万Token免绑卡，8个模型含GPT-6.2与Claude Haiku 5.5 | Lovislexus | https://x.com/Lovislexus/status/2127492873645953128 |
+| 71 | 英国Zopa银行开户：走邀请链接开Biscuit账户，30天内刷满3笔得£20（至12-30） | 白嫖福利推送 | https://t.me/baipiaofl/67033 |
 | 70 | Rewind for X：自动记录刷过的 X 帖子，侧栏回看可搜索（免费浏览器插件） | 0xjackkk | https://x.com/0xjackkk/status/2119875886984077621 |
 | 70 | 开源 PerkRadar：本地运行的羊毛线索聚合器，每 2 小时自动整理免费领取与限时优惠 | 白嫖福利推送 | https://t.me/baipiaofl/64190 |
 | 70 | 学生认证福利汇总：Azure $100、GlaDOS 每月100G、GitHub学生包3域名、JetBrains全家桶免费 | Lovislexus | https://x.com/Lovislexus/status/2119950665992560767 |
@@ -1055,6 +1066,7 @@
 | 69 | Pulsar Money黑五：Pro年付送5个月（返50U积分口径未证实，截止11-30） | SecJack96 | https://x.com/SecJack96/status/2126650241168691364 |
 | 69 | V6VPS 香港 HK-V6 Nano：$2/月（1核512M/5GB/1TB），V6VPS80 码 8 折至 11-30 | NodeSeek官方频道 | https://t.me/nodeseekc/1043561 |
 | 69 | Google人工解封申诉入口：Antigravity停用申诉表（官方表单） | 0xjackkk | https://x.com/0xjackkk/status/2127255282267066747 |
+| 69 | 西班牙Simyo eSIM保号卡：开卡€3.5起，月租可调0€，每3个月充€1保号（护照实名） | DocOfCard Channel | https://t.me/DocOfCard_Channel/2582 |
 | 68 | Pionex Card（派网卡）：虚拟卡免开卡费/年费，Visa 返现 1% 抵手续费、卡内 USDT 享 5% 年化（大陆办不了） | Javary324 | https://x.com/Javary324/status/2120387965293617361 |
 | 68 | Awesome Cloudflare Self-Hosted：用免费 Workers/D1/R2 替代付费 SaaS 的开源整理 | tantanyuli | https://x.com/tantanyuli/status/2123237574579749228 |
 | 68 | muse.ai 邮箱免费用户已能开：灰度进行中，三字母手柄仍有 | 白嫖福利推送 | https://t.me/baipiaofl/65450 |
