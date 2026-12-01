@@ -2,11 +2,13 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-02T00:46:37+08:00　|　条目数：1291　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-02T02:45:05+08:00　|　条目数：1294　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-02 00:40 轮）
+## 本轮新增（2026-12-02 02:40 轮）
 
-- 65 分：12月免费领网易云音乐黑胶会员卡（邀请官链接领1个月） — https://t.me/baipiaofl/67124
+- 83 分：book-to-skill：把技术书转成 Agent Skill 的开源工具（GitHub 3.6 万星） — https://x.com/tantanyuli/status/2127814734942544121
+- 77 分：Ghostdrive 激励测试网：做任务赚积分，主网按 9.63% 社区份额兑换 DRIVE — https://t.me/airdrop_alert_dot_com/3685
+- 65 分：ZZ公益站：Linux.do 登录送 5 额度，可用 GPT-6.2 Astra/Sol（抽 100 额度至 12-05） — https://t.me/baipiaofl/67146
 
 ## 全部条目（按分数从高到低）
 
@@ -306,6 +308,7 @@
 | 83 | 免费云电脑合集：UpCloud黑五$500额度 / AccuWeb首月免费 / Fly.io每月$5 | BlockInsight214 | https://x.com/BlockInsight214/status/2127238437539356782 |
 | 83 | 阿里百炼新人额度：70+模型每款100万Token免费90天（须实名，仅北京地域） | BlockInsight214 | https://x.com/BlockInsight214/status/2127288838309781531 |
 | 83 | Rime 语音 API 免费档：每月 $50 用量、免绑卡（TTS/语音对话） | KOF97AI | https://x.com/KOF97AI/status/2127724444689019312 |
+| 83 | book-to-skill：把技术书转成 Agent Skill 的开源工具（GitHub 3.6 万星） | tantanyuli | https://x.com/tantanyuli/status/2127814734942544121 |
 | 82 | Google Colab 免费版可用 16GB 显存 T4（另有 TPU） | Lovislexus | https://x.com/Lovislexus/status/2119465791674540075 |
 | 82 | Kaggle 免费 2 张 T4 GPU（每张 16GB），每周约 30 小时 | Lovislexus | https://x.com/Lovislexus/status/2119573181153632464 |
 | 82 | UnoRouter 新增 8 个免费端点（含 GPT 5.6 Luna），免绑卡 | BlockInsight214 | https://x.com/BlockInsight214/status/2119560092454699231 |
@@ -719,6 +722,7 @@
 | 77 | MengMa AI 公益API：注册送100余额，每天加赠保底30 | 白嫖福利推送 | https://t.me/baipiaofl/66850 |
 | 77 | mobile-agent-testers：GitHub免费Runner上20个AI测试员并行跑iOS/Android模拟器（MIT，2,761 star） | KOF97AI | https://x.com/KOF97AI/status/2127202592476541203 |
 | 77 | Google AI Pro 土区前3个月每月219.99里拉（约30元/月） | NodeSeek官方频道 | https://t.me/nodeseekc/1045052 |
+| 77 | Ghostdrive 激励测试网：做任务赚积分，主网按 9.63% 社区份额兑换 DRIVE | AirdropAlert-com | https://t.me/airdrop_alert_dot_com/3685 |
 | 76 | TZERO 测试网空投：$T0 的 11% 用于空投（Season 0 占 5%，需 500 积分） | AirdropAlert-com | Crypto Airdrops for Everyone | https://t.me/airdrop_alert_dot_com/3653 |
 | 76 | AlexHost黑五：VPS 30%循环折扣码30BF，仅英/罗/保三地，限量60台 | NodeSeek官方频道 | https://t.me/nodeseekc/1021343 |
 | 76 | 免费开源可视化提示词库：AI绘画服饰/姿态/机位（Deeyu/ai-costume-gallery-zh） | KOF97AI | https://x.com/KOF97AI/status/2123734998151008530 |
@@ -1206,6 +1210,7 @@
 | 65 | Nodaroo免费领超大容器（注册送100积分可升级配置） | 白嫖福利推送 | https://t.me/baipiaofl/67089 |
 | 65 | 非美居民经Juntos Avanzamos认证信用社开美国银行账户 | KOF97AI | https://x.com/KOF97AI/status/2127769174168813598 |
 | 65 | 12月免费领网易云音乐黑胶会员卡（邀请官链接领1个月） | 白嫖福利推送 | https://t.me/baipiaofl/67124 |
+| 65 | ZZ公益站：Linux.do 登录送 5 额度，可用 GPT-6.2 Astra/Sol（抽 100 额度至 12-05） | 白嫖福利推送 | https://t.me/baipiaofl/67146 |
 | 64 | DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90 | fwqgo_com | https://x.com/fwqgo_com/status/2120313054583988549 |
 | 64 | 华为云免费小鸡：每天签到做任务攒积分换代金券续费（基本无限续费） | 白嫖福利推送 | https://t.me/baipiaofl/64679 |
 | 64 | Altare 免费云：Minecraft/应用托管 4GB 内存免费（帖子说的 6G 内存+10G 硬盘不属实） | 白嫖福利推送 | https://t.me/baipiaofl/65436 |
