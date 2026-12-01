@@ -2,16 +2,12 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-01T10:49:44+08:00　|　条目数：1257　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-01T11:46:37+08:00　|　条目数：1259　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-01 10:40 轮）
+## 本轮新增（2026-12-01 11:40 轮）
 
-- 87分 | DartNode网一闪购：双路E5-2680 v4独服$199买断+$69/年（12TB存储版） | fwqgo_com | https://x.com/fwqgo_com/status/2127584350644711441
-- 82分 | Live2D学割新增nizima LIVE年付80% OFF（至2027-03-31） | KOF97AI | https://x.com/KOF97AI/status/2127573787076178287
-- 82分 | Prized云电脑：新号送$30额度，免绑卡 | 白嫖福利推送 | https://t.me/baipiaofl/67008
-- 80分 | You.com API免费$100额度（注册$10+验证$90，免绑卡） | KOF97AI | https://x.com/KOF97AI/status/2127562095722201480
-- 78分 | Kiro个人付费订阅用户送10000积分（12-02到账，2027-01-31前有效） | yedabinbinah | https://x.com/yedabinbinah/status/2127574655464862164
-- 75分 | ExtraOrbital免费档免绑卡（一键配数据库/存储/模型网关） | KOF97AI | https://x.com/KOF97AI/status/2127564763354005836
+- 80分 | 永久免费二级域名 kdns.fr，可托管 Cloudflare | 白嫖福利推送 | https://t.me/baipiaofl/67011
+- 79分 | DartNode Mac mini M4 24GB/512GB $799/年补货（32GB/256GB $899/年） | NodeSeek官方频道 | https://t.me/nodeseekc/1047350
 
 ## 全部条目（按分数从高到低）
 
@@ -521,6 +517,7 @@
 | 80 | DartNode网一闪购：双路E5-2680 v4独服$129/年（续费同价，仅10台） | fwqgo_com | https://x.com/fwqgo_com/status/2127555074109177908 |
 | 80 | bero-host圣诞日历：签到开满15扇门领€3余额（首日.de域名€2.99/年） | NodeSeek官方频道 | https://t.me/nodeseekc/1046998 |
 | 80 | You.com API免费$100额度（注册$10+验证$90，免绑卡） | KOF97AI | https://x.com/KOF97AI/status/2127562095722201480 |
+| 80 | 永久免费二级域名 kdns.fr，可托管 Cloudflare | 白嫖福利推送 | https://t.me/baipiaofl/67011 |
 | 79 | Kaggle免费GPU双T4跑30B编程大模型 | Lovislexus | https://x.com/Lovislexus/status/2119595831036960924 |
 | 79 | 美团LongCat 2.5在OpenCode限时免费：每天100次，零数据保留 | Lniosytest | https://x.com/Lniosytest/status/2119805912919515271 |
 | 79 | HeyGen Voice Turbo 语音 API 免费到 11 月 30 日：$0/百万字符，免绑卡 | lovethelife2333 | https://x.com/lovethelife2333/status/2120743437561438572 |
@@ -550,6 +547,7 @@
 | 79 | OpenMotion：Claude Motion / 剪映开源平替，参考视频转可编辑动效（Apache 2.0，17,588 star） | Ylj158852 | https://x.com/Ylj158852/status/2127197011439190298 |
 | 79 | SpartanHost 闪购：2核 Ryzen 7950X/2GB/25GB NVMe $30/年（德州，限量8台，码 bf2026flash-63EQNA2WPE） | NodeSeek官方频道 | https://t.me/nodeseekc/1044062 |
 | 79 | Alwaysdata终身免费托管：1/4核256MB/1GB SSD，注册须验证信用卡 | Lovislexus | https://x.com/Lovislexus/status/2127350332292489498 |
+| 79 | DartNode Mac mini M4 24GB/512GB $799/年补货（32GB/256GB $899/年） | NodeSeek官方频道 | https://t.me/nodeseekc/1047350 |
 | 78 | Upstash Box 免费层：每月 5 小时 AI Agent 云端电脑，内置 Claude Code（免绑卡） | lovethelife2333 | https://x.com/lovethelife2333/status/2121106000249827689 |
 | 78 | Kolet 免费1GB eSIM：新用户免费试用2天，大陆可用（多地区） | 白嫖福利推送 | https://t.me/baipiaofl/64616 |
 | 78 | Nomad 免费 1GB eSIM 试用：新用户 3 天，76–80 个目的地，免绑卡 | 白嫖福利推送 | https://t.me/baipiaofl/65065 |
