@@ -2,11 +2,12 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-01T21:45:23+08:00　|　条目数：1288　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-01T22:49:48+08:00　|　条目数：1290　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-01 21:40 轮）
+## 本轮新增（2026-12-01 22:40 轮）
 
-本轮新增 0 条。
+- 70 分：Pulsar Money年付Pro续费返40U等值积分 — https://x.com/SecJack96/status/2127765255262712024
+- 65 分：非美居民经Juntos Avanzamos认证信用社开美国银行账户 — https://x.com/KOF97AI/status/2127769174168813598
 
 ## 全部条目（按分数从高到低）
 
@@ -1055,6 +1056,7 @@
 | 70 | GitHub Copilot免费/学生档可用MAI Code 2 Flash：仅Auto自动选择，$0.05/$0.25每百万Token（优惠价至2027-05-17） | KOF97AI | https://x.com/KOF97AI/status/2127446415333056944 |
 | 70 | Gemini 3.8/3.6 Flash API免费档：输入输出全免（Free of charge），付费优惠价延至12-31 | KOF97AI | https://x.com/KOF97AI/status/2127427540285603884 |
 | 70 | 中行 APP 财富节答题领立减金（每月可领，实测多中 1.08 元） | 白嫖福利推送 | https://t.me/baipiaofl/67051 |
+| 70 | Pulsar Money年付Pro续费返40U等值积分 | SecJack96 | https://x.com/SecJack96/status/2127765255262712024 |
 | 69 | Termini iOS 终端软件永久 Pro 限免：美区与国区 App Store 均为 0 元 | 白嫖福利推送 | https://t.me/baipiaofl/64394 |
 | 69 | RakSmart 硅谷裸金属云：E5/32G/1TB 月付 $69.90（续费同价），精品 CN2 10T 流量 | fwqgo_com | https://x.com/fwqgo_com/status/2120842372313682373 |
 | 69 | DotDot Networks 6 核 EPYC VPS：6C/4G/40G NVMe 月付 $15.90，三网 CN2 GIA 回国 | fwqgo_com | https://x.com/fwqgo_com/status/2120815643893338237 |
@@ -1203,6 +1205,7 @@
 | 65 | Perchance免费AI生图/视频工具合集：免注册免付费（无审查生成器，质量参差） | 0xjackkk | https://x.com/0xjackkk/status/2127406335235141765 |
 | 65 | BlueWhale 200M $BLUAI第二季空投申领（须KYC+连钱包） | Airdrop Finder | https://t.me/airdropfind/130144 |
 | 65 | Nodaroo免费领超大容器（注册送100积分可升级配置） | 白嫖福利推送 | https://t.me/baipiaofl/67089 |
+| 65 | 非美居民经Juntos Avanzamos认证信用社开美国银行账户 | KOF97AI | https://x.com/KOF97AI/status/2127769174168813598 |
 | 64 | DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90 | fwqgo_com | https://x.com/fwqgo_com/status/2120313054583988549 |
 | 64 | 华为云免费小鸡：每天签到做任务攒积分换代金券续费（基本无限续费） | 白嫖福利推送 | https://t.me/baipiaofl/64679 |
 | 64 | Altare 免费云：Minecraft/应用托管 4GB 内存免费（帖子说的 6G 内存+10G 硬盘不属实） | 白嫖福利推送 | https://t.me/baipiaofl/65436 |
