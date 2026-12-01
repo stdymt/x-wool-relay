@@ -2,11 +2,11 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-01T20:00:20+08:00　|　条目数：1283　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-01T20:45:44+08:00　|　条目数：1288　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
 ## 本轮新增（2026-12-01 19:40 轮）
 
-本轮新增 1 条：id1374 Nodaroo免费领超大容器（注册送100积分可升级配置）（65分）。
+本轮新增 5 条：id1375 ANA Pay 新规注册恢复（81分）、id1376 Rime 语音 API 免费档（83分）、id1377 Kiro 首升付费档免当月费（82分）、id1378 Delphi 研报全面免费（86分）、id1379 Qoder 年终首购半价（82分）。
 
 ## 全部条目（按分数从高到低）
 
@@ -174,6 +174,7 @@
 | 86 | DeepSeek V4.1 Flash 在 WorkBuddy 国际版免费使用（12月1日–12月14日） | 白嫖福利推送 | https://t.me/baipiaofl/66984 |
 | 86 | DartNode网一闪购：VDS Pro 5核独享Xeon $99/年（18GB/70-140GB，续费同价，仅剩7台） | fwqgo_com | https://x.com/fwqgo_com/status/2127615002635018329 |
 | 86 | DartNode网一闪购：Ryzen 9 9950X独享2核VDS $119/年（12-14GB/130-158GB，续费同价，仅剩1台） | fwqgo_com | https://x.com/fwqgo_com/status/2127615678723326144 |
+| 86 | Delphi Digital 研报全面免费开放（11-30 宣布，八年付费墙取消，含 MCP 免费层） | KOF97AI | https://x.com/KOF97AI/status/2127734073691136119 |
 | 85 | ClipSeek：一句话搜无版权免费视频、照片、插画素材 | tantanyuli | https://x.com/tantanyuli/status/2119646663044157466 |
 | 85 | 开源 ccteam：把 Claude Code、Codex、Grok、Kimi 编成一队派活 | tantanyuli | https://x.com/tantanyuli/status/2119662014465532370 |
 | 85 | 阿里云ESA+腾讯EdgeOne免费CDN：永久免费套餐，1个免费站点 | Lovislexus | https://x.com/Lovislexus/status/2119745142727074087 |
@@ -304,6 +305,7 @@
 | 83 | 微软美区 Microsoft 365 首年7折（Personal $69.99/年，Premium $139.99/年） | KOF97AI | https://x.com/KOF97AI/status/2126320456844353921 |
 | 83 | 免费云电脑合集：UpCloud黑五$500额度 / AccuWeb首月免费 / Fly.io每月$5 | BlockInsight214 | https://x.com/BlockInsight214/status/2127238437539356782 |
 | 83 | 阿里百炼新人额度：70+模型每款100万Token免费90天（须实名，仅北京地域） | BlockInsight214 | https://x.com/BlockInsight214/status/2127288838309781531 |
+| 83 | Rime 语音 API 免费档：每月 $50 用量、免绑卡（TTS/语音对话） | KOF97AI | https://x.com/KOF97AI/status/2127724444689019312 |
 | 82 | Google Colab 免费版可用 16GB 显存 T4（另有 TPU） | Lovislexus | https://x.com/Lovislexus/status/2119465791674540075 |
 | 82 | Kaggle 免费 2 张 T4 GPU（每张 16GB），每周约 30 小时 | Lovislexus | https://x.com/Lovislexus/status/2119573181153632464 |
 | 82 | UnoRouter 新增 8 个免费端点（含 GPT 5.6 Luna），免绑卡 | BlockInsight214 | https://x.com/BlockInsight214/status/2119560092454699231 |
@@ -417,6 +419,8 @@
 | 82 | WorkBuddy 12月礼物：DeepSeek V4.1 Flash 与 Hy4 Flash 限时免费（12-01至12-14） | yedabinbinah | https://x.com/yedabinbinah/status/2127635566443569389 |
 | 82 | is*hosting Hosting for Good：开源项目/非营利免费VPS或独服12个月（可续） | 404jsh | https://x.com/404jsh/status/2127694177404428723 |
 | 82 | CubePath开源赞助：每月最高$100 VPS额度，发12个月（GitHub 100星起） | 404jsh | https://x.com/404jsh/status/2127693759605551451 |
+| 82 | Kiro 首升付费档：当月剩余天数 Pro 费全免，再送 500 试用积分 | KOF97AI | https://x.com/KOF97AI/status/2127731173862654307 |
+| 82 | Qoder 年终首购：Lite 首月 $4.9、Pro 首月 $9.9（Pro+ 首月积分翻倍） | Lniosytest | https://x.com/Lniosytest/status/2127716084593660001 |
 | 81 | OpenFilm开源AI视频剪辑：把编程智能体变成视频智能体（MIT，8.6k Stars） | KOF97AI | https://x.com/KOF97AI/status/2123581474775658977 |
 | 81 | LunaRoute Pro免费试用7天：$99/月档，含GLM 5.3/DeepSeek 4.1 Flash（需绑卡，到期自动扣费） | yedabinbinah | https://x.com/yedabinbinah/status/2123685996328054919 |
 | 81 | figures4papers：给 Codex/Claude Code/Cursor 的论文绘图 Skill（12.3k Star，CC BY-NC 仅限非商业） | tantanyuli | https://x.com/tantanyuli/status/2123791474378551637 |
@@ -444,6 +448,7 @@
 | 81 | UU远程免费版权益提升：不限分辨率30帧、可关闭显示器 | 白嫖福利推送 | https://t.me/baipiaofl/66890 |
 | 81 | RakSmart精品CN2 VPS $3.99/月：2核2G/50G/1T流量 | fwqgo_com | https://x.com/fwqgo_com/status/2127301346726744189 |
 | 81 | 豆包工作入职礼：发口令领1000额度（至12-13），邀新用户双方各得瑞幸券 | Lniosytest | https://x.com/Lniosytest/status/2127360353193607384 |
+| 81 | ANA Pay 新规注册恢复：平日 9:00-17:00 可申，日本 Visa 虚拟卡可订 AI 订阅 | Lniosytest | https://x.com/Lniosytest/status/2127711650316996708 |
 | 80 | 讯飞Loomy免费领积分：每日登录送5000，邀请码再领10000 | yedabinbinah | https://x.com/yedabinbinah/status/2119807386294817083 |
 | 80 | 开源 Seedance 2.0 Skill OS：把视频生成拉到影视工作流 | tantanyuli | https://x.com/tantanyuli/status/2119819301171417233 |
 | 80 | 开源 Short-Video-Factory：AI 批量自动混剪短视频 | tantanyuli | https://x.com/tantanyuli/status/2119825340574949759 |
