@@ -2,11 +2,11 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-01T16:49:18+08:00　|　条目数：1275　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-01T17:42:46+08:00　|　条目数：1276　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-01 16:40 轮）
+## 本轮新增（2026-12-01 15:40 轮）
 
-本轮无新增。
+本轮新增 1 条：id1367 Zilch 英国卡开户领 £10 Rewards、可绑甲骨文（73分）。
 
 ## 全部条目（按分数从高到低）
 
@@ -866,6 +866,7 @@
 | 73 | 德国O2预付卡：4.99欧开卡、0月租、送5欧话费（eSIM） | Lovislexus | https://x.com/Lovislexus/status/2127236191129063714 |
 | 73 | Dotdotnetworks洛杉矶CN2 GIA VPS $29.9/年：2核1G/20G NVMe/500G流量，续费同价 | fwqgo_com | https://x.com/fwqgo_com/status/2127389945673429353 |
 | 73 | Opper 上线 Kolibri 1.1：免费试用一周（75B 开源 MoE） | KOF97AI | https://x.com/KOF97AI/status/2127646272844968167 |
+| 73 | Zilch 英国卡开户领 £10 Rewards，可绑甲骨文 | NodeSeek官方频道 | https://t.me/nodeseekc/1048450 |
 | 72 | AI 免费资源清单：Simular Box、Kaggle、Codespaces 等 6 项 | Lovislexus | https://x.com/Lovislexus/status/2119565631079219294 |
 | 72 | Cloady 免费小服务器跑 24 小时青龙面板（不绑卡） | leeking420 | https://x.com/leeking420/status/2119621455420026882 |
 | 72 | OpenRouter 免费隐秘模型 stealth/crouton-alpha，1M 上下文写代码 | Aisiverto | https://x.com/Aisiverto/status/2119624900797440055 |
