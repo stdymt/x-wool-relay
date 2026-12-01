@@ -1,5 +1,5 @@
 {
-  "count": 1297,
+  "count": 1292,
   "items": [
     {
       "id": 651,
@@ -396,17 +396,6 @@
       "expiry_date": null,
       "value": "免费版 $0/月可用 Gemini 4 Hydrogen，基准额度每周刷新；无免费截止时间",
       "notes": "91分。Google 官方定价页与文档双重证实：Antigravity 个人版 $0/月、已正式发布，免费版可用 Gemini 4 Hydrogen，思考档位 Low/Medium（默认）/High/Extra，每周刷新额度；Gemini 4 Neon/Carbon/Argon 与 Orchestrator 仅限付费 Pro/Ultra。免费档具体额度数值官方未公布、用量限制可调整；Gemini 3.8 Flash 仅至 2026-11-30。原帖称 Pro 及以上可用，实际免费版亦可用，官方口径更宽。85+二审由本次官方核实完成。"
-    },
-    {
-      "id": 7,
-      "title": "Kiroween 黑客松：申请领 4000 个 Kiro credits（约 160 美元）",
-      "url": "https://x.com/Aisiverto/status/2119322778641834402",
-      "author": "Aisiverto",
-      "category": "免费额度",
-      "score": 90,
-      "expiry_date": "2026-12-01",
-      "value": "4000 credits，约 160 美元，需参赛",
-      "notes": "评分 90 分（来源25/可验证25/价值20/时效15/风险5）。原帖与 Devpost 官方规则均已核实：Kiroween 2026 黑客松参赛者可申请一次性 4000 Kiro credits（约 160 美元），用 Kiro 用户 ID 或 AWS 账户 ID 填表申请，48 个工作小时内审核。注意：需注册 Devpost + Kiro 账号、通过 Didit 身份验证（证件+自拍），且须提交参赛作品；申请截止 12 月 1 日 12:00 PT，兑换截止 12 月 4 日，额度 12 月 31 日到期。"
     },
     {
       "id": 8,
@@ -1160,11 +1149,11 @@
       "id": 96,
       "title": "Free-Hosting.org 免费虚拟主机：长期免费，3 个账户/5GB 空间/不限流量（免绑卡）",
       "url": "https://t.me/baipiaofl/64261",
-      "author": null,
+      "author": "",
       "category": "云服务器",
       "score": 87,
       "expiry_date": null,
-      "value": null,
+      "value": "",
       "notes": "87分（来源25/可验证25/价值12/时效15/风险10）：官网 free-hosting.org 实测核实：终身免费、无试用期、无需信用卡；每账号最多 3 个主机账户、5GB 磁盘空间、不限流量、cPanel、PHP 8.2、最多 400 个 MySQL 数据库、免费 SSL、Softaculous 一键装 WordPress/Joomla 等 400+ 脚本；免费子域名（如 yourname.yzz.me），自有域名可接入；官网称已运营 5 年、20 万+站长。注意：①免费主机非 VPS：无 root、不能当服务器跑任意程序，只能放网站；②账号须保持网站合理活跃并遵守 fair use，否则可能停用；③“不限流量”以官网 fair use 为准，大流量站仍可能被限；④免费子域名为共享后缀，正式项目建议接自有域名；⑤与已在册 id 90（Cloady 免费工作区）不同产品：本条是传统虚拟主机（cPanel/PHP/MySQL），不重复。NodeSeek 论坛同帖（post-1044333-1）为同一条，已去重。补充（NodeSeek 原帖全文核实，2026-11-10 20:39）：帖内另写每日 50,000 Hits 限制、CPU 等服务器资源受限、长期不活跃账户可能被清理，建议只用于学习建站/个人博客/轻量站、重要业务别全押免费主机；评论区有人质疑是 byet 分销（myownfreehost.net），未证实。补充 2026-11-14：Lovislexus X 帖再次推荐同一服务（玩法是交给 Muse 配置域名/数据库/部署网站），官网另列免费 Cloudflare CDN 与免费 DNS；与本条同一服务，不重复入册。"
     },
     {
@@ -1520,28 +1509,6 @@
       "notes": "87分（来源25/可验证25/价值15/时效13/风险9）。属实：Hetzner官方文档证实推理API实验免费、2026-12-08结束，模型Qwen/Qwen3.6-35B-A3B-FP8与Qwen/Qwen3.8-27B，OpenAI兼容，接口https://inference.hetzner.com/v1，上下文262,144 tokens，限流10请求/60秒、单请求60秒、输入400万/输出10万tokens。85+二审由本次核实重开官方文档完成。"
     },
     {
-      "id": 1208,
-      "title": "Maple AI黑五：Pro前两月$10/月，Max首月$100拿$300额度",
-      "url": "https://t.me/nodeseekc/1040756",
-      "author": "NodeSeek官方频道",
-      "category": "订阅优惠",
-      "score": 87,
-      "expiry_date": "2026-12-01",
-      "value": "Pro前两月$10/月（码MAPLE50）；Max首月$100得$300额度，截止12-01",
-      "notes": "87分（来源24/可验证24/价值17/时效13/风险9），值得马上看。本轮核实重开Maple AI官网黑五区已复核。官网确认：Pro原价$20、黑五$10/月共2个月（码MAPLE50，之后恢复$20/月，仅限刷卡）；Max $100/月首月+$100奖励额度（$300额度/$100）；截止11-30太平洋时间23:59（北京时间12-01 15:59），每账户限一次奖励，奖励额度永不过期。NodeSeek原帖被bot墙拦截未打开（冷却至11-29 07:45 UTC）。"
-    },
-    {
-      "id": 1343,
-      "title": "DartNode网一闪购：双路E5-2680 v4独服$199买断+$69/年（12TB存储版）",
-      "url": "https://x.com/fwqgo_com/status/2127584350644711441",
-      "author": "fwqgo_com",
-      "category": "云服务器",
-      "score": 87,
-      "expiry_date": "2026-12-01",
-      "value": "$199买断硬件+$69/年续费，28核56线程/16GB/12TB HDD，今日实付$268",
-      "notes": "87分（来源26/可验证24/价值16/时效14/风险7）。核实：DartNode官网黑五页实时确认在售、仅剩5台，闪购窗口中部时间20:00-21:00（北京时间12-01 10:00-11:00），X原帖403未读到、价格与配置以官网页为准；与在册id1341（$129/年闪购）为不同款。预售、2027-02-01前交付，犹他或休斯顿（休斯顿+$50/年）。"
-    },
-    {
       "id": 505,
       "title": "RackNerd 2026 黑五：VPS 最低 $15.98/年、终身续费同价（帖子说的 $7.99/年不属实）",
       "url": "https://t.me/nodeseekc/1019919",
@@ -1760,28 +1727,6 @@
       "expiry_date": "2026-12-14",
       "value": "DeepSeek V4.1 Flash 免费两周，1M 上下文，WorkBuddy 国际版内直接选模型用",
       "notes": "86分。白嫖福利推送 2026-12-01 07:20 转 LINUX DO 原帖（11-30 23:07），标题即档期 12/1–12/14；评论多人确认已领到免费 token。WorkBuddy 国际版此前已有 9/11–9/25、延至 10/12 等多轮免费档期，模式可信。免费使用、无需 API Key、0.00x 消耗；官方应用内徽章未直接核到，档期以原帖标题为准。"
-    },
-    {
-      "id": 1351,
-      "title": "DartNode网一闪购：VDS Pro 5核独享Xeon $99/年（18GB/70-140GB，续费同价，仅剩7台）",
-      "url": "https://x.com/fwqgo_com/status/2127615002635018329",
-      "author": "fwqgo_com",
-      "category": "云服务器",
-      "score": 86,
-      "expiry_date": "2026-12-01",
-      "value": "5核独享Xeon E5 v4/18GB DDR4/70-140GB，年付$99、续费同价",
-      "notes": "86分（来源26/可验证25/价值17/时效10/风险8）。核实：DartNode官网黑五页12:45直读——Cyber Monday闪购在售：VDS Pro 5核独享Xeon E5 v4/18GB DDR4/70-140GB，$99/年、续费同价，仅剩7台；LET黑五帖p35印证同款同价（14台→7台）；黑五活动至12-01 13:59 CST截止。注意：闪购限时限量；与在册'黑五闪购独服$99/年（双路E5-2680 v4）'为不同款（彼为整机独服，此为5核独享VDS）。"
-    },
-    {
-      "id": 1352,
-      "title": "DartNode网一闪购：Ryzen 9 9950X独享2核VDS $119/年（12-14GB/130-158GB，续费同价，仅剩1台）",
-      "url": "https://x.com/fwqgo_com/status/2127615678723326144",
-      "author": "fwqgo_com",
-      "category": "云服务器",
-      "score": 86,
-      "expiry_date": "2026-12-01",
-      "value": "2核独享Ryzen 9 9950X/12-14GB DDR5/130-158GB SSD，年付$119、续费同价",
-      "notes": "86分（来源26/可验证25/价值17/时效10/风险8）。核实：DartNode官网黑五页12:45直读——Cyber Monday闪购在售：2核独享Ryzen 9 9950X/12-14GB DDR5/130-158GB SSD，$119/年、续费同价，仅剩1台；黑五活动至12-01 13:59 CST截止。注意：闪购60分钟窗口、仅剩1台，报出时可能已售罄；与在册id1343（$199买断独服）、id1341（$129/年双路E5）为不同款。"
     },
     {
       "id": 1378,
@@ -2101,17 +2046,6 @@
       "expiry_date": null,
       "value": "免费开源视频设计Skill，配合AI编程助手一句话出片思路；本身不渲染，效果看宿主工具",
       "notes": "85分。仓库mileson/chaojifeng-video-design真实存在：Star 553、Fork 69、MIT协议、最新提交2026-11-06，作者与发帖人一致。面向AI Agent的视频设计方法论Skill（主线、分镜、声画节奏、制作与交付验收），克隆到~/.codex/skills/后以$chaojifeng-video-design调用，免费开源属实。修正：帖子“上万人看过”无公开数据佐证；Skill本身不做渲染、不含通用视频渲染器，实际出片能力取决于宿主（Claude Code、Codex、Gemini CLI等）及渲染器，宿主工具本身可能收费。85+二审由本次核实重开GitHub官方页完成，维持85。"
-    },
-    {
-      "id": 672,
-      "title": "OVH美国站黑五限量版独服最高省20%",
-      "url": "https://t.me/nodeseekc/1023932",
-      "author": "NodeSeek官方频道",
-      "category": "云服务器",
-      "score": 85,
-      "expiry_date": "2026-12-01",
-      "value": "限量独服首年最高省20%，12-01截止",
-      "notes": "85分（来源26/可验证22/价值16/时效13/风险8）。核实：NodeSeek原帖被Cloudflare Turnstile挡住未读到，结论以OVH官网美国站（us.ovhcloud.com/deals）为准。黑五活动真实：限量版2026-11-17 11:00至12-01 15:00（美东），仅新订单、售完为止；在售KS-LE-1 $17/月、KS-LE-2 $19/月、KS-LE-3 $24/月、KS-LE-5 $29/月、RISE-LE-1 $41/月等，截至02:48已售罄4款（KS-LE-4/KS-LE-6/SYS-STOR-LE-1/SYS-LE-2）。注意折扣仅首年/最长12个月，之后按原价续费。85+二审：本次核实已重开OVH官网核对价格与期限，分数维持。"
     },
     {
       "id": 691,
@@ -5720,6 +5654,17 @@
       "expiry_date": null,
       "value": "主号登 Antigravity 的封号风险解除：违规只影响 Antigravity 本身，可申诉",
       "notes": "80分（来源25/可验证22/价值10/时效13/风险10）。核实：9to5Google / Android Police / Dealroom / FourWeekMBA 证实：Google 12-01 更新 Antigravity 服务条款第 6 条，违规只暂停 Antigravity 使用权、有申诉恢复路，不影响整个 Google 账号；另明确允许经支持接口在第三方 harness 中调用。原文后半截截断，关键事实已由多家媒体证实。"
+    },
+    {
+      "id": 1389,
+      "title": "DSH-Android：DeepSeek Harness 安卓 APK，免 Root/免 Termux 手机跑智能体",
+      "url": "https://x.com/tantanyuli/status/2127890484022661475",
+      "author": "tantanyuli",
+      "category": "软件工具",
+      "score": 80,
+      "expiry_date": null,
+      "value": "开源免费（MIT）；需自备 DeepSeek API Key，模型按量计费；Android 11+ arm64 only",
+      "notes": "80分：DeepSeek Harness 安卓 APK（DSH-Android/DSHA），开源 MIT，GitHub 约 3.8k 星，最新 release v0.2.2（2026-11-10），近 30 天仍有提交。免 Root、免 Termux，装 APK 即可在手机上跑 DSH 智能体；核实：followagents/hysenlabs/cnblogs/dev.to 多方证实项目真实，内置 Ubuntu 24.04 arm64 环境 + Node.js + @deepseek-ai/dsh。风险：APK 侧载约 302MB，需自备 DeepSeek API Key（模型按量计费），仅 Android 11+ arm64；帖中称开无障碍权限可读屏/代点操作手机 App，权限风险自行评估。"
     },
     {
       "id": 16,
@@ -10862,7 +10807,7 @@
       "id": 89,
       "title": "腾讯云 11.11 秒杀：11 月 11 日 10 点开抢，每整点 1 场共 13 场（官方活动截图已确认）",
       "url": "https://x.com/yedabinbinah/status/2120067652353941696",
-      "author": null,
+      "author": "",
       "category": "云服务器",
       "score": 70,
       "expiry_date": null,
@@ -14272,5 +14217,5 @@
   "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
   "source": "X 羊毛自动化收集 + 人工审计",
   "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
-  "updated_at": "2026-12-02T06:46:33+08:00"
+  "updated_at": "2026-12-02T07:46:59+08:00"
 }
