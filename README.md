@@ -2,17 +2,11 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-01T12:51:47+08:00　|　条目数：1266　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-01T13:45:18+08:00　|　条目数：1267　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-01 12:40 轮）
+## 本轮新增（2026-12-01 13:40 轮）
 
-- 86分 | DartNode网一闪购：Ryzen 9 9950X独享2核VDS $119/年（12-14GB/130-158GB，续费同价，仅剩1台） | fwqgo_com | https://x.com/fwqgo_com/status/2127615678723326144
-- 86分 | DartNode网一闪购：VDS Pro 5核独享Xeon $99/年（18GB/70-140GB，续费同价，仅剩7台） | fwqgo_com | https://x.com/fwqgo_com/status/2127615002635018329
-- 78分 | LiveKit Cloud免费Build档：每月1000分钟语音Agent+$2.50推理额度，免绑卡 | BlockInsight214 | https://x.com/BlockInsight214/status/2127596295254687986
-- 75分 | 招行万事达人民币IC借记卡：0年费0货币转换费，境外消费返0.5% | OnlyJettTian | https://x.com/OnlyJettTian/status/2127603593553363244
-- 72分 | X Premium 12月特惠：前2个月5折，Grok套餐$30包2个月（含Grok Bot/Chat/Build+蓝标） | yedabinbinah | https://x.com/yedabinbinah/status/2127605179436699716
-- 71分 | 英国Zopa银行开户：走邀请链接开Biscuit账户，30天内刷满3笔得£20（至12-30） | 白嫖福利推送 | https://t.me/baipiaofl/67033
-- 69分 | 西班牙Simyo eSIM保号卡：开卡€3.5起，月租可调0€，每3个月充€1保号（护照实名） | DocOfCard Channel | https://t.me/DocOfCard_Channel/2582
+- 78分 | 阳光保险车主每月免费领小药包（包邮，首领送小药箱） | 白嫖福利推送 | https://t.me/baipiaofl/67041
 
 ## 全部条目（按分数从高到低）
 
@@ -178,8 +172,8 @@
 | 86 | OpenArt 黑五最高 40% off（年付，视频模型 Pro/Wonder 5 折） | KOF97AI | https://x.com/KOF97AI/status/2126355364052611532 |
 | 86 | SMTPDog黑五Lite $4：11000封/12个月/1000域名（截止11-30） | 白嫖福利推送 | https://t.me/baipiaofl/66669 |
 | 86 | DeepSeek V4.1 Flash 在 WorkBuddy 国际版免费使用（12月1日–12月14日） | 白嫖福利推送 | https://t.me/baipiaofl/66984 |
-| 86 | DartNode网一闪购：Ryzen 9 9950X独享2核VDS $119/年（12-14GB/130-158GB，续费同价，仅剩1台） | fwqgo_com | https://x.com/fwqgo_com/status/2127615678723326144 |
 | 86 | DartNode网一闪购：VDS Pro 5核独享Xeon $99/年（18GB/70-140GB，续费同价，仅剩7台） | fwqgo_com | https://x.com/fwqgo_com/status/2127615002635018329 |
+| 86 | DartNode网一闪购：Ryzen 9 9950X独享2核VDS $119/年（12-14GB/130-158GB，续费同价，仅剩1台） | fwqgo_com | https://x.com/fwqgo_com/status/2127615678723326144 |
 | 85 | ClipSeek：一句话搜无版权免费视频、照片、插画素材 | tantanyuli | https://x.com/tantanyuli/status/2119646663044157466 |
 | 85 | 开源 ccteam：把 Claude Code、Codex、Grok、Kimi 编成一队派活 | tantanyuli | https://x.com/tantanyuli/status/2119662014465532370 |
 | 85 | 阿里云ESA+腾讯EdgeOne免费CDN：永久免费套餐，1个免费站点 | Lovislexus | https://x.com/Lovislexus/status/2119745142727074087 |
@@ -593,6 +587,7 @@
 | 78 | PixVerse国际版黑五：年付首年最高59% off（至12-01 15:59），会员模型最高9折延至12-07 | KOF97AI | https://x.com/KOF97AI/status/2127430272622993494 |
 | 78 | Kiro个人付费订阅用户送10000积分（12-02到账，2027-01-31前有效） | yedabinbinah | https://x.com/yedabinbinah/status/2127574655464862164 |
 | 78 | LiveKit Cloud免费Build档：每月1000分钟语音Agent+$2.50推理额度，免绑卡 | BlockInsight214 | https://x.com/BlockInsight214/status/2127596295254687986 |
+| 78 | 阳光保险车主每月免费领小药包（包邮，首领送小药箱） | 白嫖福利推送 | https://t.me/baipiaofl/67041 |
 | 77 | 腾讯 LightVela 新用户首月免费：4500 AI 积分 | yedabinbinah | https://x.com/yedabinbinah/status/2119462302240121289 |
 | 77 | 开源 Toonflow：两小时做一部 AI 短剧的工具 | tantanyuli | https://x.com/tantanyuli/status/2119493906794529019 |
 | 77 | 华为云小红书活动 200 元券有货了：6 个月国内/7 个月新加坡服务器 | yedabinbinah | https://x.com/yedabinbinah/status/2119575005327679850 |
