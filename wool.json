@@ -1,5 +1,5 @@
 {
-  "count": 1275,
+  "count": 1276,
   "items": [
     {
       "id": 651,
@@ -9396,6 +9396,17 @@
       "notes": "73分（来源22/可验证20/价值10/时效13/风险8）。核实：Aleph Alpha 与 Opper 合作公告（venturecapital.com）——Kolibri 1.1（11-23 发布，75B MoE、Apache-2.0）已上 Opper，免费试用一周，之后按标准价；注意：原帖“输入输出都是 now $0”即指试用期内免费，非永久免费；Kolibri 1.1 权重开源可自托管，Opper 侧为托管 API；试用期后价格以 Opper 页为准。"
     },
     {
+      "id": 1367,
+      "title": "Zilch 英国卡开户领 £10 Rewards，可绑甲骨文",
+      "url": "https://t.me/nodeseekc/1048450",
+      "author": "NodeSeek官方频道",
+      "category": "金融卡券",
+      "score": 73,
+      "expiry_date": null,
+      "value": "£10 Rewards（约¥90）+ 一张可绑甲骨文的英国 Visa 卡",
+      "notes": "73分（来源22/可验证20/价值14/时效13/风险4）。核实：Zilch 当前 referral 推广新老用户各得 £10 Rewards（平时 £5），需走 referral 链接、完成身份验证、获批、30 天内发卡，多家英国羊毛站证实；作者实测 MONZO 650 信用分秒过、额度 £100，并用该卡注册甲骨文成功（须英国地址信息）；仅限 18+ 英国居民，需英国手机号+地址+信用审核；£10 为 Rewards 非现金，可抵购物；原帖链接为作者 referral 链接。原帖：https://www.nodeseek.com/post-1097611-1"
+    },
+    {
       "id": 12,
       "title": "AI 免费资源清单：Simular Box、Kaggle、Codespaces 等 6 项",
       "url": "https://x.com/Lovislexus/status/2119565631079219294",
@@ -14030,5 +14041,5 @@
   "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
   "source": "X 羊毛自动化收集 + 人工审计",
   "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
-  "updated_at": "2026-12-01T16:49:18+08:00"
+  "updated_at": "2026-12-01T17:42:46+08:00"
 }
