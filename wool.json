@@ -1,5 +1,5 @@
 {
-  "count": 1267,
+  "count": 1275,
   "items": [
     {
       "id": 651,
@@ -4424,6 +4424,17 @@
       "notes": "82分（来源26/可验证24/价值13/时效12/风险7）。核实：Live2D官方PR Times（2026-11-30）+学割官网证实，nizima LIVE for Indie年付新纳入Live2D学割，20周年80% OFF；须教育邮箱或ISIC验证，全球学生/教职员，每校限申请1次，ISIC审核约5-6天。"
     },
     {
+      "id": 1365,
+      "title": "WorkBuddy 12月礼物：DeepSeek V4.1 Flash 与 Hy4 Flash 限时免费（12-01至12-14）",
+      "url": "https://x.com/yedabinbinah/status/2127635566443569389",
+      "author": "yedabinbinah",
+      "category": "免费额度",
+      "score": 82,
+      "expiry_date": "2026-12-14",
+      "value": "DeepSeek V4.1 Flash 与 Hy4 Flash 免费调用，活动期间每天封顶 1 亿 Token（帖子口径）",
+      "notes": "82分（来源25/可验证22/价值14/时效13/风险8）。核实：多家独立追踪站印证（aipromonow/token-fbi/赛博鸡蛋）——WorkBuddy 国际版官方宣布 12-01 至 12-14 DeepSeek V4.1 Flash 免费调用不扣积分；Hy4 flash 每日免费额度已延至 12-31。注意：免费期按国际版口径，国内版规则另算；“每天封顶 1 亿 Token”为原帖说法，未在追踪站核到具体数字；额度用完转积分计费，资源繁忙时排队。"
+    },
+    {
       "id": 527,
       "title": "OpenFilm开源AI视频剪辑：把编程智能体变成视频智能体（MIT，8.6k Stars）",
       "url": "https://x.com/KOF97AI/status/2123581474775658977",
@@ -5579,6 +5590,17 @@
       "notes": "80分（来源22/可验证20/价值15/时效14/风险9）。核实：NodeLoc原帖（t/120180）称邮箱注册、无续费期限、可托管CF；美卡论坛免费域名表独立印证——.kdns.fr 注册入口 dashboard.katabump.com，运营方法国协会 Association KATABUMP，可续期；KataBump文档称每人最多2个免费二级域名。注意：'永久'是原帖说法，实际为可续期免费（须按期续），主域归平台、政策变化可回收；NodeLoc原帖 browser.open 未直接读到，以上以搜索多方印证为准。"
     },
     {
+      "id": 1363,
+      "title": "Google Gemini Notebook API 公开预览期免费（个人账号，含 MCP）",
+      "url": "https://x.com/OnlyJettTian/status/2127651409550336093",
+      "author": "OnlyJettTian",
+      "category": "免费额度",
+      "score": 80,
+      "expiry_date": null,
+      "value": "NotebookLM 官方 API 预览期免费，可批量建笔记本、加来源，含 MCP 接入",
+      "notes": "80分（来源25/可验证23/价值13/时效12/风险7）。核实：Google 官方文档+多家独立核实（nlmtools 11-27 复核、sulat、alfw）——Gemini Notebook API（NotebookLM 新名）11 月初起公开预览，预览期免费，仅限个人 Google 账号，含 REST 与远程 MCP（notebook.googleapis.com/mcp），可建笔记本、加来源；注意：目前仅能做资料收集，不能提问或生成音频，预览期后价格未公布，须 OAuth 2.0 用户授权、无 API Key，Workspace 账号暂不支持。"
+    },
+    {
       "id": 16,
       "title": "Kaggle免费GPU双T4跑30B编程大模型",
       "url": "https://x.com/Lovislexus/status/2119595831036960924",
@@ -5907,6 +5929,17 @@
       "expiry_date": "2026-12-01",
       "value": "Mac mini M4 24GB/512GB $799/年、32GB/256GB $899/年，限量补货",
       "notes": "79分（来源24/可验证18/价值16/时效13/风险8）。核实：NodeSeek原帖直读——Mac mini M4 24GB/512GB $799/年、32GB/256GB $899/年，补货；DartNode官方LowEndTalk黑五帖（p35）印证午夜Mac Drop同价：24GB/512GB $799/年剩3台、32GB/256GB $899/年剩3台。注意：今日'补货'的实时库存未在官网页直接核到，黑五活动至12-01 13:59 CST截止，数量极少、可能已售罄；与在册id1343/id1341（独服闪购）为不同产品。"
+    },
+    {
+      "id": 1362,
+      "title": "香港平安数字银行 12 月开户：20% 定存 + 存 2 万返 200（至 12-31）",
+      "url": "https://x.com/SecJack96/status/2127626279780532368",
+      "author": "SecJack96",
+      "category": "金融卡券",
+      "score": 79,
+      "expiry_date": "2026-12-31",
+      "value": "20% 定存首月利息约 HK$822 + 存 2 万返 HK$200，潜在总值约 HK$1,022",
+      "notes": "79分（来源22/可验证22/价值16/时效13/风险6）。核实：两家独立指南印证（debitbaba/yolkinsight）——平安数字银行（前 PAObank）12 月迎新：推荐码开户，1 个月港元定存首 HK$50,000 享 20% 年利率（存满约 HK$822 利息），12-31 前存入 HK$20,000 再返 HK$200，潜在总值约 HK$1,022，推广期 2026-12-01 至 12-31；注意：须开户时输入推荐码、事后不补；原帖邀请码 3RVIGK 为作者本人码，另有其“月底返 200”为个人返佣口径；须香港手机号验证，存款受香港存保计划保障（上限 HK$800,000）；20% 仅 1 个月，到期回基本利率。"
     },
     {
       "id": 215,
@@ -6336,6 +6369,17 @@
       "expiry_date": "2026-12-31",
       "value": "每月免费领一次小药包（标价约¥100），包邮，首领送小药箱",
       "notes": "78分。LINUX DO原帖+截图核实：阳光保险车主，用投保手机号在微信阳光车生活小程序注册，药诊保-问诊购药-自选购药-小药包，保险期内每月免费领一次且包邮，首领送小药箱；活动时间2026-11-21至2026-12-31；小药包标价约¥99-106；仅限阳光保险车主、须投保手机号注册；原帖未写明具体险种、每月领取日期规则。"
+    },
+    {
+      "id": 1366,
+      "title": "腾讯 Hy3D 3.6 上线：网页每天免费生成 5 次，API 新用户送 100 积分",
+      "url": "https://x.com/KOF97AI/status/2127633668034428932",
+      "author": "KOF97AI",
+      "category": "免费额度",
+      "score": 78,
+      "expiry_date": null,
+      "value": "每天免费生成 5 次 3D 资产，API 新用户送 100 积分",
+      "notes": "78分（来源24/可验证22/价值11/时效13/风险8）。核实：多家报道印证（iamag/gptonline/arex）——腾讯混元 Hy3D 3.6（11-27 发布）已上腾讯云 TokenHub API，混元 3D 创作引擎每天免费生成 5 次，API 新用户开通送 100 积分（约合 1~4 次生成，单次约 3~9 元）；注意：面向专业 3D 工作流、受众较窄；官方活动页另有“限时 8 折”至 2027-01-03；权重不开源，仅托管服务。"
     },
     {
       "id": 2,
@@ -9341,6 +9385,17 @@
       "notes": "73分（来源20/可验证20/价值12/时效13/风险8）。部分属实：Bing索引摘要与帖子逐字吻合；主机镇（2026-11-14）与gwvpsceping两家独立评测交叉证实：洛杉矶CN2 GIA限流量系列2C1G500GCN2，2核1G/20G NVMe/50Mbps/500G流量，年付$29.90、续费$29.90，全系AMD EPYC，电信CN2 GIA/移动CMIN2/联通4837；官网被Cloudflare拦截未直接核对。与id1018不同产品（id1018为月付8折6核4G $12.72/月）。"
     },
     {
+      "id": 1360,
+      "title": "Opper 上线 Kolibri 1.1：免费试用一周（75B 开源 MoE）",
+      "url": "https://x.com/KOF97AI/status/2127646272844968167",
+      "author": "KOF97AI",
+      "category": "免费额度",
+      "score": 73,
+      "expiry_date": null,
+      "value": "Kolibri 1.1 API 免费试用一周，之后按量计费",
+      "notes": "73分（来源22/可验证20/价值10/时效13/风险8）。核实：Aleph Alpha 与 Opper 合作公告（venturecapital.com）——Kolibri 1.1（11-23 发布，75B MoE、Apache-2.0）已上 Opper，免费试用一周，之后按标准价；注意：原帖“输入输出都是 now $0”即指试用期内免费，非永久免费；Kolibri 1.1 权重开源可自托管，Opper 侧为托管 API；试用期后价格以 Opper 页为准。"
+    },
+    {
       "id": 12,
       "title": "AI 免费资源清单：Simular Box、Kaggle、Codespaces 等 6 项",
       "url": "https://x.com/Lovislexus/status/2119565631079219294",
@@ -11288,6 +11343,17 @@
       "notes": "70分（来源20/可验证24/价值10/时效10/风险6）。属实：多方引用Google官方定价页核实，gemini-3.8-flash与gemini-3.6-flash免费档标明Free of charge（免绑卡、无账单、输入输出全免），付费$0.75输入/$3.75输出每百万Token优惠价延至12-31，2027-01-01起翻倍至$1.50/$7.50；Carbon/Argon不在免费档。注意：免费档内容会被用于改进Google产品；免费档无Batch API、额度以AI Studio内显示为准。"
     },
     {
+      "id": 1364,
+      "title": "中行 APP 财富节答题领立减金（每月可领，实测多中 1.08 元）",
+      "url": "https://t.me/baipiaofl/67051",
+      "author": "白嫖福利推送",
+      "category": "金融卡券",
+      "score": 70,
+      "expiry_date": null,
+      "value": "答题领微信立减金，多为 1.08 元，每月可领",
+      "notes": "70分（来源20/可验证22/价值8/时效12/风险8）。核实：LINUX DO 原帖直读+多条当日跟帖印证——中行 APP 搜“2026中银财富节”→财富有道答题，奖品页领立减金跳微信兑换；评论多人当日中奖，多为 1.08 元三等奖、7 题中 1~4；无中行卡可注册中行数字卡参与，每月可领；注意：金额小、看运气，部分人全是“谢谢参与”，个别中奖后领取失败。"
+    },
+    {
       "id": 148,
       "title": "Termini iOS 终端软件永久 Pro 限免：美区与国区 App Store 均为 0 元",
       "url": "https://t.me/baipiaofl/64394",
@@ -11550,6 +11616,17 @@
       "expiry_date": null,
       "value": "西班牙+34号码保号，年成本约€4，护照实名、支持eSIM",
       "notes": "69分（来源20/可验证20/价值12/时效12/风险5）。核实：多家指南印证（esimtao/hubstudentseurope/abroadpin）——西班牙Simyo（Orange旗下）eSIM保号卡：预付费，新eSIM最低开卡€3.5、携号转网€1，月租可调至€0（最低€1档），每3个月充€1保号（一年€4），护照可实名，eSIM每年免费补发2次，支持VoLTE/VoWiFi与国际漫游。注意：须护照实名+西班牙地址（酒店/民宿地址即可，不核验），App与客服为西班牙语；保号须按期充值，长期不用会销号。"
+    },
+    {
+      "id": 1361,
+      "title": "百度搭子企业版注册领 7 天会员，得 25000 积分用 DeepSeek Flash",
+      "url": "https://t.me/baipiaofl/67046",
+      "author": "白嫖福利推送",
+      "category": "免费额度",
+      "score": 69,
+      "expiry_date": null,
+      "value": "注册领 7 天会员，25000 积分用 DeepSeek Flash",
+      "notes": "69分（来源20/可验证18/价值12/时效13/风险6）。核实：NodeSeek 原帖直读——百度搭子（dumate.cn）企业版注册免费领 7 天会员，得 25000 积分可用 DeepSeek Flash 模型；注意：仅原帖单一来源，官方活动条款未独立核到；“企业版注册”是否须企业资质未证实，领取以页面实时规则为准。"
     },
     {
       "id": 135,
@@ -11869,6 +11946,17 @@
       "expiry_date": null,
       "value": "已开通机器免费邮箱push；预售订单不可push",
       "notes": "68分（来源20/可验证20/价值10/时效10/风险8）。属实：NodeSeek原帖直读证实，DartNode已开通的机器可在后台免费邮箱push到另一邮箱，多条评论佐证（入口在已开通机器内）；预售订单（preorders）仍无法push。注意：push功能本身免费，但主要利好已有机器用户、属便利功能；也便于机器转让，注意甄别交易风险。"
+    },
+    {
+      "id": 1359,
+      "title": "德国 Uberspace 首月免费 Linux Shell（免绑卡，之后自选月费 €6 起）",
+      "url": "https://x.com/404jsh/status/2127625545668325729",
+      "author": "404jsh",
+      "category": "云服务器",
+      "score": 68,
+      "expiry_date": null,
+      "value": "首月免费完整 Linux Shell+SSH，免绑卡，之后自选月费",
+      "notes": "68分（来源20/可验证20/价值10/时效12/风险6）。核实：Uberspace 官网与手册——首月免费、无需填支付信息，之后自选月费（Budget €6/月起，可低于 €6 自选），完整 Linux 账号+SSH，10GB 存储；注意：原帖“免费免卡免邮箱”说法夸大，仅首月免费、长期须付费，不充值到期即停用；帖子另提用其带 Coze/Workbuddy“穿墙”，属灰色用法，不建议；邮箱注册时可选填。"
     },
     {
       "id": 1,
@@ -13942,5 +14030,5 @@
   "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
   "source": "X 羊毛自动化收集 + 人工审计",
   "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
-  "updated_at": "2026-12-01T13:45:18+08:00"
+  "updated_at": "2026-12-01T14:51:34+08:00"
 }
