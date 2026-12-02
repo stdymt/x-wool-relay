@@ -2,11 +2,24 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-02T21:44:43+08:00　|　条目数：1358　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-02T23:11:34+08:00　|　条目数：1372　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-02 21:40 轮）
+## 本轮新增（2026-12-02 22:40 轮）
 
-本轮无新增。
+- 68分 | Agent Skills：25个开源工程技能包（12.2万星，MIT） | tantanyuli | https://x.com/tantanyuli/status/2128120500152852760
+- 68分 | AppFlowy：开源AI协作工作区，Notion平替（8万星，AGPL-3.0） | KOF97AI | https://x.com/KOF97AI/status/2128103346313842824
+- 68分 | yt-dlp：命令行音视频下载工具（21万星，Unlicense） | KOF97AI | https://x.com/KOF97AI/status/2128116882813472878
+- 68分 | Hugo：极速静态网站生成器（9万星，Apache-2.0） | KOF97AI | https://x.com/KOF97AI/status/2128108054277411076
+- 68分 | LlamaIndex：文档解析与RAG检索框架（5.3万星，MIT） | KOF97AI | https://x.com/KOF97AI/status/2128099111799062541
+- 68分 | Logseq：本地优先双向链接知识库（4.6万星，AGPL-3.0） | KOF97AI | https://x.com/KOF97AI/status/2128094624619381001
+- 68分 | X羊毛速报：Qualia新号+50算力（12/3 02:00截止）+千问电商认证送标准版 | lovethelife2333 | https://x.com/lovethelife2333/status/2128105216817950764
+- 65分 | AI自查纠错：5个开源项目（Self-Refine/Reflexion/DeepEval/Promptfoo/Inspect AI） | tantanyuli | https://x.com/tantanyuli/status/2128105148899799521
+- 65分 | Cal.com：开源预约日程基础设施（5万星，自建替代闭源预约工具） | KOF97AI | https://x.com/KOF97AI/status/2128121366276866449
+- 65分 | Proton Pass Basic：30人团队密码管理器永久免费（无需绑卡） | NodeSeek官方频道 | https://t.me/nodeseekc/1051992
+- 62分 | SuperShot长截图：外区免费领终身Pro（国区已下架） | Lniosytest | https://x.com/Lniosytest/status/2128094470835200112
+- 62分 | uppcoder免费容器：2GB内存常驻Stack，免绑卡可SSH | 白嫖福利推送 | https://t.me/baipiaofl/67273
+- 62分 | 众安银行：跨境支付通1001元仍可领一折换汇券（实测） | SecJack96 | https://x.com/SecJack96/status/2128101996481966163
+- 60分 | Muse Grok X搜索技能：开源，须Grok付费订阅（555星，MIT） | 0xjackkk | https://x.com/0xjackkk/status/2128109472023523656
 
 ## 全部条目（按分数从高到低）
 
@@ -1145,6 +1158,13 @@
 | 68 | Marker：PDF转Markdown/JSON开源工具（4.1万星） | KOF97AI | https://x.com/KOF97AI/status/2128090455946752093 |
 | 68 | GraphRAG：微软开源图谱检索增强框架（3.7万星） | KOF97AI | https://x.com/KOF97AI/status/2128086364612690151 |
 | 68 | DSPy：编程式提示优化框架（3.9万星） | KOF97AI | https://x.com/KOF97AI/status/2128064103411523621 |
+| 68 | Agent Skills：25个开源工程技能包（12.2万星，MIT） | tantanyuli | https://x.com/tantanyuli/status/2128120500152852760 |
+| 68 | AppFlowy：开源AI协作工作区，Notion平替（8万星，AGPL-3.0） | KOF97AI | https://x.com/KOF97AI/status/2128103346313842824 |
+| 68 | yt-dlp：命令行音视频下载工具（21万星，Unlicense） | KOF97AI | https://x.com/KOF97AI/status/2128116882813472878 |
+| 68 | Hugo：极速静态网站生成器（9万星，Apache-2.0） | KOF97AI | https://x.com/KOF97AI/status/2128108054277411076 |
+| 68 | LlamaIndex：文档解析与RAG检索框架（5.3万星，MIT） | KOF97AI | https://x.com/KOF97AI/status/2128099111799062541 |
+| 68 | Logseq：本地优先双向链接知识库（4.6万星，AGPL-3.0） | KOF97AI | https://x.com/KOF97AI/status/2128094624619381001 |
+| 68 | X羊毛速报：Qualia新号+50算力（12/3 02:00截止）+千问电商认证送标准版 | lovethelife2333 | https://x.com/lovethelife2333/status/2128105216817950764 |
 | 67 | Muse 注册门槛放宽？邮箱注册，部分用户免绑卡 | Lovislexus | https://x.com/Lovislexus/status/2119475670468415544 |
 | 67 | 京东PLUS 1积分+0.1元兑智谱AI会员周卡（5000积分，约2000万+tokens） | NodeSeek官方频道 | https://t.me/nodeseekc/999068 |
 | 67 | Plasma One 会员调整 11 月 11 日生效：免费 Core 11 月 16 日到期降级（返现口径待官方确认） | mjjwiki | https://x.com/mjjwiki/status/2120142277171667356 |
@@ -1255,6 +1275,9 @@
 | 65 | LTX-Video：开源视频生成模型（1.2万星） | KOF97AI | https://x.com/KOF97AI/status/2128081284761313725 |
 | 65 | drawio：开源通用绘图编辑器（9.7千星） | KOF97AI | https://x.com/KOF97AI/status/2128072439511052694 |
 | 65 | 高德免费地图插件（嵌入式地图，免商用账号） | 白嫖福利推送 | https://t.me/baipiaofl/67254 |
+| 65 | AI自查纠错：5个开源项目（Self-Refine/Reflexion/DeepEval/Promptfoo/Inspect AI） | tantanyuli | https://x.com/tantanyuli/status/2128105148899799521 |
+| 65 | Cal.com：开源预约日程基础设施（5万星，自建替代闭源预约工具） | KOF97AI | https://x.com/KOF97AI/status/2128121366276866449 |
+| 65 | Proton Pass Basic：30人团队密码管理器永久免费（无需绑卡） | NodeSeek官方频道 | https://t.me/nodeseekc/1051992 |
 | 64 | DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90 | fwqgo_com | https://x.com/fwqgo_com/status/2120313054583988549 |
 | 64 | 华为云免费小鸡：每天签到做任务攒积分换代金券续费（基本无限续费） | 白嫖福利推送 | https://t.me/baipiaofl/64679 |
 | 64 | Altare 免费云：Minecraft/应用托管 4GB 内存免费（帖子说的 6G 内存+10G 硬盘不属实） | 白嫖福利推送 | https://t.me/baipiaofl/65436 |
@@ -1336,6 +1359,9 @@
 | 62 | Xinference：开源统一多模态推理平台 | KOF97AI | https://x.com/KOF97AI/status/2128076995594739823 |
 | 62 | koboldcpp：本地轻量大模型推理程序 | KOF97AI | https://x.com/KOF97AI/status/2128068324835897694 |
 | 62 | oh-my-vpsEye：VPS库存监控面板（补货时间轴+商家雷达） | NodeSeek官方频道 | https://t.me/nodeseekc/1051548 |
+| 62 | SuperShot长截图：外区免费领终身Pro（国区已下架） | Lniosytest | https://x.com/Lniosytest/status/2128094470835200112 |
+| 62 | uppcoder免费容器：2GB内存常驻Stack，免绑卡可SSH | 白嫖福利推送 | https://t.me/baipiaofl/67273 |
+| 62 | 众安银行：跨境支付通1001元仍可领一折换汇券（实测） | SecJack96 | https://x.com/SecJack96/status/2128101996481966163 |
 | 61 | 免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录） | OnlyJettTian | https://x.com/OnlyJettTian/status/2122977708162375817 |
 | 61 | ChatGPT Plus 菲区：App Store 内购 ₱999/月（约 $15.7），官网网页版 $20/月 | Lovislexus | https://x.com/Lovislexus/status/2123604744799432805 |
 | 61 | DotDotNetworks 美西三网精品网 $15.9/月 | fwqgo_com | https://x.com/fwqgo_com/status/2124042629503435166 |
@@ -1365,6 +1391,7 @@
 | 60 | 免费机场订阅200G：最后三天、五个名额（剩余名额未证实） | 白嫖福利推送 | https://t.me/baipiaofl/66678 |
 | 60 | DeluxHost网络星期一VPS年付€5起：4个新系列、荷兰机房、限量（风评差慎买） | NodeSeek官方频道 | https://t.me/nodeseekc/1046847 |
 | 60 | Grok Bot免费用户云电脑7/24运行（8CPU/16G/128G） | BlockInsight214 | https://x.com/BlockInsight214/status/2127541906200842474 |
+| 60 | Muse Grok X搜索技能：开源，须Grok付费订阅（555星，MIT） | 0xjackkk | https://x.com/0xjackkk/status/2128109472023523656 |
 | 55 | 蚂蚁百灵 Ling-3.2-flash API 上线前两周免费：560B 多模态、1M 上下文（约 11 月 19–20 日截止） | Lovislexus | https://x.com/Lovislexus/status/2120776562320847046 |
 | 55 | Sixpence 积分活动：Robinhood Chain 上 10,000 USDG 奖池（11月23日结束） | Airdrop Cabin | https://t.me/AirdropCabinOfficial/2902 |
 | 55 | Daisy Desk Challenge：免费回测赢 5,000,000 $DAISY（一人独得），报名至 11-23 | Airdrop Finder | https://t.me/airdropfind/129657 |
