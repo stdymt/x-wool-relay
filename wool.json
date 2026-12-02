@@ -1,5 +1,5 @@
 {
-  "count": 1396,
+  "count": 1391,
   "items": [
     {
       "id": 651,
@@ -1399,17 +1399,6 @@
       "notes": "87分（来源29/可验证25/价值16/时效8/风险9）。AMD官网证实：免费加入，$100 AMD Developer Cloud额度、1个月DeepLearning.AI Pro、私人Discord、每月硬件抽奖、积分升级解锁AMD Vault周边；无截止日、长期有效。"
     },
     {
-      "id": 887,
-      "title": "OKX 黑五：OKX 卡消费额外 2% 返现（合计 4%，仅限 EEA）",
-      "url": "https://t.me/nodeseekc/1028228",
-      "author": "NodeSeek官方频道",
-      "category": "金融卡券",
-      "score": 87,
-      "expiry_date": "2026-11-30",
-      "value": "EEA用户黑五期间OKX卡消费额外2% USDG返现（合计4%），活动奖励上限€20/人，至11-30",
-      "notes": "87分（来源28/可验证24/价值13/时效15/风险7）：OKX官网活动页与条款页证实：OKX Card Black Friday 2% Extra Cashback Campaign，活动期2026-11-23 19:00 CET至2026-11-30 23:59 CET；合资格的欧洲经济区（EEA）用户在活动页明确报名、持有已激活的虚拟OKX卡并完成身份验证后，用卡合规消费可额外获得2% USDG返现，活动奖励上限为等值€20/人；常规返现普通用户为2%、月上限$5，活动期内合计4%的说法成立，但常规月上限仍适用；ATM取现、类现金交易、转账等不计返现。注意：仅限支付卡消费、不是交易返现；非EEA居民（含中国内地用户）不适用。NodeSeek原帖因IP屏蔽未打开全文，以OKX官网为准。85+二审由本次核实完成。官方来源：https://www.okx.com/en-gb/learn/black-friday-card-cashback-campaign、https://www.okx.com/en-us/help/okx-card-boosted-cashback-terms"
-    },
-    {
       "id": 906,
       "title": "RakSmart硅谷独服E3-1230 $59.90/月",
       "url": "https://x.com/fwqgo_com/status/2125159997348647020",
@@ -1518,17 +1507,6 @@
       "expiry_date": null,
       "value": "VPS 1GB $15.98/年起，黑五价终身续费同价；共享主机 $9.49/年起",
       "notes": "86分（来源28/可验证22/价值16/时效12/风险8）。官网 2026 黑五页 racknerd.com/BlackFriday 核实属实，但 $7.99/年全站找不到，与 2026 现行价及 2025 年最低档 $10.60/年均对不上，疑似旧档或误传。VPS：1GB $15.98/年（1核、20GB SSD、1GB 内存、3TB 流量）、2.5GB $27.98/年、4GB $47.98/年（主推）、6GB $74.98/年、8GB $94.98/年；共享主机最低 $9.49/年；分销主机 $29.88/年起；独立服务器 $64/月起。FAQ 称黑五价格为终身续费同价。注意：页顶倒计时为滚动式短倒计时（核查时仅约 10 分钟且在走动），官网未给出黑五固定结束日。机房为美国达拉斯，共享面板为 AdminBolt。85+ 二审：浏览器核实已重开原帖与官方来源复核一致，留待晨报头条。"
-    },
-    {
-      "id": 544,
-      "title": "LayerOne 黑五：闪购 $7/年，月付7折/年付65折至11-30",
-      "url": "https://t.me/nodeseekc/1020727",
-      "author": "NodeSeek官方频道",
-      "category": "云服务器",
-      "score": 86,
-      "expiry_date": "2026-11-30（Cyber Monday；闪购每天限量3台）",
-      "value": "$7/年闪购（每天3台）；常规月付7折/年付65折至11-30",
-      "notes": "86分（来源25/可验证20/价值18/时效15/风险8）。商家LowEndTalk官方发帖（2026-11-19）与VNCoupon文章交叉核实：闪购gc.nano-mini $7/年（1 vCPU/1GB/15GB NVMe/3TB流量）每天只放3台、共44台，11-19当日已售罄、美东午夜补货；gc.medium闪购$7.50/月（5折，30台）；常规月付7折、年付65折至Cyber Monday（11-30），gc.nano $2.10/月、$18.72/年起；坦帕机房；凭VPS ID可领双倍内存。官网黑五页因Cloudflare人机验证未直接打开。须付费购买。"
     },
     {
       "id": 571,
@@ -1683,39 +1661,6 @@
       "expiry_date": null,
       "value": "$74.98/年，6核6GB，15TB/月流量，终身续费同价",
       "notes": "86分（来源26/可验证24/价值16/时效12/风险8）。官方黑五页证实：6GB KVM VPS $74.98/年，6核/85GB SSD/6GB内存、每月15TB流量、1Gbps端口、1个IPv4、完整root权限；FAQ明确终身续费同价（lifetime recurring，续费不涨价）。截止日未证实（页内仅约16分钟“完成下单”倒计时，疑似会话计时）。85+二审：18:00刚核实的官方页，计为已复核。"
-    },
-    {
-      "id": 1114,
-      "title": "ElevenLabs 黑五 Creator 年付首年 $99（最高 55% off）",
-      "url": "https://x.com/OnlyJettTian/status/2126265274920046864",
-      "author": "OnlyJettTian",
-      "category": "软件工具",
-      "score": 86,
-      "expiry_date": "2026-12-01",
-      "value": "Creator年付首年$99（原$220），Pro首年$445.50",
-      "notes": "86分（来源28/可验证23/价值16/时效12/风险7）。官网定价页核实属实：Creator年付首年$99（之后$220/年），最高55% off；Pro首年$445.50（之后$990/年）；截止12月1日（官网只写Dec 1，未见23:59 ET具体时刻）；仅限年付，Pro新用户完整55% off，按月付费老用户转年付50% off。85+二审：19:43-19:52刚核实的官方页，计为已复核。2026-11-28 08:40轮补充：KOF97AI 澄清——黑五折扣仅 Creator 和 Pro 年付参加首年折扣（非全套餐通打）。"
-    },
-    {
-      "id": 1144,
-      "title": "OpenArt 黑五最高 40% off（年付，视频模型 Pro/Wonder 5 折）",
-      "url": "https://x.com/KOF97AI/status/2126355364052611532",
-      "author": "KOF97AI",
-      "category": "订阅优惠",
-      "score": 86,
-      "expiry_date": "2026-11-30",
-      "value": "年付最高省40%，Wonder档$240→$144/年",
-      "notes": "86分：属实。openart.ai/pricing黑五横幅确认：年付最高40% off仅Wonder（$240→$144），视频模型5折仅Pro/Wonder档，Starter年付25% off（$14→$11）；截止11-30。2026-11-28 02:40轮独立浏览器核实（即报前已复核）。"
-    },
-    {
-      "id": 1184,
-      "title": "SMTPDog黑五Lite $4：11000封/12个月/1000域名（截止11-30）",
-      "url": "https://t.me/baipiaofl/66669",
-      "author": "白嫖福利推送",
-      "category": "软件工具",
-      "score": 86,
-      "expiry_date": "2026-11-30",
-      "value": "$4买11000封SMTP额度，12个月有效，1000域名",
-      "notes": "86分（来源25/可验证25/价值15/时效12/风险9）。属实：商家SMTPDog（LET黑五首发，运营方TokenOpen Inc），Lite套餐$4（原价$4.99，码LETBF20八折），10,000+1,000奖励=11,000封，1,000个域名，12个月有效，SMTP+REST API，支持SPF/DKIM/DMARC，每日500封/每小时200封，截止2026-11-30 23:59 EST；$4约合28元人民币。来源：https://smtp.dog、https://zhujitips.com/15158。85+二审由本次核实重开官网完成。"
     },
     {
       "id": 1336,
@@ -2398,17 +2343,6 @@
       "expiry_date": null,
       "value": "1核1G/20G SSD/每月3TB/独立IPv4/1Gbps，$15.98/年续费同价终身；3TB翻6TB为社区活动、非官网规则",
       "notes": "84分（来源25/可验证23/价值16/时效13/风险7）。独立浏览器核实：官网黑五页 racknerd.com/BlackFriday 写明 1 GB KVM VPS $15.98/年，1 核、1 GB 内存、20 GB SSD、每月 3 TB 流量、1 个 IPv4、1 Gbps 端口；FAQ 明确“续费同价，终身有效”；页面倒计时显示活动临近结束，购买按钮正常、有库存；“11 月 20 日上架”与 LowEndBox 2026-11-20 报道一致。注意：“每月 3TB 可免费翻到 6TB”在官网黑五页上不存在，该规则来自社区推广（GitHub 整理的 RackNerd Double Bandwidth 活动），需购买符合条件的促销套餐后到 LowEndTalk 活动帖回帖订单号、由官方人工翻倍，非自动、非官网承诺，黑五款是否符合条件官网未写明。"
-    },
-    {
-      "id": 752,
-      "title": "YAKKAMON空投 Season 0免费注册领怪物蛋、前5000名分5010个NFT",
-      "url": "https://t.me/airdrop_alert_dot_com/3660",
-      "author": "AirdropAlert-com | Crypto Airdrops for Everyone",
-      "category": "免费额度",
-      "score": 84,
-      "expiry_date": "2026-12-02",
-      "value": "免费注册参与，Season 0空投5010个NFT给前5000名积分排名者；无须付费或拉人头即可参与，但实际获奖须持续做任务冲积分排名",
-      "notes": "84分。官方文档逐项证实：澳洲Thought Farm开发（Sunflower Land团队）、Ronin链可交易怪物NFT、用$FLOWER不发新币、Season 0进行中、每日任务/连胜赚积分、每合格推荐75积分、注册免费送怪物蛋（仅需邮箱、无须钱包）、前5000名分5010个NFT、early access 11月30日、NFT空投12月2日（11月26日排行榜隐藏、11月27日快照锁定）。须修正：免费怪物蛋不是NFT，蛋型按注册顺序定，现注册162,619名之后大概率只剩Basic蛋；进游戏只看积分排名，早注册不等于早进游戏；推荐规则有冲突未解决（第6个起被推荐人须验证Discord+Twitter并达100积分，另有说法称须存入100 $FLOWER）；$FLOWER充值可选项但充值越多积分指数级越多，充值资金到Chapter 0开始后才能免税提现且初期或有限额，存在锁定风险。普通参与者中奖概率低（16万注册者争5000名额）。"
     },
     {
       "id": 762,
@@ -3303,14 +3237,14 @@
     },
     {
       "id": 69,
-      "title": "Google Vids 免费每月 3 条 15 秒 AI 视频（Gemini Omni 1.2 Flash）",
+      "title": "Google Vids 免费每月 60 秒 AI 视频 + 6 个虚拟形象（Gemini Omni）",
       "url": "https://x.com/KOF97AI/status/2120015305347108962",
       "author": "KOF97AI",
       "category": "免费额度",
       "score": 82,
       "expiry_date": "无固定截止日（每月3条，月初重置）",
       "value": "每月 3 条 15 秒 AI 视频免费（API 价约 3.15 美元/月），无需绑卡",
-      "notes": "82分（来源20/可验证25/价值12/时效15/风险10）：Google 官方 2026-11-05 公告（blog.google）+ 多家媒体证实：任何 Google 账号或 Workspace 订阅用户在 Google Vids 里每月可免费生成 3 条 15 秒 AI 视频（Gemini Omni 1.2 Flash，3–15 秒可选，720p/1080p），无需绑卡、无试用倒计时。注意：①每月额度月初重置（太平洋时间每月 1 日 0 点），用完即止，Vids 内不售卖额外额度；②帖子称“Gemini Omni 1.2 在 Arena 盲测排名第一”未独立核实，不以此为准；③免费档为个人账号 60 秒/月口径与公告 3 条 15 秒口径并存，按 3 条计、第四条当 bonus；④生成内容带 SynthID 隐形水印；⑤帖子另提 Adobe Firefly 为第二款工具，未展开条款，本条只记 Google Vids。"
+      "notes": "82分（来源20/可验证25/价值12/时效15/风险10）：Google 官方 2026-11-05 公告（blog.google）+ 多家媒体证实：任何 Google 账号或 Workspace 订阅用户在 Google Vids 里可免费生成 AI 视频（Gemini Omni，3–15 秒可选，720p/1080p），无需绑卡、无试用倒计时。2026-12-03晨报复核更新额度口径（以 Google 官方可用性表 11-06 版为准）：个人账号每月 60 秒 AI 视频片段 + 6 个 AI 虚拟形象 + 50 积分（配音/生图等其他 AI 功能），每月 1 日太平洋时间 0 点重置、不滚动；旧“每月 3 条 15 秒”口径为 11-05 公告版，已过时。注意：①帖子称“Gemini Omni 1.2 在 Arena 盲测排名第一”未独立核实，不以此为准；②生成内容带 SynthID 隐形水印；③帖子另提 Adobe Firefly 为第二款工具，未展开条款，本条只记 Google Vids。"
     },
     {
       "id": 71,
@@ -4488,6 +4422,17 @@
       "expiry_date": "2026-12-31",
       "value": "连订6个月实付$120返$60，相当于半价",
       "notes": "82分。官方条款 paypal.com/us/campaign/openai_tnc 核实：须美国居民、美区个人PayPal满3个月、首次经PayPal App内入口订阅、过去30天未用该PayPal付过ChatGPT；每期返$10、共6期上限$60；79,000名额先到先得；须连订6个月才拿满。国内用户基本不符合条件。"
+    },
+    {
+      "id": 1494,
+      "title": "Fish Audio S3 Pro 免费一个月（s3-pro-free）",
+      "url": "https://t.me/baipiaofl/67310",
+      "author": "白嫖福利推送",
+      "category": "免费额度",
+      "score": 82,
+      "expiry_date": null,
+      "value": null,
+      "notes": "82分：Fish Audio 官方博客（2026-12-02）证实 S3 Pro 当天发布，s3-pro-free 与付费版同模型、免费调用（API header 设 s3-pro-free、不带 latency 即可）；发布帖称免费 1 个月，Vercel AI Gateway 侧免费至 12-31；官方文档未印具体截止日，按上线 offer 处理。另有网页免费档每月 8000 积分（个人用）。无 TTFA/DPA/ZDR 保障、非实时场景用。"
     },
     {
       "id": 527,
@@ -12531,17 +12476,6 @@
       "notes": "68分。GitHub直读证实：logseq/logseq，45778星、AGPL-3.0，本地优先双向链接知识库。"
     },
     {
-      "id": 1467,
-      "title": "X羊毛速报：Qualia新号+50算力（12/3 02:00截止）+千问电商认证送标准版",
-      "url": "https://x.com/lovethelife2333/status/2128105216817950764",
-      "author": "lovethelife2333",
-      "category": "免费额度",
-      "score": 68,
-      "expiry_date": "2026-12-03",
-      "value": "Qualia+50算力（12/3 02:00截止）+千问标准版1个月",
-      "notes": "68分。速报合集：Qualia新号加50算力经官方定价页证实（截止12/3 02:00北京，24小时内用完）、千问办公电商认证经官方文档证实（1个月标准版98元加2000积分，至12/31）、Blaxel免费档经定价页证实（Tier 0免费10沙盒，“200美元”未证实）；其余条目未核实，ZCode条目不计。"
-    },
-    {
       "id": 1470,
       "title": "谷歌Search Profile：个人主页免费领（1万粉可申领）",
       "url": "https://x.com/Mileson07/status/2128149651018911862",
@@ -13838,6 +13772,17 @@
       "expiry_date": null,
       "value": "开源免费，自建预约日历",
       "notes": "65分。GitHub证实：calcom/cal.com开源预约日程基础设施，帖子称50468星；注意帖子称MIT，GitHub API快照显示协议为Other（未识别），以仓库LICENSE为准。"
+    },
+    {
+      "id": 1467,
+      "title": "X羊毛速报：Qualia新号+50算力（12/3 02:00截止）+千问电商认证送标准版",
+      "url": "https://x.com/lovethelife2333/status/2128105216817950764",
+      "author": "lovethelife2333",
+      "category": "免费额度",
+      "score": 65,
+      "expiry_date": "2026-12-03",
+      "value": "Qualia+50算力（12/3 02:00截止）+千问标准版1个月",
+      "notes": "68分→65分（2026-12-03晨报复核降分）。速报合集：Qualia新号加50算力经官方定价页证实，但已于12/3 02:00北京截止过期；千问办公电商认证经官方文档证实（1个月标准版98元加2000积分，至12/31）仍有效、Blaxel免费档经定价页证实（Tier 0免费10沙盒，“200美元”未证实）仍有效；其余条目未核实，ZCode条目不计。"
     },
     {
       "id": 1468,
@@ -15361,5 +15306,5 @@
   "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
   "source": "X 羊毛自动化收集 + 人工审计",
   "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
-  "updated_at": "2026-12-03T06:44:17+08:00"
+  "updated_at": "2026-12-03T07:43:53+08:00"
 }
