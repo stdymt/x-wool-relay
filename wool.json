@@ -1,5 +1,5 @@
 {
-  "count": 1317,
+  "count": 1319,
   "items": [
     {
       "id": 651,
@@ -8054,6 +8054,17 @@
       "notes": "76分（来源20/可验证25/价值12/时效11/风险8）。属实：官网tinyfish.ai/pricing核实：TinySearch $0.00/次（30次/分钟、500次/小时）、TinyFetch $0.00/URL（150个/分钟、1000个/天），免绑卡、$0钱包余额仍可用；新账号送$8钱包额度（可试TinyAgent/Browser，充值$10起）。学生计划另有$35钱包额度（学术邮箱注册自动到账，个人Gmail不合格）。"
     },
     {
+      "id": 1415,
+      "title": "支付宝“攒黄金”新一期：免费薅30-40消费券红包",
+      "url": "https://t.me/baipiaofl/67199",
+      "author": "白嫖福利推送",
+      "category": "金融卡券",
+      "score": 76,
+      "expiry_date": null,
+      "value": "30-40元消费券，成本约¥3-4磨损（另需¥800短暂占用，即买即卖）",
+      "notes": "76分；NodeLoc原帖t/120374证实：支付宝首页搜“攒黄金”，挖到“攒一笔”15元左右消费红包或18mg黄金任务；买¥800积存金后即卖，磨损约¥3-4；新一期刚出，无明确截止；不是所有账号都有任务，可换账号试。"
+    },
+    {
       "id": 38,
       "title": "Ondo Perps 每周 500 万积分 + USDC 池：交易量与持仓分奖励",
       "url": "https://x.com/AllForAirdrop/status/2080828560336679096",
@@ -14115,6 +14126,17 @@
       "notes": "62分。核实：xmz28/CarWithin证实，AGPL-3.0，约1060星，最新v1.0.7（2026-12-01）；iPhone本机跑CarPlay投浏览器/无线CarLife/摩托车电摩仪表（九号、本田、凯越等）。注意：用私有iOS接口，系统升级可能失效；须自行签名未签名IPA安装；仅iOS 16+；局域网接收页无鉴权，仅可信网络用。"
     },
     {
+      "id": 1416,
+      "title": "Mochi：Mac刘海收纳Claude Code/Codex等6款CLI Agent的开源工具",
+      "url": "https://t.me/nodeseekc/1050667",
+      "author": "NodeSeek官方频道",
+      "category": "软件工具",
+      "score": 62,
+      "expiry_date": null,
+      "value": "免费开源Mac工具",
+      "notes": "62分；GitHub Wholiver/Mochi证实：MIT、v0.0.1、4星；Mac刘海收纳6款CLI Agent对话+多标签终端+插件中心（Skill/MCP/Plugin），纯本地运行；仅macOS 14.0+、Apple M芯片；首版未公证，首次打开需xattr -cr。"
+    },
+    {
       "id": 435,
       "title": "免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录）",
       "url": "https://x.com/OnlyJettTian/status/2122977708162375817",
@@ -14492,5 +14514,5 @@
   "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
   "source": "X 羊毛自动化收集 + 人工审计",
   "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
-  "updated_at": "2026-12-02T13:49:23+08:00"
+  "updated_at": "2026-12-02T14:43:59+08:00"
 }
