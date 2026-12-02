@@ -1,5 +1,5 @@
 {
-  "count": 1319,
+  "count": 1331,
   "items": [
     {
       "id": 651,
@@ -5700,6 +5700,17 @@
       "notes": "80分：DeepSeek Harness 安卓 APK（DSH-Android/DSHA），开源 MIT，GitHub 约 3.8k 星，最新 release v0.2.2（2026-11-10），近 30 天仍有提交。免 Root、免 Termux，装 APK 即可在手机上跑 DSH 智能体；核实：followagents/hysenlabs/cnblogs/dev.to 多方证实项目真实，内置 Ubuntu 24.04 arm64 环境 + Node.js + @deepseek-ai/dsh。风险：APK 侧载约 302MB，需自备 DeepSeek API Key（模型按量计费），仅 Android 11+ arm64；帖中称开无障碍权限可读屏/代点操作手机 App，权限风险自行评估。"
     },
     {
+      "id": 1417,
+      "title": "英国 iFAST 银行：中国护照远程开户，0 年费多币种账户",
+      "url": "https://x.com/0xjackkk/status/2128024202490057010",
+      "author": "0xjackkk",
+      "category": "金融卡券",
+      "score": 80,
+      "expiry_date": null,
+      "value": "英国银行远程开户，0年费多币种",
+      "notes": "80分；多方证实：iFAST Global Bank 为英国持牌银行（PRA/FCA 监管、FSCS 保障 120000 英镑），中国护照+地址证明可远程开户，0 年费、多币种账户；首笔须本人名下账户转入，邀新 5 英镑需存 500 英镑；注意官方禁向加密平台转账。本帖为转捞旧帖，常驻开户、无截止日。"
+    },
+    {
       "id": 16,
       "title": "Kaggle免费GPU双T4跑30B编程大模型",
       "url": "https://x.com/Lovislexus/status/2119595831036960924",
@@ -6479,6 +6490,17 @@
       "expiry_date": null,
       "value": "每天免费生成 5 次 3D 资产，API 新用户送 100 积分",
       "notes": "78分（来源24/可验证22/价值11/时效13/风险8）。核实：多家报道印证（iamag/gptonline/arex）——腾讯混元 Hy3D 3.6（11-27 发布）已上腾讯云 TokenHub API，混元 3D 创作引擎每天免费生成 5 次，API 新用户开通送 100 积分（约合 1~4 次生成，单次约 3~9 元）；注意：面向专业 3D 工作流、受众较窄；官方活动页另有“限时 8 折”至 2027-01-03；权重不开源，仅托管服务。"
+    },
+    {
+      "id": 1419,
+      "title": "星展银联钻石扣账卡：内地消费 10% 回赠，丰盛理财专享（至 12-31）",
+      "url": "https://x.com/Lniosytest/status/2128019594334159261",
+      "author": "Lniosytest",
+      "category": "金融卡券",
+      "score": 78,
+      "expiry_date": "2026-12-31",
+      "value": "内地消费10%回赠，封顶1800港币",
+      "notes": "78分；星展官网与港媒证实：银联钻石扣账卡内地/台湾/澳门消费 10% 回赠（丰盛理财档，封顶 1800 港币）、其他海外 5%、香港本地 2%，迎新最高 250 港币；活动至 2026-12-31，回赠约 2027-06-30 前到账。注意：10% 档须丰盛理财（月均总资产 100 万港币），门槛高；借记卡、花自己账户的钱。"
     },
     {
       "id": 2,
@@ -10705,6 +10727,17 @@
       "notes": "72分。核实：@brightdata/mcp官方README（npm）多方证实：每月免费5000次请求，免绑卡，每月1号刷新，不结转；含搜索/抓取/转Markdown与远程浏览器工具，超额后请求停止、无意外扣费（除非已充值）。注意：原帖称“超额会负余额封号”未见官方口径，README称用完即停。"
     },
     {
+      "id": 1420,
+      "title": "免 Key 的公开 X 搜索 API：radar.hashneuron.space，可直接调",
+      "url": "https://x.com/BlockInsight214/status/2128023499994431981",
+      "author": "BlockInsight214",
+      "category": "软件工具",
+      "score": 72,
+      "expiry_date": null,
+      "value": "免Key免登录的 X 搜索接口",
+      "notes": "72分；实测证实：curl 请求 radar.hashneuron.space/api/public/search 返回 live 结果（q=Buffett，3 条），免 Key、免登录；第三方非官方接口，随时可能限流或失效。"
+    },
+    {
       "id": 550,
       "title": "搬瓦工大阪 Equinix Ultra：$49.99/月，2核2G/40G SSD/500G流量（延迟与流媒体说法未证实）",
       "url": "https://x.com/fwqgo_com/status/2123634943838564863",
@@ -12300,6 +12333,50 @@
       "notes": "68分。核实：immich-app/immich多方证实，约12万星、AGPL-3.0，手机自动备份、人脸聚类、语义搜索，v3.4.2；免费无付费墙。注意：自托管需自己的服务器/硬盘与备份，零软件费不等于零成本；原帖正文末尾略有截断，关键事实完整。"
     },
     {
+      "id": 1423,
+      "title": "ub-mode：《Clean Code》作者 Uncle Bob 的 AI 编程规则，开源免费（约 8k 星）",
+      "url": "https://x.com/tantanyuli/status/2127997690277405082",
+      "author": "tantanyuli",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "免费开源，Uncle Bob 编程规则",
+      "notes": "68分；GitHub unclebob/ub-mode 证实：约 8k 星，单文件 SKILL.md，三阶段（先跑通/再做对/持续打磨）+ Crapper/Dryer/Mutator 三个质量门禁工具；无许可证声明，规则文本不可正式再分发。"
+    },
+    {
+      "id": 1425,
+      "title": "Sunshine：自托管游戏串流服务器，开源免费（约 4.4 万星，GPL-3.0）",
+      "url": "https://x.com/Ylj158852/status/2128014424346931534",
+      "author": "Ylj158852",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "免费开源（GPL-3.0），游戏串流",
+      "notes": "68分；GitHub SunshineStream/Sunshine 证实：约 4.4 万星、GPL-3.0，自托管游戏串流服务器，配 Moonlight 客户端手机/电视玩 3A 大作，AMD/Intel/英伟达硬编，最高 4K 120fps；须自备带显卡的主机。"
+    },
+    {
+      "id": 1427,
+      "title": "公益 GIF 生图：免费做微信表情包，送 500 积分兑换码",
+      "url": "https://t.me/baipiaofl/67206",
+      "author": "白嫖福利推送",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "免费，500积分兑换码（先到先得）",
+      "notes": "68分；LINUX DO 原帖 t/3286634 证实：公益项目，免费做 GIF/表情包（接 GPT 2.6 生图），两个百次 500 积分兑换码 ADXG-E68T、7WTU-UKVK，先到先得；注意：站内登录曾报 bug、作者称在修复，有用户已领到；个人项目、稳定性待观察。"
+    },
+    {
+      "id": 1428,
+      "title": "Douyin-Downloader：抖音批量下载开源工具（约 1.27 万星，MIT）",
+      "url": "https://x.com/Ylj158852/status/2128023862273306797",
+      "author": "Ylj158852",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "免费开源（MIT），抖音批量下载",
+      "notes": "68分；GitHub jiji262/douyin-downloader 证实：约 1.27 万星、MIT，抖音主页批量下载（视频/图集/合集/原声），增量去重、本地转字幕；注意：抖音请求校验目前会拦 CLI 下载，桌面版 Douzy 部分高级功能须激活，实际可用性以实测为准。"
+    },
+    {
       "id": 1,
       "title": "Muse 注册门槛放宽？邮箱注册，部分用户免绑卡",
       "url": "https://x.com/Lovislexus/status/2119475670468415544",
@@ -13400,6 +13477,39 @@
       "notes": "65分。核实：Google Labs实验（labs.google.com/pomelli），实验期内免费，数百次图片/视频生成额度，202个国家和地区、仅英文、18+；输官网URL提取品牌DNA出社媒campaign、产品图与短视频。注意：原帖称“新出”不准确，Pomelli 2025-10-28已公测；实验性质，免费额度与功能随时可能变。"
     },
     {
+      "id": 1418,
+      "title": "claude-video-effects：45 种视频特效的 Claude Code Skill，开源免费（约 1.3k 星）",
+      "url": "https://x.com/tantanyuli/status/2128013041409413514",
+      "author": "tantanyuli",
+      "category": "软件工具",
+      "score": 65,
+      "expiry_date": null,
+      "value": "免费开源，45种视频特效",
+      "notes": "65分；GitHub Vibha-Ramprakash/claude-video-effects 证实：约 1.3k 星，45-51 种视频特效，Claude Code 里 /effects 调用，人脸追踪+背景分层；须自备 Claude Code；仓库未标许可证。"
+    },
+    {
+      "id": 1421,
+      "title": "Uptime Kuma：自托管网站监控+状态页，开源免费（约 9.5 万星）",
+      "url": "https://x.com/KOF97AI/status/2128016156837761038",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 65,
+      "expiry_date": null,
+      "value": "免费开源（MIT），自托管监控",
+      "notes": "65分；GitHub louislam/uptime-kuma 证实：约 9.5 万星、MIT，自托管监控（HTTP/TCP/Ping/DNS/Docker 等）+状态页+ 90 多种通知；Docker 一条命令可起；注意认准官方仓库，uptimekuma.co 非官网。"
+    },
+    {
+      "id": 1426,
+      "title": "Coolify：自托管 PaaS 平台，开源免费（约 6.7 万星）",
+      "url": "https://x.com/KOF97AI/status/2128003194924183665",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 65,
+      "expiry_date": null,
+      "value": "免费开源（Apache-2.0），自托管 PaaS",
+      "notes": "65分；GitHub coollabsio/coolify 证实：约 6.7 万星、Apache-2.0，自托管 PaaS（应用/数据库/域名/HTTPS 一把梭），自托管无许可费、只付服务器钱；最低 2 核 2G 10G，须自备服务器。"
+    },
+    {
       "id": 123,
       "title": "DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90",
       "url": "https://x.com/fwqgo_com/status/2120313054583988549",
@@ -14137,6 +14247,28 @@
       "notes": "62分；GitHub Wholiver/Mochi证实：MIT、v0.0.1、4星；Mac刘海收纳6款CLI Agent对话+多标签终端+插件中心（Skill/MCP/Plugin），纯本地运行；仅macOS 14.0+、Apple M芯片；首版未公证，首次打开需xattr -cr。"
     },
     {
+      "id": 1422,
+      "title": "MuseLink：把 Muse 接到本地电脑的开源工具（MIT，约 427 星）",
+      "url": "https://x.com/OnlyJettTian/status/2128013800150368470",
+      "author": "OnlyJettTian",
+      "category": "软件工具",
+      "score": 62,
+      "expiry_date": null,
+      "value": "免费开源（MIT），Muse 接管本地电脑",
+      "notes": "62分；GitHub API 证实：Aenvo/MuseLink 427 星、MIT，把 Muse 接到本地电脑（Win/Linux/macOS），翻文件、跑终端、改代码；注意：等于把本地电脑控制权交给 Agent，务必先读 README 权限机制。"
+    },
+    {
+      "id": 1424,
+      "title": "Litestream：SQLite 持续备份到 S3，开源免费（约 1.5 万星）",
+      "url": "https://x.com/KOF97AI/status/2128007855257321866",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 62,
+      "expiry_date": null,
+      "value": "免费开源（Apache-2.0），SQLite 备份",
+      "notes": "62分；GitHub benbjohnson/litestream 证实：约 1.5 万星、Apache-2.0，SQLite 变更持续复制到 S3 兼容存储，一键恢复；须自备对象存储。"
+    },
+    {
       "id": 435,
       "title": "免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录）",
       "url": "https://x.com/OnlyJettTian/status/2122977708162375817",
@@ -14514,5 +14646,5 @@
   "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
   "source": "X 羊毛自动化收集 + 人工审计",
   "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
-  "updated_at": "2026-12-02T14:43:59+08:00"
+  "updated_at": "2026-12-02T15:49:46+08:00"
 }
