@@ -1,5 +1,5 @@
 {
-  "count": 1395,
+  "count": 1396,
   "items": [
     {
       "id": 651,
@@ -14951,6 +14951,17 @@
       "notes": "62分。NodeSeek原帖post-1101901-1直读：阿里Qoder（阿里版Muse）自带云电脑，4核/8G/30G盘、预装Ubuntu 22.04，云端运行换设备接着用，作者称实际运行环境实测规格；入口qoder.cn活动页（带邀请码）。注意：与在册id761电信TeleAgent云电脑不同产品、与id1200 Qoder新用户礼卡不同活动；官方活动页细则（免费时长/名额）未读到，帖子带AFF。"
     },
     {
+      "id": 1493,
+      "title": "VPSLoot免费服务器导航：24个免费VPS/云服务/GPU福利汇总",
+      "url": "https://x.com/Lovislexus/status/2128247849444098230",
+      "author": "Lovislexus",
+      "category": "云服务器",
+      "score": 62,
+      "expiry_date": null,
+      "value": "免费导航站：24个$0服务器/沙盒/托管offer汇总",
+      "notes": "62分。vpsloot.surge.sh直读证实：24个免费offer（VPS试用、AI云电脑、共享主机、Serverless、GPU）汇总导航站；纯导航、无直接福利、无需注册。注意：第三方聚合页，所列offer可能过期，建站前逐个核对。"
+    },
+    {
       "id": 435,
       "title": "免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录）",
       "url": "https://x.com/OnlyJettTian/status/2122977708162375817",
@@ -15350,5 +15361,5 @@
   "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
   "source": "X 羊毛自动化收集 + 人工审计",
   "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
-  "updated_at": "2026-12-03T04:46:31+08:00"
+  "updated_at": "2026-12-03T06:44:17+08:00"
 }
