@@ -2,22 +2,11 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-02T15:49:46+08:00　|　条目数：1331　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-02T16:43:34+08:00　|　条目数：1332　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-02 15:40 轮）
+## 本轮新增（2026-12-02 16:40 轮）
 
-- 80分 [英国 iFAST 银行：中国护照远程开户，0 年费多币种账户](https://x.com/0xjackkk/status/2128024202490057010)
-- 78分 [星展银联钻石扣账卡：内地消费 10% 回赠，丰盛理财专享（至 12-31）](https://x.com/Lniosytest/status/2128019594334159261)
-- 72分 [免 Key 的公开 X 搜索 API：radar.hashneuron.space，可直接调](https://x.com/BlockInsight214/status/2128023499994431981)
-- 68分 [ub-mode：《Clean Code》作者 Uncle Bob 的 AI 编程规则，开源免费（约 8k 星）](https://x.com/tantanyuli/status/2127997690277405082)
-- 68分 [Sunshine：自托管游戏串流服务器，开源免费（约 4.4 万星，GPL-3.0）](https://x.com/Ylj158852/status/2128014424346931534)
-- 68分 [公益 GIF 生图：免费做微信表情包，送 500 积分兑换码](https://t.me/baipiaofl/67206)
-- 68分 [Douyin-Downloader：抖音批量下载开源工具（约 1.27 万星，MIT）](https://x.com/Ylj158852/status/2128023862273306797)
-- 65分 [claude-video-effects：45 种视频特效的 Claude Code Skill，开源免费（约 1.3k 星）](https://x.com/tantanyuli/status/2128013041409413514)
-- 65分 [Uptime Kuma：自托管网站监控+状态页，开源免费（约 9.5 万星）](https://x.com/KOF97AI/status/2128016156837761038)
-- 65分 [Coolify：自托管 PaaS 平台，开源免费（约 6.7 万星）](https://x.com/KOF97AI/status/2128003194924183665)
-- 62分 [MuseLink：把 Muse 接到本地电脑的开源工具（MIT，约 427 星）](https://x.com/OnlyJettTian/status/2128013800150368470)
-- 62分 [Litestream：SQLite 持续备份到 S3，开源免费（约 1.5 万星）](https://x.com/KOF97AI/status/2128007855257321866)
+- 62分 [ROOMusic：AI原生的私人音乐库，开源免费（AGPL-3.0）](https://t.me/nodeseekc/1051104)
 
 ## 全部条目（按分数从高到低）
 
@@ -1320,6 +1309,7 @@
 | 62 | Mochi：Mac刘海收纳Claude Code/Codex等6款CLI Agent的开源工具 | NodeSeek官方频道 | https://t.me/nodeseekc/1050667 |
 | 62 | MuseLink：把 Muse 接到本地电脑的开源工具（MIT，约 427 星） | OnlyJettTian | https://x.com/OnlyJettTian/status/2128013800150368470 |
 | 62 | Litestream：SQLite 持续备份到 S3，开源免费（约 1.5 万星） | KOF97AI | https://x.com/KOF97AI/status/2128007855257321866 |
+| 62 | ROOMusic：AI原生的私人音乐库，开源免费（AGPL-3.0） | NodeSeek官方频道 | https://t.me/nodeseekc/1051104 |
 | 61 | 免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录） | OnlyJettTian | https://x.com/OnlyJettTian/status/2122977708162375817 |
 | 61 | ChatGPT Plus 菲区：App Store 内购 ₱999/月（约 $15.7），官网网页版 $20/月 | Lovislexus | https://x.com/Lovislexus/status/2123604744799432805 |
 | 61 | DotDotNetworks 美西三网精品网 $15.9/月 | fwqgo_com | https://x.com/fwqgo_com/status/2124042629503435166 |
