@@ -2,12 +2,22 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-02T14:43:59+08:00　|　条目数：1319　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-02T15:49:46+08:00　|　条目数：1331　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-02 14:40 轮）
+## 本轮新增（2026-12-02 15:40 轮）
 
-- 76分 [支付宝“攒黄金”新一期：免费薅30-40消费券红包](https://t.me/baipiaofl/67199)
-- 62分 [Mochi：Mac刘海收纳Claude Code/Codex等6款CLI Agent的开源工具](https://t.me/nodeseekc/1050667)
+- 80分 [英国 iFAST 银行：中国护照远程开户，0 年费多币种账户](https://x.com/0xjackkk/status/2128024202490057010)
+- 78分 [星展银联钻石扣账卡：内地消费 10% 回赠，丰盛理财专享（至 12-31）](https://x.com/Lniosytest/status/2128019594334159261)
+- 72分 [免 Key 的公开 X 搜索 API：radar.hashneuron.space，可直接调](https://x.com/BlockInsight214/status/2128023499994431981)
+- 68分 [ub-mode：《Clean Code》作者 Uncle Bob 的 AI 编程规则，开源免费（约 8k 星）](https://x.com/tantanyuli/status/2127997690277405082)
+- 68分 [Sunshine：自托管游戏串流服务器，开源免费（约 4.4 万星，GPL-3.0）](https://x.com/Ylj158852/status/2128014424346931534)
+- 68分 [公益 GIF 生图：免费做微信表情包，送 500 积分兑换码](https://t.me/baipiaofl/67206)
+- 68分 [Douyin-Downloader：抖音批量下载开源工具（约 1.27 万星，MIT）](https://x.com/Ylj158852/status/2128023862273306797)
+- 65分 [claude-video-effects：45 种视频特效的 Claude Code Skill，开源免费（约 1.3k 星）](https://x.com/tantanyuli/status/2128013041409413514)
+- 65分 [Uptime Kuma：自托管网站监控+状态页，开源免费（约 9.5 万星）](https://x.com/KOF97AI/status/2128016156837761038)
+- 65分 [Coolify：自托管 PaaS 平台，开源免费（约 6.7 万星）](https://x.com/KOF97AI/status/2128003194924183665)
+- 62分 [MuseLink：把 Muse 接到本地电脑的开源工具（MIT，约 427 星）](https://x.com/OnlyJettTian/status/2128013800150368470)
+- 62分 [Litestream：SQLite 持续备份到 S3，开源免费（约 1.5 万星）](https://x.com/KOF97AI/status/2128007855257321866)
 
 ## 全部条目（按分数从高到低）
 
@@ -531,6 +541,7 @@
 | 80 | NodeSupport 免费香港VPS赞助计划（NodeSeek×YxVM，博客/开源/频道/App可申，四档1C~4C） | 404jsh | https://x.com/404jsh/status/2127693917298872459 |
 | 80 | Antigravity 条款更新：违规只暂停 Antigravity，不影响整个 Google 账号 | Xigle8 | https://x.com/Xigle8/status/2127807678261117230 |
 | 80 | DSH-Android：DeepSeek Harness 安卓 APK，免 Root/免 Termux 手机跑智能体 | tantanyuli | https://x.com/tantanyuli/status/2127890484022661475 |
+| 80 | 英国 iFAST 银行：中国护照远程开户，0 年费多币种账户 | 0xjackkk | https://x.com/0xjackkk/status/2128024202490057010 |
 | 79 | Kaggle免费GPU双T4跑30B编程大模型 | Lovislexus | https://x.com/Lovislexus/status/2119595831036960924 |
 | 79 | 美团LongCat 2.5在OpenCode限时免费：每天100次，零数据保留 | Lniosytest | https://x.com/Lniosytest/status/2119805912919515271 |
 | 79 | HeyGen Voice Turbo 语音 API 免费到 11 月 30 日：$0/百万字符，免绑卡 | lovethelife2333 | https://x.com/lovethelife2333/status/2120743437561438572 |
@@ -602,6 +613,7 @@
 | 78 | LiveKit Cloud免费Build档：每月1000分钟语音Agent+$2.50推理额度，免绑卡 | BlockInsight214 | https://x.com/BlockInsight214/status/2127596295254687986 |
 | 78 | 阳光保险车主每月免费领小药包（包邮，首领送小药箱） | 白嫖福利推送 | https://t.me/baipiaofl/67041 |
 | 78 | 腾讯 Hy3D 3.6 上线：网页每天免费生成 5 次，API 新用户送 100 积分 | KOF97AI | https://x.com/KOF97AI/status/2127633668034428932 |
+| 78 | 星展银联钻石扣账卡：内地消费 10% 回赠，丰盛理财专享（至 12-31） | Lniosytest | https://x.com/Lniosytest/status/2128019594334159261 |
 | 77 | 腾讯 LightVela 新用户首月免费：4500 AI 积分 | yedabinbinah | https://x.com/yedabinbinah/status/2119462302240121289 |
 | 77 | 开源 Toonflow：两小时做一部 AI 短剧的工具 | tantanyuli | https://x.com/tantanyuli/status/2119493906794529019 |
 | 77 | 华为云小红书活动 200 元券有货了：6 个月国内/7 个月新加坡服务器 | yedabinbinah | https://x.com/yedabinbinah/status/2119575005327679850 |
@@ -986,6 +998,7 @@
 | 72 | 中银内地银联卡Apple Pay充值八达通立减HK$46.96 | 白嫖福利推送 | https://t.me/baipiaofl/66986 |
 | 72 | X Premium 12月特惠：前2个月5折，Grok套餐$30包2个月（含Grok Bot/Chat/Build+蓝标） | yedabinbinah | https://x.com/yedabinbinah/status/2127605179436699716 |
 | 72 | Bright Data MCP：每月免费5000次请求，免绑卡（Agent联网抓取） | BlockInsight214 | https://x.com/BlockInsight214/status/2127982046127731093 |
+| 72 | 免 Key 的公开 X 搜索 API：radar.hashneuron.space，可直接调 | BlockInsight214 | https://x.com/BlockInsight214/status/2128023499994431981 |
 | 71 | 搬瓦工大阪 Equinix Ultra：$49.99/月，2核2G/40G SSD/500G流量（延迟与流媒体说法未证实） | fwqgo_com | https://x.com/fwqgo_com/status/2123634943838564863 |
 | 71 | buzzchain测试网：质押领验证者NFT分$BUZZ（发帖无奖励，BGE待定） | duola_eth | https://x.com/duola_eth/status/2123685840467702247 |
 | 71 | AWS Quick 免费档+30天Plus试用 | fwqgo_com | https://x.com/fwqgo_com/status/2124179865880641740 |
@@ -1131,6 +1144,10 @@
 | 68 | Plannotator：Agent出计划先在浏览器批注再动手，开源免费（约1.6万星） | Ylj158852 | https://x.com/Ylj158852/status/2127951909697056981 |
 | 68 | Remitly美区借记卡：工资直存≥$300返$50–$100（至12-31） | SecJack96 | https://x.com/SecJack96/status/2127975992639783374 |
 | 68 | Immich：自托管照片备份，开源免费（约12万星，Google Photos平替） | BlockInsight214 | https://x.com/BlockInsight214/status/2127976802790330781 |
+| 68 | ub-mode：《Clean Code》作者 Uncle Bob 的 AI 编程规则，开源免费（约 8k 星） | tantanyuli | https://x.com/tantanyuli/status/2127997690277405082 |
+| 68 | Sunshine：自托管游戏串流服务器，开源免费（约 4.4 万星，GPL-3.0） | Ylj158852 | https://x.com/Ylj158852/status/2128014424346931534 |
+| 68 | 公益 GIF 生图：免费做微信表情包，送 500 积分兑换码 | 白嫖福利推送 | https://t.me/baipiaofl/67206 |
+| 68 | Douyin-Downloader：抖音批量下载开源工具（约 1.27 万星，MIT） | Ylj158852 | https://x.com/Ylj158852/status/2128023862273306797 |
 | 67 | Muse 注册门槛放宽？邮箱注册，部分用户免绑卡 | Lovislexus | https://x.com/Lovislexus/status/2119475670468415544 |
 | 67 | 京东PLUS 1积分+0.1元兑智谱AI会员周卡（5000积分，约2000万+tokens） | NodeSeek官方频道 | https://t.me/nodeseekc/999068 |
 | 67 | Plasma One 会员调整 11 月 11 日生效：免费 Core 11 月 16 日到期降级（返现口径待官方确认） | mjjwiki | https://x.com/mjjwiki/status/2120142277171667356 |
@@ -1231,6 +1248,9 @@
 | 65 | Agent Reach：让Agent联网搜X/Reddit/油管的开源工具（约11.6万星） | Ylj158852 | https://x.com/Ylj158852/status/2127947560379883987 |
 | 65 | Periscope：无API老软件也能变API，免费档1个Agent每周10次（免绑卡） | Ylj158852 | https://x.com/Ylj158852/status/2127972971985936559 |
 | 65 | Google Pomelli：输官网自动出整套营销图文视频，Labs实验免费中 | tantanyuli | https://x.com/tantanyuli/status/2127982338663665855 |
+| 65 | claude-video-effects：45 种视频特效的 Claude Code Skill，开源免费（约 1.3k 星） | tantanyuli | https://x.com/tantanyuli/status/2128013041409413514 |
+| 65 | Uptime Kuma：自托管网站监控+状态页，开源免费（约 9.5 万星） | KOF97AI | https://x.com/KOF97AI/status/2128016156837761038 |
+| 65 | Coolify：自托管 PaaS 平台，开源免费（约 6.7 万星） | KOF97AI | https://x.com/KOF97AI/status/2128003194924183665 |
 | 64 | DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90 | fwqgo_com | https://x.com/fwqgo_com/status/2120313054583988549 |
 | 64 | 华为云免费小鸡：每天签到做任务攒积分换代金券续费（基本无限续费） | 白嫖福利推送 | https://t.me/baipiaofl/64679 |
 | 64 | Altare 免费云：Minecraft/应用托管 4GB 内存免费（帖子说的 6G 内存+10G 硬盘不属实） | 白嫖福利推送 | https://t.me/baipiaofl/65436 |
@@ -1298,6 +1318,8 @@
 | 62 | Google Stitch官方CLI：一句话出网页/App界面，接Antigravity免费玩 | Lniosytest | https://x.com/Lniosytest/status/2127979067421135010 |
 | 62 | CarWithin：iPhone本机跑CarPlay投摩托车仪表，开源免费（约1000星） | Lniosytest | https://x.com/Lniosytest/status/2127987228924432488 |
 | 62 | Mochi：Mac刘海收纳Claude Code/Codex等6款CLI Agent的开源工具 | NodeSeek官方频道 | https://t.me/nodeseekc/1050667 |
+| 62 | MuseLink：把 Muse 接到本地电脑的开源工具（MIT，约 427 星） | OnlyJettTian | https://x.com/OnlyJettTian/status/2128013800150368470 |
+| 62 | Litestream：SQLite 持续备份到 S3，开源免费（约 1.5 万星） | KOF97AI | https://x.com/KOF97AI/status/2128007855257321866 |
 | 61 | 免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录） | OnlyJettTian | https://x.com/OnlyJettTian/status/2122977708162375817 |
 | 61 | ChatGPT Plus 菲区：App Store 内购 ₱999/月（约 $15.7），官网网页版 $20/月 | Lovislexus | https://x.com/Lovislexus/status/2123604744799432805 |
 | 61 | DotDotNetworks 美西三网精品网 $15.9/月 | fwqgo_com | https://x.com/fwqgo_com/status/2124042629503435166 |
