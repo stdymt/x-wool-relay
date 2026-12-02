@@ -2,14 +2,30 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-02T19:45:45+08:00　|　条目数：1348　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-02T20:46:00+08:00　|　条目数：1358　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-02 19:40 轮）
+## 本轮新增（2026-12-02 20:40 轮）
 
-- 68分 [Vercel Sandbox免费档：每月5小时活跃CPU+420GB小时内存，4核8G沙盒](https://x.com/BlockInsight214/status/2128077968844984320)
-- 65分 [Trac Agent Hub测试网挑战：提交漏洞报告争主网验证者许可（开源MIT）](https://t.me/airdropfind/130205)
-- 62分 [LiorUI：免费跨平台UI原型构建工具，AI原生应用构建器（v0.1.1）](https://t.me/baipiaofl/67250)
-- 62分 [dsh-cache-monitor：DeepSeek Harness缓存失效提醒开源插件](https://x.com/Lniosytest/status/2128088496078454943)
+- 68分 [Marker：PDF转Markdown/JSON开源工具（4.1万星）](https://x.com/KOF97AI/status/2128090455946752093)
+
+- 68分 [GraphRAG：微软开源图谱检索增强框架（3.7万星）](https://x.com/KOF97AI/status/2128086364612690151)
+
+- 68分 [DSPy：编程式提示优化框架（3.9万星）](https://x.com/KOF97AI/status/2128064103411523621)
+
+- 65分 [LTX-Video：开源视频生成模型（1.2万星）](https://x.com/KOF97AI/status/2128081284761313725)
+
+- 65分 [drawio：开源通用绘图编辑器（9.7千星）](https://x.com/KOF97AI/status/2128072439511052694)
+
+- 65分 [高德免费地图插件（嵌入式地图，免商用账号）](https://t.me/baipiaofl/67254)
+
+- 62分 [US Mobile 携号转网30天免费试用（30GB+无限通话短信）](https://x.com/OnlyJettTian/status/2128067903593546013)
+
+- 62分 [Xinference：开源统一多模态推理平台](https://x.com/KOF97AI/status/2128076995594739823)
+
+- 62分 [koboldcpp：本地轻量大模型推理程序](https://x.com/KOF97AI/status/2128068324835897694)
+
+- 62分 [oh-my-vpsEye：VPS库存监控面板（补货时间轴+商家雷达）](https://t.me/nodeseekc/1051548)
+
 
 ## 全部条目（按分数从高到低）
 
@@ -1145,6 +1161,9 @@
 | 68 | 公益 GIF 生图：免费做微信表情包，送 500 积分兑换码 | 白嫖福利推送 | https://t.me/baipiaofl/67206 |
 | 68 | Douyin-Downloader：抖音批量下载开源工具（约 1.27 万星，MIT） | Ylj158852 | https://x.com/Ylj158852/status/2128023862273306797 |
 | 68 | Vercel Sandbox免费档：每月5小时活跃CPU+420GB小时内存，4核8G沙盒 | BlockInsight214 | https://x.com/BlockInsight214/status/2128077968844984320 |
+| 68 | Marker：PDF转Markdown/JSON开源工具（4.1万星） | KOF97AI | https://x.com/KOF97AI/status/2128090455946752093 |
+| 68 | GraphRAG：微软开源图谱检索增强框架（3.7万星） | KOF97AI | https://x.com/KOF97AI/status/2128086364612690151 |
+| 68 | DSPy：编程式提示优化框架（3.9万星） | KOF97AI | https://x.com/KOF97AI/status/2128064103411523621 |
 | 67 | Muse 注册门槛放宽？邮箱注册，部分用户免绑卡 | Lovislexus | https://x.com/Lovislexus/status/2119475670468415544 |
 | 67 | 京东PLUS 1积分+0.1元兑智谱AI会员周卡（5000积分，约2000万+tokens） | NodeSeek官方频道 | https://t.me/nodeseekc/999068 |
 | 67 | Plasma One 会员调整 11 月 11 日生效：免费 Core 11 月 16 日到期降级（返现口径待官方确认） | mjjwiki | https://x.com/mjjwiki/status/2120142277171667356 |
@@ -1252,6 +1271,9 @@
 | 65 | InvokeAI：Apache-2.0开源本地AI生图工作室（2.9万星） | KOF97AI | https://x.com/KOF97AI/status/2128050264447840463 |
 | 65 | MotionSites免费Claude Skill：让Claude按获奖级设计稿建站（2,780星） | tantanyuli | https://x.com/tantanyuli/status/2128028392604008483 |
 | 65 | Trac Agent Hub测试网挑战：提交漏洞报告争主网验证者许可（开源MIT） | Airdrop Finder | https://t.me/airdropfind/130205 |
+| 65 | LTX-Video：开源视频生成模型（1.2万星） | KOF97AI | https://x.com/KOF97AI/status/2128081284761313725 |
+| 65 | drawio：开源通用绘图编辑器（9.7千星） | KOF97AI | https://x.com/KOF97AI/status/2128072439511052694 |
+| 65 | 高德免费地图插件（嵌入式地图，免商用账号） | 白嫖福利推送 | https://t.me/baipiaofl/67254 |
 | 64 | DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90 | fwqgo_com | https://x.com/fwqgo_com/status/2120313054583988549 |
 | 64 | 华为云免费小鸡：每天签到做任务攒积分换代金券续费（基本无限续费） | 白嫖福利推送 | https://t.me/baipiaofl/64679 |
 | 64 | Altare 免费云：Minecraft/应用托管 4GB 内存免费（帖子说的 6G 内存+10G 硬盘不属实） | 白嫖福利推送 | https://t.me/baipiaofl/65436 |
@@ -1329,6 +1351,10 @@
 | 62 | 美国银行BofA：旅游签赴美面签开户实测，现场发卡当场激活（须留$1500免月费） | OnlyJettTian | https://x.com/OnlyJettTian/status/2128040220243214808 |
 | 62 | LiorUI：免费跨平台UI原型构建工具，AI原生应用构建器（v0.1.1） | 白嫖福利推送 | https://t.me/baipiaofl/67250 |
 | 62 | dsh-cache-monitor：DeepSeek Harness缓存失效提醒开源插件 | Lniosytest | https://x.com/Lniosytest/status/2128088496078454943 |
+| 62 | US Mobile 携号转网30天免费试用（30GB+无限通话短信） | OnlyJettTian | https://x.com/OnlyJettTian/status/2128067903593546013 |
+| 62 | Xinference：开源统一多模态推理平台 | KOF97AI | https://x.com/KOF97AI/status/2128076995594739823 |
+| 62 | koboldcpp：本地轻量大模型推理程序 | KOF97AI | https://x.com/KOF97AI/status/2128068324835897694 |
+| 62 | oh-my-vpsEye：VPS库存监控面板（补货时间轴+商家雷达） | NodeSeek官方频道 | https://t.me/nodeseekc/1051548 |
 | 61 | 免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录） | OnlyJettTian | https://x.com/OnlyJettTian/status/2122977708162375817 |
 | 61 | ChatGPT Plus 菲区：App Store 内购 ₱999/月（约 $15.7），官网网页版 $20/月 | Lovislexus | https://x.com/Lovislexus/status/2123604744799432805 |
 | 61 | DotDotNetworks 美西三网精品网 $15.9/月 | fwqgo_com | https://x.com/fwqgo_com/status/2124042629503435166 |
