@@ -2,20 +2,11 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-02T07:46:59+08:00　|　条目数：1292　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-02T08:47:04+08:00　|　条目数：1292　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-02 07:40 轮）
+## 本轮新增（2026-12-02 08:40 轮）
 
-- 80 分：DSH-Android：DeepSeek Harness 安卓 APK，免 Root/免 Termux 手机跑智能体 — https://x.com/tantanyuli/status/2127890484022661475
-
-## 本轮晨报复核删除（已过期）
-
-- 90 分：Kiroween 黑客松 4000 credits 申请（申请截止 12-01 12:00 PT 已过）
-- 87 分：DartNode 网一闪购双路 E5-2680 v4 独服 $199 买断（黑五已于 12-01 13:59 结束）
-- 87 分：Maple AI 黑五 Pro 前两月 $10/月（官网定价页已无此优惠）
-- 86 分：DartNode 网一闪购 Ryzen 9 9950X 独享 2 核 VDS $119/年（闪购已过）
-- 86 分：DartNode 网一闪购 VDS Pro 5 核 Xeon $99/年（闪购已过）
-- 85 分：OVH 美国站黑五限量版独服最高省 20%（官网：限量版优惠截至 12-01 15:00 ET）
+本轮无新增。
 
 ## 全部条目（按分数从高到低）
 
@@ -125,7 +116,7 @@
 | 88 | RackNerd 黑五 2.5GB KVM VPS $27.98/年终身续费 | fwqgo_com | https://x.com/fwqgo_com/status/2125903287987970093 |
 | 88 | 华硕笔记本送Google AI Pro免费3个月（指定型号，兑换截止2027-09-10） | Lovislexus | https://x.com/Lovislexus/status/2126591933711810959 |
 | 87 | Articul8 Bivia 免费领 10 亿 Token：前 10000 名，免绑卡 | yedabinbinah | https://x.com/yedabinbinah/status/2119047941101109491 |
-| 87 | Free-Hosting.org 免费虚拟主机：长期免费，3 个账户/5GB 空间/不限流量（免绑卡） |  | https://t.me/baipiaofl/64261 |
+| 87 | Free-Hosting.org 免费虚拟主机：长期免费，3 个账户/5GB 空间/不限流量（免绑卡） | None | https://t.me/baipiaofl/64261 |
 | 87 | AssemblyAI 新账号送 $50 免费额度：语音转写约 185 小时，不过期、免绑卡 | lovethelife2333 | https://x.com/lovethelife2333/status/2120377899224121773 |
 | 87 | Firefox 内置免费 VPN 限时无限流量：11 月 10 日–2027 年 1 月 31 日（Mozilla 官方博客） | Javary324 | https://x.com/Javary324/status/2120480200823820797 |
 | 87 | URnetwork 免费领每天 30GB 住宅 IP：多国出口、不绑卡 | Lovislexus | https://x.com/Lovislexus/status/2120652793786794405 |
@@ -1003,7 +994,7 @@
 | 70 | 开源 PerkRadar：本地运行的羊毛线索聚合器，每 2 小时自动整理免费领取与限时优惠 | 白嫖福利推送 | https://t.me/baipiaofl/64190 |
 | 70 | 学生认证福利汇总：Azure $100、GlaDOS 每月100G、GitHub学生包3域名、JetBrains全家桶免费 | Lovislexus | https://x.com/Lovislexus/status/2119950665992560767 |
 | 70 | Zero Breach Toolkit：免费开源间谍软件自查工具（查 Pegasus 等痕迹） | lovethelife2333 | https://x.com/lovethelife2333/status/2120000265768337416 |
-| 70 | 腾讯云 11.11 秒杀：11 月 11 日 10 点开抢，每整点 1 场共 13 场（官方活动截图已确认） |  | https://x.com/yedabinbinah/status/2120067652353941696 |
+| 70 | 腾讯云 11.11 秒杀：11 月 11 日 10 点开抢，每整点 1 场共 13 场（官方活动截图已确认） | None | https://x.com/yedabinbinah/status/2120067652353941696 |
 | 70 | vbskycn/iptv：开源免费直播源，每 6 小时自动检测更新（TXT/M3U） | tantanyuli | https://x.com/tantanyuli/status/2120148973138886906 |
 | 70 | Nexo Card 双模式万事达卡：最高 2% 返现（仅欧洲，需 $5000 以上持仓） | Javary324 | https://x.com/Javary324/status/2120409730543915252 |
 | 70 | 韩国 AI 助手 Pickle 免费：注册送 1 张重置卡，邀好友双方各得 1 张（+86 号码不支持） | 白嫖福利推送 | https://t.me/baipiaofl/64562 |
