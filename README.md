@@ -2,11 +2,18 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-02T12:44:12+08:00　|　条目数：1309　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-02T13:49:23+08:00　|　条目数：1317　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
 ## 本轮新增（2026-12-02 12:40 轮）
 
-本轮无新增。
+- 82分 [Visa白金/Signature/无限卡免费领Travelgoogoo eSIM一年：无限消息+1–4GB流量（至2027-11-30）](https://x.com/Lniosytest/status/2127987376396136499)
+- 72分 [Bright Data MCP：每月免费5000次请求，免绑卡（Agent联网抓取）](https://x.com/BlockInsight214/status/2127982046127731093)
+- 68分 [Remitly美区借记卡：工资直存≥$300返$50–$100（至12-31）](https://x.com/SecJack96/status/2127975992639783374)
+- 68分 [Immich：自托管照片备份，开源免费（约12万星，Google Photos平替）](https://x.com/BlockInsight214/status/2127976802790330781)
+- 65分 [Periscope：无API老软件也能变API，免费档1个Agent每周10次（免绑卡）](https://x.com/Ylj158852/status/2127972971985936559)
+- 65分 [Google Pomelli：输官网自动出整套营销图文视频，Labs实验免费中](https://x.com/tantanyuli/status/2127982338663665855)
+- 62分 [Google Stitch官方CLI：一句话出网页/App界面，接Antigravity免费玩](https://x.com/Lniosytest/status/2127979067421135010)
+- 62分 [CarWithin：iPhone本机跑CarPlay投摩托车仪表，开源免费（约1000星）](https://x.com/Lniosytest/status/2127987228924432488)
 
 ## 全部条目（按分数从高到低）
 
@@ -418,6 +425,7 @@
 | 82 | Kiro 首升付费档：当月剩余天数 Pro 费全免，再送 500 试用积分 | KOF97AI | https://x.com/KOF97AI/status/2127731173862654307 |
 | 82 | Qoder 年终首购：Lite 首月 $4.9、Pro 首月 $9.9（Pro+ 首月积分翻倍） | Lniosytest | https://x.com/Lniosytest/status/2127716084593660001 |
 | 82 | Orca：同时跑Claude Code、Codex、Grok的开源多Agent工具 | Javary324 | https://x.com/Javary324/status/2127902876454510951 |
+| 82 | Visa白金/Signature/无限卡免费领Travelgoogoo eSIM一年：无限消息+1–4GB流量（至2027-11-30） | Lniosytest | https://x.com/Lniosytest/status/2127987376396136499 |
 | 81 | OpenFilm开源AI视频剪辑：把编程智能体变成视频智能体（MIT，8.6k Stars） | KOF97AI | https://x.com/KOF97AI/status/2123581474775658977 |
 | 81 | LunaRoute Pro免费试用7天：$99/月档，含GLM 5.3/DeepSeek 4.1 Flash（需绑卡，到期自动扣费） | yedabinbinah | https://x.com/yedabinbinah/status/2123685996328054919 |
 | 81 | figures4papers：给 Codex/Claude Code/Cursor 的论文绘图 Skill（12.3k Star，CC BY-NC 仅限非商业） | tantanyuli | https://x.com/tantanyuli/status/2123791474378551637 |
@@ -982,6 +990,7 @@
 | 72 | 万兴Filmora日本黑五：永续授权减¥1,500、10万AI积分减¥17,500（至12-08） | KOF97AI | https://x.com/KOF97AI/status/2127421505919451572 |
 | 72 | 中银内地银联卡Apple Pay充值八达通立减HK$46.96 | 白嫖福利推送 | https://t.me/baipiaofl/66986 |
 | 72 | X Premium 12月特惠：前2个月5折，Grok套餐$30包2个月（含Grok Bot/Chat/Build+蓝标） | yedabinbinah | https://x.com/yedabinbinah/status/2127605179436699716 |
+| 72 | Bright Data MCP：每月免费5000次请求，免绑卡（Agent联网抓取） | BlockInsight214 | https://x.com/BlockInsight214/status/2127982046127731093 |
 | 71 | 搬瓦工大阪 Equinix Ultra：$49.99/月，2核2G/40G SSD/500G流量（延迟与流媒体说法未证实） | fwqgo_com | https://x.com/fwqgo_com/status/2123634943838564863 |
 | 71 | buzzchain测试网：质押领验证者NFT分$BUZZ（发帖无奖励，BGE待定） | duola_eth | https://x.com/duola_eth/status/2123685840467702247 |
 | 71 | AWS Quick 免费档+30天Plus试用 | fwqgo_com | https://x.com/fwqgo_com/status/2124179865880641740 |
@@ -1125,6 +1134,8 @@
 | 68 | Pulsar ULTRA 12月返现最高7%：$4000–$6000档7%，Free/Pro档亦有提升 | Javary324 | https://x.com/Javary324/status/2127951969545527308 |
 | 68 | Hub：100个Claude Code/Codex会话并排跑的开源调度器（PH周榜第一） | Ylj158852 | https://x.com/Ylj158852/status/2127959844070289563 |
 | 68 | Plannotator：Agent出计划先在浏览器批注再动手，开源免费（约1.6万星） | Ylj158852 | https://x.com/Ylj158852/status/2127951909697056981 |
+| 68 | Remitly美区借记卡：工资直存≥$300返$50–$100（至12-31） | SecJack96 | https://x.com/SecJack96/status/2127975992639783374 |
+| 68 | Immich：自托管照片备份，开源免费（约12万星，Google Photos平替） | BlockInsight214 | https://x.com/BlockInsight214/status/2127976802790330781 |
 | 67 | Muse 注册门槛放宽？邮箱注册，部分用户免绑卡 | Lovislexus | https://x.com/Lovislexus/status/2119475670468415544 |
 | 67 | 京东PLUS 1积分+0.1元兑智谱AI会员周卡（5000积分，约2000万+tokens） | NodeSeek官方频道 | https://t.me/nodeseekc/999068 |
 | 67 | Plasma One 会员调整 11 月 11 日生效：免费 Core 11 月 16 日到期降级（返现口径待官方确认） | mjjwiki | https://x.com/mjjwiki/status/2120142277171667356 |
@@ -1223,6 +1234,8 @@
 | 65 | eSIM-san日本eSIM 1GB/1天免费试用（LINE取码，每人一次） | KOF97AI | https://x.com/KOF97AI/status/2127909271555969420 |
 | 65 | 硅基流动Xing4.1-Preview：12月15日前免费调用 | KOF97AI | https://x.com/KOF97AI/status/2127915224745619816 |
 | 65 | Agent Reach：让Agent联网搜X/Reddit/油管的开源工具（约11.6万星） | Ylj158852 | https://x.com/Ylj158852/status/2127947560379883987 |
+| 65 | Periscope：无API老软件也能变API，免费档1个Agent每周10次（免绑卡） | Ylj158852 | https://x.com/Ylj158852/status/2127972971985936559 |
+| 65 | Google Pomelli：输官网自动出整套营销图文视频，Labs实验免费中 | tantanyuli | https://x.com/tantanyuli/status/2127982338663665855 |
 | 64 | DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90 | fwqgo_com | https://x.com/fwqgo_com/status/2120313054583988549 |
 | 64 | 华为云免费小鸡：每天签到做任务攒积分换代金券续费（基本无限续费） | 白嫖福利推送 | https://t.me/baipiaofl/64679 |
 | 64 | Altare 免费云：Minecraft/应用托管 4GB 内存免费（帖子说的 6G 内存+10G 硬盘不属实） | 白嫖福利推送 | https://t.me/baipiaofl/65436 |
@@ -1287,6 +1300,8 @@
 | 62 | Lebara 与 Voxi 海外手机卡保号对比：Lebara 极限 455 天、Voxi 270 天 | OnlyJettTian | https://x.com/OnlyJettTian/status/2126971931006312791 |
 | 62 | Dotdotnetworks美西年付：三网回国优化，月均不到$2.50（官网价未核实） | fwqgo_com | https://x.com/fwqgo_com/status/2127266375156564159 |
 | 62 | pi-antigravity-acp-provider：Pi里直连Antigravity官方ACP的开源插件 | KOF97AI | https://x.com/KOF97AI/status/2127935076126380093 |
+| 62 | Google Stitch官方CLI：一句话出网页/App界面，接Antigravity免费玩 | Lniosytest | https://x.com/Lniosytest/status/2127979067421135010 |
+| 62 | CarWithin：iPhone本机跑CarPlay投摩托车仪表，开源免费（约1000星） | Lniosytest | https://x.com/Lniosytest/status/2127987228924432488 |
 | 61 | 免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录） | OnlyJettTian | https://x.com/OnlyJettTian/status/2122977708162375817 |
 | 61 | ChatGPT Plus 菲区：App Store 内购 ₱999/月（约 $15.7），官网网页版 $20/月 | Lovislexus | https://x.com/Lovislexus/status/2123604744799432805 |
 | 61 | DotDotNetworks 美西三网精品网 $15.9/月 | fwqgo_com | https://x.com/fwqgo_com/status/2124042629503435166 |
