@@ -1,5 +1,5 @@
 {
-  "count": 1331,
+  "count": 1332,
   "items": [
     {
       "id": 651,
@@ -14269,6 +14269,17 @@
       "notes": "62分；GitHub benbjohnson/litestream 证实：约 1.5 万星、Apache-2.0，SQLite 变更持续复制到 S3 兼容存储，一键恢复；须自备对象存储。"
     },
     {
+      "id": 1429,
+      "title": "ROOMusic：AI原生的私人音乐库，开源免费（AGPL-3.0）",
+      "url": "https://t.me/nodeseekc/1051104",
+      "author": "NodeSeek官方频道",
+      "category": "软件工具",
+      "score": 62,
+      "expiry_date": null,
+      "value": "免费开源（AGPL-3.0），自托管AI音乐服务器",
+      "notes": "62分；NodeSeek原帖post-1100472-1与GitHub qlqqs/ROOMusic证实：AGPL-3.0，v0.8.8，1851次提交、25个版本；自托管私人音乐服务器，AI管家自动修正专辑/曲目资料、每处改动附依据可单条撤销，支持Docker/NAS部署、Subsonic/DLNA/AirPlay/Cast；注意：仅9星、0.x早期，AI功能须自备模型服务。"
+    },
+    {
       "id": 435,
       "title": "免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录）",
       "url": "https://x.com/OnlyJettTian/status/2122977708162375817",
@@ -14646,5 +14657,5 @@
   "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
   "source": "X 羊毛自动化收集 + 人工审计",
   "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
-  "updated_at": "2026-12-02T15:49:46+08:00"
+  "updated_at": "2026-12-02T16:43:34+08:00"
 }
