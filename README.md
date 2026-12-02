@@ -2,11 +2,11 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-03T06:44:17+08:00　|　条目数：1396　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-03T07:43:53+08:00　|　条目数：1391　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-03 06:40 轮）
+## 本轮新增（2026-12-03 07:40 轮）
 
-- 62分 | VPSLoot免费服务器导航：24个免费VPS/云服务/GPU福利汇总 | Lovislexus | https://x.com/Lovislexus/status/2128247849444098230
+- 82分 | Fish Audio S3 Pro 免费一个月（s3-pro-free） | 白嫖福利推送 | https://t.me/baipiaofl/67310
 
 ## 全部条目（按分数从高到低）
 
@@ -139,7 +139,6 @@
 | 87 | DeepSeek 开源生产级推理框架 DeepInfer（Apache-2.0） | tantanyuli | https://x.com/tantanyuli/status/2124476236277957113 |
 | 87 | DediOne 洛杉矶 VPS $29.99/年（CMIN2+CUII 双精品线路） | fwqgo_com | https://x.com/fwqgo_com/status/2124299572445102450 |
 | 87 | AMD AI开发者计划：免费加入，$100云算力+DeepLearning.AI一个月 | KOF97AI | https://x.com/KOF97AI/status/2124696095347650939 |
-| 87 | OKX 黑五：OKX 卡消费额外 2% 返现（合计 4%，仅限 EEA） | NodeSeek官方频道 | https://t.me/nodeseekc/1028228 |
 | 87 | RakSmart硅谷独服E3-1230 $59.90/月 | fwqgo_com | https://x.com/fwqgo_com/status/2125159997348647020 |
 | 87 | 三优云UUUVPS七周年 LA ntt s1 ￥388/年 | fwqgo_com | https://x.com/fwqgo_com/status/2125175093194277376 |
 | 87 | Nexaa 荷兰新户 €50 信用 | 404jsh | https://x.com/404jsh/status/2125248069910302750 |
@@ -150,7 +149,6 @@
 | 87 | SafePal黑五：满$200减$20/满$400减$50，码BFCM2026再享85折（至12-03） | Ciciyingying | https://x.com/Ciciyingying/status/2125879501200781555 |
 | 87 | Hetzner推理API实验期免费至12-08（Qwen3.6-35B/Qwen3.8-27B） | BlockInsight214 | https://x.com/BlockInsight214/status/2126547383496401163 |
 | 86 | RackNerd 2026 黑五：VPS 最低 $15.98/年、终身续费同价（帖子说的 $7.99/年不属实） | NodeSeek官方频道 | https://t.me/nodeseekc/1019919 |
-| 86 | LayerOne 黑五：闪购 $7/年，月付7折/年付65折至11-30 | NodeSeek官方频道 | https://t.me/nodeseekc/1020727 |
 | 86 | 币安Agent ID黑客松：奖池6万USDC，20个项目+20名社区作者获奖，截止12-09 | OnlyJettTian | https://x.com/OnlyJettTian/status/2123712201823600724 |
 | 86 | eSIM-san 日本 eSIM 1GB/1天 0日元免费试用（LINE取码，每人一次） | 白嫖福利推送 | https://t.me/baipiaofl/65592 |
 | 86 | 云知声 U Plan 免费档：每周2500 Credits可调U2-Flash/U2-Med（¥0/月） | yedabinbinah | https://x.com/yedabinbinah/status/2124047688266363009 |
@@ -165,9 +163,6 @@
 | 86 | Kimi For Science：科研工作者免费API额度（最高15万元，须评审入选） | 白嫖福利推送 | https://t.me/baipiaofl/66530 |
 | 86 | orangevps黑五9折 VPS BUDGET $19.69/年起 | NodeSeek官方频道 | https://t.me/nodeseekc/1036703 |
 | 86 | RackNerd 黑五 6GB KVM VPS $74.98/年（终身续费同价） | fwqgo_com | https://x.com/fwqgo_com/status/2126209407788929117 |
-| 86 | ElevenLabs 黑五 Creator 年付首年 $99（最高 55% off） | OnlyJettTian | https://x.com/OnlyJettTian/status/2126265274920046864 |
-| 86 | OpenArt 黑五最高 40% off（年付，视频模型 Pro/Wonder 5 折） | KOF97AI | https://x.com/KOF97AI/status/2126355364052611532 |
-| 86 | SMTPDog黑五Lite $4：11000封/12个月/1000域名（截止11-30） | 白嫖福利推送 | https://t.me/baipiaofl/66669 |
 | 86 | DeepSeek V4.1 Flash 在 WorkBuddy 国际版免费使用（12月1日–12月14日） | 白嫖福利推送 | https://t.me/baipiaofl/66984 |
 | 86 | Delphi Digital 研报全面免费开放（11-30 宣布，八年付费墙取消，含 MCP 免费层） | KOF97AI | https://x.com/KOF97AI/status/2127734073691136119 |
 | 85 | ClipSeek：一句话搜无版权免费视频、照片、插画素材 | tantanyuli | https://x.com/tantanyuli/status/2119646663044157466 |
@@ -230,7 +225,6 @@
 | 84 | Google AI Ultra附赠YouTube Premium升级家庭版：最多5名成员，无额外费用 | KOF97AI | https://x.com/KOF97AI/status/2123737819680297325 |
 | 84 | 魔搭×AMD开发者计划：新注册送100小时GPU时长（192GB大显存，至2027-01-02） | OnlyJettTian | https://x.com/OnlyJettTian/status/2124013436896182278 |
 | 84 | RackNerd黑五VPS $15.98/年（1核1G/3TB流量，续费同价终身） | Lovislexus | https://x.com/Lovislexus/status/2124091829545267280 |
-| 84 | YAKKAMON空投 Season 0免费注册领怪物蛋、前5000名分5010个NFT | AirdropAlert-com | Crypto Airdrops for Everyone | https://t.me/airdrop_alert_dot_com/3660 |
 | 84 | CSTserver 洛杉矶三网精品 VPS $3.19/月（码 CSTOU4，60% 循环折扣） | fwqgo_com | https://x.com/fwqgo_com/status/2124549317646229685 |
 | 84 | dsh-context：DeepSeek Harness 上下文洞察插件（免费开源） | tantanyuli | https://x.com/tantanyuli/status/2124614648360321371 |
 | 84 | Owncast：免费开源自托管直播服务器（MIT） | Aisiverto | https://x.com/Aisiverto/status/2124614648154759559 |
@@ -312,7 +306,7 @@
 | 82 | Meta 发布 Muse Ember 1.0：输入 $0.10/百万 token，同等任务成本约 Haiku 5.5 的三分之一 | 0xjackkk | https://x.com/0xjackkk/status/2119871764058787966 |
 | 82 | AKShare 开源金融数据接口库：免费、无需注册或 API Key | tantanyuli | https://x.com/tantanyuli/status/2119873155342733805 |
 | 82 | Cloady 免费云服务：0.5 vCPU + 1GB 内存 + 5GB SSD，免绑卡 | Lovislexus | https://x.com/Lovislexus/status/2119920471131267248 |
-| 82 | Google Vids 免费每月 3 条 15 秒 AI 视频（Gemini Omni 1.2 Flash） | KOF97AI | https://x.com/KOF97AI/status/2120015305347108962 |
+| 82 | Google Vids 免费每月 60 秒 AI 视频 + 6 个虚拟形象（Gemini Omni） | KOF97AI | https://x.com/KOF97AI/status/2120015305347108962 |
 | 82 | Mimik：免费开源浏览器插件，操作一遍自动生成带截图的分步教程 | tantanyuli | https://x.com/tantanyuli/status/2120041766690881862 |
 | 82 | agent-desktop：Vercel 开源电脑操作工具，让 AI 直接点按桌面应用 | lovethelife2333 | https://x.com/lovethelife2333/status/2120048812752298458 |
 | 82 | Anthropic 官方技能包开源：anthropics/skills，Claude 做 Word/表格/PPT 的技能原样公开 | lovethelife2333 | https://x.com/lovethelife2333/status/2120076507766743124 |
@@ -420,6 +414,7 @@
 | 82 | Orca：同时跑Claude Code、Codex、Grok的开源多Agent工具 | Javary324 | https://x.com/Javary324/status/2127902876454510951 |
 | 82 | Visa白金/Signature/无限卡免费领Travelgoogoo eSIM一年：无限消息+1–4GB流量（至2027-11-30） | Lniosytest | https://x.com/Lniosytest/status/2127987376396136499 |
 | 82 | PayPal订ChatGPT Plus每月返$10，连返6个月共$60（限美国居民，至12-31） | OnlyJettTian | https://x.com/OnlyJettTian/status/2128049279969501355 |
+| 82 | Fish Audio S3 Pro 免费一个月（s3-pro-free） | 白嫖福利推送 | https://t.me/baipiaofl/67310 |
 | 81 | OpenFilm开源AI视频剪辑：把编程智能体变成视频智能体（MIT，8.6k Stars） | KOF97AI | https://x.com/KOF97AI/status/2123581474775658977 |
 | 81 | LunaRoute Pro免费试用7天：$99/月档，含GLM 5.3/DeepSeek 4.1 Flash（需绑卡，到期自动扣费） | yedabinbinah | https://x.com/yedabinbinah/status/2123685996328054919 |
 | 81 | figures4papers：给 Codex/Claude Code/Cursor 的论文绘图 Skill（12.3k Star，CC BY-NC 仅限非商业） | tantanyuli | https://x.com/tantanyuli/status/2123791474378551637 |
@@ -1151,7 +1146,6 @@
 | 68 | Hugo：极速静态网站生成器（9万星，Apache-2.0） | KOF97AI | https://x.com/KOF97AI/status/2128108054277411076 |
 | 68 | LlamaIndex：文档解析与RAG检索框架（5.3万星，MIT） | KOF97AI | https://x.com/KOF97AI/status/2128099111799062541 |
 | 68 | Logseq：本地优先双向链接知识库（4.6万星，AGPL-3.0） | KOF97AI | https://x.com/KOF97AI/status/2128094624619381001 |
-| 68 | X羊毛速报：Qualia新号+50算力（12/3 02:00截止）+千问电商认证送标准版 | lovethelife2333 | https://x.com/lovethelife2333/status/2128105216817950764 |
 | 68 | 谷歌Search Profile：个人主页免费领（1万粉可申领） | Mileson07 | https://x.com/Mileson07/status/2128149651018911862 |
 | 68 | pi：开源智能体工具包（12.5万星） | KOF97AI | https://x.com/KOF97AI/status/2128140215139381520 |
 | 68 | impeccable：给编程智能体的界面设计词汇库（12.1万星） | KOF97AI | https://x.com/KOF97AI/status/2128135866505691379 |
@@ -1270,6 +1264,7 @@
 | 65 | 高德免费地图插件（嵌入式地图，免商用账号） | 白嫖福利推送 | https://t.me/baipiaofl/67254 |
 | 65 | AI自查纠错：5个开源项目（Self-Refine/Reflexion/DeepEval/Promptfoo/Inspect AI） | tantanyuli | https://x.com/tantanyuli/status/2128105148899799521 |
 | 65 | Cal.com：开源预约日程基础设施（5万星，自建替代闭源预约工具） | KOF97AI | https://x.com/KOF97AI/status/2128121366276866449 |
+| 65 | X羊毛速报：Qualia新号+50算力（12/3 02:00截止）+千问电商认证送标准版 | lovethelife2333 | https://x.com/lovethelife2333/status/2128105216817950764 |
 | 65 | Proton Pass Basic：30人团队密码管理器永久免费（无需绑卡） | NodeSeek官方频道 | https://t.me/nodeseekc/1051992 |
 | 65 | 开源AI演示文稿工具6款（Presenton/PPT Master等） | tantanyuli | https://x.com/tantanyuli/status/2128151202395267438 |
 | 65 | Streamlit：Python数据脚本转交互界面（4.7万星） | KOF97AI | https://x.com/KOF97AI/status/2128153651168641490 |
