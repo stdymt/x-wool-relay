@@ -1,5 +1,5 @@
 {
-  "count": 1309,
+  "count": 1317,
   "items": [
     {
       "id": 651,
@@ -4466,6 +4466,17 @@
       "expiry_date": null,
       "value": "免费开源（MIT），约14万星",
       "notes": "82分。stablyai/orca证实：免费开源MIT多Agent并行工具，同时跑Claude Code、Codex、Grok等30+ CLI Agent，各占独立git worktree，手机远程监工，Win/Mac/Linux；11-27核查约14.1万星，近乎每日发版。注意：Orca本身免费，需自带各Agent订阅；并行Agent会成倍消耗用量。"
+    },
+    {
+      "id": 1411,
+      "title": "Visa白金/Signature/无限卡免费领Travelgoogoo eSIM一年：无限消息+1–4GB流量（至2027-11-30）",
+      "url": "https://x.com/Lniosytest/status/2127987376396136499",
+      "author": "Lniosytest",
+      "category": "金融卡券",
+      "score": 82,
+      "expiry_date": "2027-11-30",
+      "value": "Visa高端卡免费eSIM：全年无限消息+1–4GB流量",
+      "notes": "82分。核实：Visa官网Offer页（visa.com.au）与Milelion 2026-09-13证实：亚太发行的Visa Infinite/Signature/白金卡可领Travelgoogoo365年度计划，全年123个目的地无限消息（微信/WhatsApp/Telegram等）；Infinite另有2GB全球+2GB亚太流量，Signature 1GB+1GB，白金1GB全球（日本发行的白金卡另有1GB亚太+免费年计划）。每卡每年限领一次，活动至2027-11-30。注意：原帖称白金也能免费领一年不准确——非日本白金卡的年计划是5折、仅1GB流量免费；领用时有US$1预授权、随后退还；须在travelgoogoo.com/visa填16位卡号核验。"
     },
     {
       "id": 527,
@@ -10672,6 +10683,17 @@
       "notes": "72分（来源25/可验证20/价值12/时效10/风险5）。核实：多家优惠追踪站印证（textfrog/resourify/trtc）——Grok黑五优惠：X Premium套餐（$30/月档）买一赠一，前2个月共$30（含Grok Bot、Grok Chat、Grok Build与X蓝标），须在grok.com/plans登录后领取；另有X Premium/Premium+首2个月5折口径。注意：截止约12-02（textfrog按11-29截图倒计时推算，未证实精确时刻）；须绑支付方式，2个月后按$30/月续费；优惠按账号/地区 eligibility 有差异。"
     },
     {
+      "id": 1409,
+      "title": "Bright Data MCP：每月免费5000次请求，免绑卡（Agent联网抓取）",
+      "url": "https://x.com/BlockInsight214/status/2127982046127731093",
+      "author": "BlockInsight214",
+      "category": "软件工具",
+      "score": 72,
+      "expiry_date": null,
+      "value": "每月免费5000次Agent联网抓取，免绑卡",
+      "notes": "72分。核实：@brightdata/mcp官方README（npm）多方证实：每月免费5000次请求，免绑卡，每月1号刷新，不结转；含搜索/抓取/转Markdown与远程浏览器工具，超额后请求停止、无意外扣费（除非已充值）。注意：原帖称“超额会负余额封号”未见官方口径，README称用完即停。"
+    },
+    {
       "id": 550,
       "title": "搬瓦工大阪 Equinix Ultra：$49.99/月，2核2G/40G SSD/500G流量（延迟与流媒体说法未证实）",
       "url": "https://x.com/fwqgo_com/status/2123634943838564863",
@@ -12245,6 +12267,28 @@
       "notes": "68分。核实：backnotprop/plannotator多方证实，约1.6万星、Apache-2.0，GitHub本周趋势第一；本地浏览器审Agent计划/文档/diff/PR，批注发回Agent。接Claude Code、Codex、Copilot CLI、Gemini CLI、OpenCode等。"
     },
     {
+      "id": 1410,
+      "title": "Remitly美区借记卡：工资直存≥$300返$50–$100（至12-31）",
+      "url": "https://x.com/SecJack96/status/2127975992639783374",
+      "author": "SecJack96",
+      "category": "金融卡券",
+      "score": 68,
+      "expiry_date": "2026-12-31",
+      "value": "美区借记卡直存奖励，最高约$100",
+      "notes": "68分。核实：Remitly官网直存奖励条款（2026-08版）证实：2026-08-10至12-31，首次合规工资类直存≥$300（ACH工资/养老金/政府福利，P2P/钱包转账不算）后约7个工作日返奖励；卡由Lead Bank发行，钱包由Stripe/Fifth Third托管。注意：仅限美国居民（18+，持护照/国民身份证或SSN/ITIN），中国内地用户须有美国地址才办得下；“$50或$100”档位未见官方条款、仅发帖人实测称拿了$100。"
+    },
+    {
+      "id": 1414,
+      "title": "Immich：自托管照片备份，开源免费（约12万星，Google Photos平替）",
+      "url": "https://x.com/BlockInsight214/status/2127976802790330781",
+      "author": "BlockInsight214",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "免费开源（AGPL-3.0），约12万星",
+      "notes": "68分。核实：immich-app/immich多方证实，约12万星、AGPL-3.0，手机自动备份、人脸聚类、语义搜索，v3.4.2；免费无付费墙。注意：自托管需自己的服务器/硬盘与备份，零软件费不等于零成本；原帖正文末尾略有截断，关键事实完整。"
+    },
+    {
       "id": 1,
       "title": "Muse 注册门槛放宽？邮箱注册，部分用户免绑卡",
       "url": "https://x.com/Lovislexus/status/2119475670468415544",
@@ -13323,6 +13367,28 @@
       "notes": "65分。核实：Panniantong/Agent-Reach多方证实，约11.6万星、MIT，免费开源；一键让Agent搜读X、Reddit、油管、GitHub、B站、小红书等，基础功能免Key。注意：用户2026-10-26已装过、该线已暂停，仅作工具收录；X/Reddit等需复用浏览器登录态，或涉平台条款。"
     },
     {
+      "id": 1408,
+      "title": "Periscope：无API老软件也能变API，免费档1个Agent每周10次（免绑卡）",
+      "url": "https://x.com/Ylj158852/status/2127972971985936559",
+      "author": "Ylj158852",
+      "category": "软件工具",
+      "score": 65,
+      "expiry_date": null,
+      "value": "免费档1 Agent/每周10次，免绑卡",
+      "notes": "65分。核实：Product Hunt 2026-11-27上线、当日第4，约170+赞；免费档1个Agent、每周10次、免绑卡，付费$20/月起；Agent在云端Windows桌面上代点老软件，REST/MCP调用。注意：新产品刚上线，未经长期验证。"
+    },
+    {
+      "id": 1412,
+      "title": "Google Pomelli：输官网自动出整套营销图文视频，Labs实验免费中",
+      "url": "https://x.com/tantanyuli/status/2127982338663665855",
+      "author": "tantanyuli",
+      "category": "软件工具",
+      "score": 65,
+      "expiry_date": null,
+      "value": "Google Labs免费实验，数百次生成额度",
+      "notes": "65分。核实：Google Labs实验（labs.google.com/pomelli），实验期内免费，数百次图片/视频生成额度，202个国家和地区、仅英文、18+；输官网URL提取品牌DNA出社媒campaign、产品图与短视频。注意：原帖称“新出”不准确，Pomelli 2025-10-28已公测；实验性质，免费额度与功能随时可能变。"
+    },
+    {
       "id": 123,
       "title": "DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90",
       "url": "https://x.com/fwqgo_com/status/2120313054583988549",
@@ -14027,6 +14093,28 @@
       "notes": "62分。核实：npm包pi-antigravity-acp-provider 0.1.24（MIT，2026-12-01发布）、GitHub zacbemis/pi-antigravity-acp-provider证实；走Google官方ACP协议对接Antigravity，登录绑定自己Google账号、消耗账号原生额度。Pi用户适用。"
     },
     {
+      "id": 1407,
+      "title": "Google Stitch官方CLI：一句话出网页/App界面，接Antigravity免费玩",
+      "url": "https://x.com/Lniosytest/status/2127979067421135010",
+      "author": "Lniosytest",
+      "category": "软件工具",
+      "score": 62,
+      "expiry_date": null,
+      "value": "Google官方CLI免费，描述生成UI",
+      "notes": "62分。核实：@google/stitch为Google官方npm包，Stitch是Google Labs的AI设计工具，描述生成移动端与网页UI；npm install -g @google/stitch后登录Google账号使用。注意：帖中用法需配合Antigravity，Stitch本身免费但为实验产品。"
+    },
+    {
+      "id": 1413,
+      "title": "CarWithin：iPhone本机跑CarPlay投摩托车仪表，开源免费（约1000星）",
+      "url": "https://x.com/Lniosytest/status/2127987228924432488",
+      "author": "Lniosytest",
+      "category": "软件工具",
+      "score": 62,
+      "expiry_date": null,
+      "value": "免费开源（AGPL-3.0），约1000星",
+      "notes": "62分。核实：xmz28/CarWithin证实，AGPL-3.0，约1060星，最新v1.0.7（2026-12-01）；iPhone本机跑CarPlay投浏览器/无线CarLife/摩托车电摩仪表（九号、本田、凯越等）。注意：用私有iOS接口，系统升级可能失效；须自行签名未签名IPA安装；仅iOS 16+；局域网接收页无鉴权，仅可信网络用。"
+    },
+    {
       "id": 435,
       "title": "免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录）",
       "url": "https://x.com/OnlyJettTian/status/2122977708162375817",
@@ -14404,5 +14492,5 @@
   "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
   "source": "X 羊毛自动化收集 + 人工审计",
   "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
-  "updated_at": "2026-12-02T12:44:12+08:00"
+  "updated_at": "2026-12-02T13:49:23+08:00"
 }
