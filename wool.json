@@ -1,5 +1,5 @@
 {
-  "count": 1358,
+  "count": 1372,
   "items": [
     {
       "id": 651,
@@ -12465,6 +12465,83 @@
       "notes": "68分。GitHub API证实：stanfordnlp/dspy 39344星、MIT，2026-12-01仍更新。编程式提示与自动优化框架。"
     },
     {
+      "id": 1458,
+      "title": "Agent Skills：25个开源工程技能包（12.2万星，MIT）",
+      "url": "https://x.com/tantanyuli/status/2128120500152852760",
+      "author": "tantanyuli",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "开源免费，MIT，12.2万星",
+      "notes": "68分。GitHub直读证实：addyosmani/agent-skills，121997星、MIT，25个工程技能加1个Meta Skill（/spec、/plan、/build等），作者为前Google工程师、现Anthropic Claude Code团队。"
+    },
+    {
+      "id": 1461,
+      "title": "AppFlowy：开源AI协作工作区，Notion平替（8万星，AGPL-3.0）",
+      "url": "https://x.com/KOF97AI/status/2128103346313842824",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "开源免费，AGPL-3.0，8万星",
+      "notes": "68分。GitHub直读证实：AppFlowy-IO/AppFlowy，79876星、AGPL-3.0，开源Notion平替协作工作区。"
+    },
+    {
+      "id": 1462,
+      "title": "yt-dlp：命令行音视频下载工具（21万星，Unlicense）",
+      "url": "https://x.com/KOF97AI/status/2128116882813472878",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "开源免费，Unlicense，21万星",
+      "notes": "68分。GitHub证实：yt-dlp/yt-dlp，Unlicense，命令行音视频下载工具，帖子称211508星。"
+    },
+    {
+      "id": 1463,
+      "title": "Hugo：极速静态网站生成器（9万星，Apache-2.0）",
+      "url": "https://x.com/KOF97AI/status/2128108054277411076",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "开源免费，Apache-2.0，9万星",
+      "notes": "68分。GitHub证实：gohugoio/hugo，Apache-2.0，极速静态网站生成器，帖子称90589星。"
+    },
+    {
+      "id": 1464,
+      "title": "LlamaIndex：文档解析与RAG检索框架（5.3万星，MIT）",
+      "url": "https://x.com/KOF97AI/status/2128099111799062541",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "开源免费，MIT，5.3万星",
+      "notes": "68分。GitHub直读证实：run-llama/llama_index，53109星、MIT，文档解析与RAG检索框架。"
+    },
+    {
+      "id": 1465,
+      "title": "Logseq：本地优先双向链接知识库（4.6万星，AGPL-3.0）",
+      "url": "https://x.com/KOF97AI/status/2128094624619381001",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "开源免费，AGPL-3.0，4.6万星",
+      "notes": "68分。GitHub直读证实：logseq/logseq，45778星、AGPL-3.0，本地优先双向链接知识库。"
+    },
+    {
+      "id": 1467,
+      "title": "X羊毛速报：Qualia新号+50算力（12/3 02:00截止）+千问电商认证送标准版",
+      "url": "https://x.com/lovethelife2333/status/2128105216817950764",
+      "author": "lovethelife2333",
+      "category": "免费额度",
+      "score": 68,
+      "expiry_date": "2026-12-03",
+      "value": "Qualia+50算力（12/3 02:00截止）+千问标准版1个月",
+      "notes": "68分。速报合集：Qualia新号加50算力经官方定价页证实（截止12/3 02:00北京，24小时内用完）、千问办公电商认证经官方文档证实（1个月标准版98元加2000积分，至12/31）、Blaxel免费档经定价页证实（Tier 0免费10沙盒，“200美元”未证实）；其余条目未核实，ZCode条目不计。"
+    },
+    {
       "id": 1,
       "title": "Muse 注册门槛放宽？邮箱注册，部分用户免绑卡",
       "url": "https://x.com/Lovislexus/status/2119475670468415544",
@@ -13675,6 +13752,39 @@
       "notes": "65分。V2EX原帖直读证实：高德官方免费嵌入式地图（URI API），可给用户扎点画线，替代一年5万起的商用版；功能有阉割，官方文档链接在原帖内。"
     },
     {
+      "id": 1459,
+      "title": "AI自查纠错：5个开源项目（Self-Refine/Reflexion/DeepEval/Promptfoo/Inspect AI）",
+      "url": "https://x.com/tantanyuli/status/2128105148899799521",
+      "author": "tantanyuli",
+      "category": "软件工具",
+      "score": 65,
+      "expiry_date": null,
+      "value": "开源免费，5个项目合集",
+      "notes": "65分。x_thread补全文证实：5个AI自查纠错开源项目合集（Self-Refine/Reflexion/DeepEval/Promptfoo/Inspect AI），路径均为知名仓库。"
+    },
+    {
+      "id": 1460,
+      "title": "Cal.com：开源预约日程基础设施（5万星，自建替代闭源预约工具）",
+      "url": "https://x.com/KOF97AI/status/2128121366276866449",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 65,
+      "expiry_date": null,
+      "value": "开源免费，自建预约日历",
+      "notes": "65分。GitHub证实：calcom/cal.com开源预约日程基础设施，帖子称50468星；注意帖子称MIT，GitHub API快照显示协议为Other（未识别），以仓库LICENSE为准。"
+    },
+    {
+      "id": 1468,
+      "title": "Proton Pass Basic：30人团队密码管理器永久免费（无需绑卡）",
+      "url": "https://t.me/nodeseekc/1051992",
+      "author": "NodeSeek官方频道",
+      "category": "软件工具",
+      "score": 65,
+      "expiry_date": null,
+      "value": "永久免费，30人团队，无需绑卡",
+      "notes": "65分。NodeSeek原帖证实（引Proton官方博客）：Proton Pass Basic永久免费，30人团队、1个共享保险库、内置2FA、passkey、无限登录凭证/笔记/银行卡、每人10个别名邮箱；无需绑卡；老号升级选30人即0元。"
+    },
+    {
       "id": 123,
       "title": "DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90",
       "url": "https://x.com/fwqgo_com/status/2120313054583988549",
@@ -14566,6 +14676,39 @@
       "notes": "62分。NodeSeek原帖直读证实：免费VPS库存监控面板oh-my-vpsEye（ohmyvpseye.tizenry.com），基于MeowVPS StockPing公开API，补货时间轴+商家雷达+24小时放货分布；AFF已声明（仅PPFlight，直达按钮并列）。"
     },
     {
+      "id": 1457,
+      "title": "SuperShot长截图：外区免费领终身Pro（国区已下架）",
+      "url": "https://x.com/Lniosytest/status/2128094470835200112",
+      "author": "Lniosytest",
+      "category": "软件工具",
+      "score": 62,
+      "expiry_date": null,
+      "value": "外区免费，终身Pro内购$0.00；国区已下架",
+      "notes": "62分。App Store页证实：SuperShot长截图应用，外区免费、终身Pro内购价$0.00；国区已下架，需外区账号；随时可能恢复原价。"
+    },
+    {
+      "id": 1466,
+      "title": "uppcoder免费容器：2GB内存常驻Stack，免绑卡可SSH",
+      "url": "https://t.me/baipiaofl/67273",
+      "author": "白嫖福利推送",
+      "category": "云服务器",
+      "score": 62,
+      "expiry_date": null,
+      "value": "免费容器，2GB内存，不休眠",
+      "notes": "62分。NodeLoc原帖全文证实：uppcoder免费容器Spark档0欧元/月永久免费，1个常驻Stack、2GB内存/2GB磁盘、每天500 CPU秒、不休眠、含SSH；不绑卡；注意平台2026-10月中才上线、很新，条款禁隧道/代理，来源含已声明AFF。"
+    },
+    {
+      "id": 1469,
+      "title": "众安银行：跨境支付通1001元仍可领一折换汇券（实测）",
+      "url": "https://x.com/SecJack96/status/2128101996481966163",
+      "author": "SecJack96",
+      "category": "金融卡券",
+      "score": 62,
+      "expiry_date": null,
+      "value": "一折换汇券，实测可领",
+      "notes": "62分。SecJack96个人实测：ZA Quest任务已下架，但走跨境支付通1001元仍可领一折换汇折扣券（改直接奖赏形式）；未官网证实。"
+    },
+    {
       "id": 435,
       "title": "免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录）",
       "url": "https://x.com/OnlyJettTian/status/2122977708162375817",
@@ -14885,6 +15028,17 @@
       "notes": "60分（来源22/可验证14/价值10/时效10/风险4）。核实：云电脑规格8CPU/16G/128G与多方社区实测一致（Debian实测），官方文档确认云电脑持久化、合上电脑仍继续工作；但规格为社区实测、官方未公布，且Grok Bot正式版须Premium起（$30/月），免费试用额度与时长有严格上限，无额度后是否停机未证实。注意：全账号Bot共用一台电脑、浏览器会话与命令行凭证互通，官方提示勿放敏感凭证。"
     },
     {
+      "id": 1456,
+      "title": "Muse Grok X搜索技能：开源，须Grok付费订阅（555星，MIT）",
+      "url": "https://x.com/0xjackkk/status/2128109472023523656",
+      "author": "0xjackkk",
+      "category": "软件工具",
+      "score": 60,
+      "expiry_date": null,
+      "value": "开源免费，MIT；须Grok Build付费订阅",
+      "notes": "60分。GitHub直读证实：kgmkm/muse-grok-x-search，555星、MIT，开源Muse X搜索技能，只读设计；注意须Grok Build付费订阅（SuperGrok/X Premium）才能用。"
+    },
+    {
       "id": 173,
       "title": "蚂蚁百灵 Ling-3.2-flash API 上线前两周免费：560B 多模态、1M 上下文（约 11 月 19–20 日截止）",
       "url": "https://x.com/Lovislexus/status/2120776562320847046",
@@ -14943,5 +15097,5 @@
   "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
   "source": "X 羊毛自动化收集 + 人工审计",
   "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
-  "updated_at": "2026-12-02T21:44:43+08:00"
+  "updated_at": "2026-12-02T23:11:34+08:00"
 }
