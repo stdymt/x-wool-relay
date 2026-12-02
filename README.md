@@ -2,11 +2,14 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-02T18:44:07+08:00　|　条目数：1344　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-02T19:45:45+08:00　|　条目数：1348　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-02 18:40 轮）
+## 本轮新增（2026-12-02 19:40 轮）
 
-- 70分 [VPS补货雷达：30家300款免费监控，补货TG频道+机器人提醒](https://t.me/nodeseekc/1051337)
+- 68分 [Vercel Sandbox免费档：每月5小时活跃CPU+420GB小时内存，4核8G沙盒](https://x.com/BlockInsight214/status/2128077968844984320)
+- 65分 [Trac Agent Hub测试网挑战：提交漏洞报告争主网验证者许可（开源MIT）](https://t.me/airdropfind/130205)
+- 62分 [LiorUI：免费跨平台UI原型构建工具，AI原生应用构建器（v0.1.1）](https://t.me/baipiaofl/67250)
+- 62分 [dsh-cache-monitor：DeepSeek Harness缓存失效提醒开源插件](https://x.com/Lniosytest/status/2128088496078454943)
 
 ## 全部条目（按分数从高到低）
 
@@ -1141,6 +1144,7 @@
 | 68 | Sunshine：自托管游戏串流服务器，开源免费（约 4.4 万星，GPL-3.0） | Ylj158852 | https://x.com/Ylj158852/status/2128014424346931534 |
 | 68 | 公益 GIF 生图：免费做微信表情包，送 500 积分兑换码 | 白嫖福利推送 | https://t.me/baipiaofl/67206 |
 | 68 | Douyin-Downloader：抖音批量下载开源工具（约 1.27 万星，MIT） | Ylj158852 | https://x.com/Ylj158852/status/2128023862273306797 |
+| 68 | Vercel Sandbox免费档：每月5小时活跃CPU+420GB小时内存，4核8G沙盒 | BlockInsight214 | https://x.com/BlockInsight214/status/2128077968844984320 |
 | 67 | Muse 注册门槛放宽？邮箱注册，部分用户免绑卡 | Lovislexus | https://x.com/Lovislexus/status/2119475670468415544 |
 | 67 | 京东PLUS 1积分+0.1元兑智谱AI会员周卡（5000积分，约2000万+tokens） | NodeSeek官方频道 | https://t.me/nodeseekc/999068 |
 | 67 | Plasma One 会员调整 11 月 11 日生效：免费 Core 11 月 16 日到期降级（返现口径待官方确认） | mjjwiki | https://x.com/mjjwiki/status/2120142277171667356 |
@@ -1247,6 +1251,7 @@
 | 65 | Coolify：自托管 PaaS 平台，开源免费（约 6.7 万星） | KOF97AI | https://x.com/KOF97AI/status/2128003194924183665 |
 | 65 | InvokeAI：Apache-2.0开源本地AI生图工作室（2.9万星） | KOF97AI | https://x.com/KOF97AI/status/2128050264447840463 |
 | 65 | MotionSites免费Claude Skill：让Claude按获奖级设计稿建站（2,780星） | tantanyuli | https://x.com/tantanyuli/status/2128028392604008483 |
+| 65 | Trac Agent Hub测试网挑战：提交漏洞报告争主网验证者许可（开源MIT） | Airdrop Finder | https://t.me/airdropfind/130205 |
 | 64 | DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90 | fwqgo_com | https://x.com/fwqgo_com/status/2120313054583988549 |
 | 64 | 华为云免费小鸡：每天签到做任务攒积分换代金券续费（基本无限续费） | 白嫖福利推送 | https://t.me/baipiaofl/64679 |
 | 64 | Altare 免费云：Minecraft/应用托管 4GB 内存免费（帖子说的 6G 内存+10G 硬盘不属实） | 白嫖福利推送 | https://t.me/baipiaofl/65436 |
@@ -1322,6 +1327,8 @@
 | 62 | Rotki：免费开源加密资产管理工具，自托管、数据存本地（4,102星，AGPL-3.0） | Ylj158852 | https://x.com/Ylj158852/status/2128046365821620591 |
 | 62 | Outlines：Apache-2.0开源结构化生成库，约束模型输出合法JSON（1.6万星） | KOF97AI | https://x.com/KOF97AI/status/2128059721617961128 |
 | 62 | 美国银行BofA：旅游签赴美面签开户实测，现场发卡当场激活（须留$1500免月费） | OnlyJettTian | https://x.com/OnlyJettTian/status/2128040220243214808 |
+| 62 | LiorUI：免费跨平台UI原型构建工具，AI原生应用构建器（v0.1.1） | 白嫖福利推送 | https://t.me/baipiaofl/67250 |
+| 62 | dsh-cache-monitor：DeepSeek Harness缓存失效提醒开源插件 | Lniosytest | https://x.com/Lniosytest/status/2128088496078454943 |
 | 61 | 免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录） | OnlyJettTian | https://x.com/OnlyJettTian/status/2122977708162375817 |
 | 61 | ChatGPT Plus 菲区：App Store 内购 ₱999/月（约 $15.7），官网网页版 $20/月 | Lovislexus | https://x.com/Lovislexus/status/2123604744799432805 |
 | 61 | DotDotNetworks 美西三网精品网 $15.9/月 | fwqgo_com | https://x.com/fwqgo_com/status/2124042629503435166 |
