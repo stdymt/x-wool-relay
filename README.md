@@ -1,10 +1,21 @@
 # 羊毛情报收集册（只读镜像）
+
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
-更新时间（北京时间）：2026-12-02T10:47:00+08:00　|　条目数：1302　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
-## 本轮新增（2026-12-02 10:40 轮）
-- 68分 | 译站 Relay：完全免费的开源翻译聚合接口，兼容 OpenAI/DeepLX/DeepL 协议 | 白嫖福利推送 | https://t.me/baipiaofl/67164
+
+更新时间（北京时间）：2026-12-02T11:49:25+08:00　|　条目数：1309　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+
+## 本轮新增（2026-12-02 11:40 轮）
+
+- 70分：[VideoProc圣诞限免：27款软件免费领，总价值$1340（至12-27）](https://x.com/Javary324/status/2127938020368421152)
+- 70分：[Claude How To：完全免费的Claude Code体系化课程，GitHub约4.7万星、含中文版](https://x.com/tantanyuli/status/2127951636949762553)
+- 68分：[Pulsar ULTRA 12月返现最高7%：$4000–$6000档7%，Free/Pro档亦有提升](https://x.com/Javary324/status/2127951969545527308)
+- 68分：[Hub：100个Claude Code/Codex会话并排跑的开源调度器（PH周榜第一）](https://x.com/Ylj158852/status/2127959844070289563)
+- 68分：[Plannotator：Agent出计划先在浏览器批注再动手，开源免费（约1.6万星）](https://x.com/Ylj158852/status/2127951909697056981)
+- 65分：[Agent Reach：让Agent联网搜X/Reddit/油管的开源工具（约11.6万星）](https://x.com/Ylj158852/status/2127947560379883987)
+- 62分：[pi-antigravity-acp-provider：Pi里直连Antigravity官方ACP的开源插件](https://x.com/KOF97AI/status/2127935076126380093)
 
 ## 全部条目（按分数从高到低）
+
 | 分数 | 标题 | 作者 | 链接 |
 |---:|---|---|---|
 | 96 | NVIDIA Nemotron 3 Ultra免费版登顶OpenRouter免费榜（1M上下文、$0） | BlockInsight214 | https://x.com/BlockInsight214/status/2124039908188905632 |
@@ -1055,6 +1066,8 @@
 | 70 | Pulsar Money年付Pro续费返40U等值积分 | SecJack96 | https://x.com/SecJack96/status/2127765255262712024 |
 | 70 | 哈萨克斯坦电子居民+Freedom Bank万事达卡全线上申请（$49） | KOF97AI | https://x.com/KOF97AI/status/2127929397084905622 |
 | 70 | GitHub开源Replica：一句话生成可交互产品原型的AI设计工具 | tantanyuli | https://x.com/tantanyuli/status/2127905834873032828 |
+| 70 | VideoProc圣诞限免：27款软件免费领，总价值$1340（至12-27） | Javary324 | https://x.com/Javary324/status/2127938020368421152 |
+| 70 | Claude How To：完全免费的Claude Code体系化课程，GitHub约4.7万星、含中文版 | tantanyuli | https://x.com/tantanyuli/status/2127951636949762553 |
 | 69 | Termini iOS 终端软件永久 Pro 限免：美区与国区 App Store 均为 0 元 | 白嫖福利推送 | https://t.me/baipiaofl/64394 |
 | 69 | RakSmart 硅谷裸金属云：E5/32G/1TB 月付 $69.90（续费同价），精品 CN2 10T 流量 | fwqgo_com | https://x.com/fwqgo_com/status/2120842372313682373 |
 | 69 | DotDot Networks 6 核 EPYC VPS：6C/4G/40G NVMe 月付 $15.90，三网 CN2 GIA 回国 | fwqgo_com | https://x.com/fwqgo_com/status/2120815643893338237 |
@@ -1115,6 +1128,9 @@
 | 68 | 免费VPS汇总站freevps.surge.sh：21家免费主机对照 | 0xjackkk | https://x.com/0xjackkk/status/2127924549610270902 |
 | 68 | Awesome Design HTML：100+品牌风格HTML打包成Agent Skill开源 | tantanyuli | https://x.com/tantanyuli/status/2127921186223120622 |
 | 68 | 译站 Relay：完全免费的开源翻译聚合接口，兼容 OpenAI/DeepLX/DeepL 协议 | 白嫖福利推送 | https://t.me/baipiaofl/67164 |
+| 68 | Pulsar ULTRA 12月返现最高7%：$4000–$6000档7%，Free/Pro档亦有提升 | Javary324 | https://x.com/Javary324/status/2127951969545527308 |
+| 68 | Hub：100个Claude Code/Codex会话并排跑的开源调度器（PH周榜第一） | Ylj158852 | https://x.com/Ylj158852/status/2127959844070289563 |
+| 68 | Plannotator：Agent出计划先在浏览器批注再动手，开源免费（约1.6万星） | Ylj158852 | https://x.com/Ylj158852/status/2127951909697056981 |
 | 67 | Muse 注册门槛放宽？邮箱注册，部分用户免绑卡 | Lovislexus | https://x.com/Lovislexus/status/2119475670468415544 |
 | 67 | 京东PLUS 1积分+0.1元兑智谱AI会员周卡（5000积分，约2000万+tokens） | NodeSeek官方频道 | https://t.me/nodeseekc/999068 |
 | 67 | Plasma One 会员调整 11 月 11 日生效：免费 Core 11 月 16 日到期降级（返现口径待官方确认） | mjjwiki | https://x.com/mjjwiki/status/2120142277171667356 |
@@ -1212,6 +1228,7 @@
 | 65 | ZZ公益站：Linux.do 登录送 5 额度，可用 GPT-6.2 Astra/Sol（抽 100 额度至 12-05） | 白嫖福利推送 | https://t.me/baipiaofl/67146 |
 | 65 | eSIM-san日本eSIM 1GB/1天免费试用（LINE取码，每人一次） | KOF97AI | https://x.com/KOF97AI/status/2127909271555969420 |
 | 65 | 硅基流动Xing4.1-Preview：12月15日前免费调用 | KOF97AI | https://x.com/KOF97AI/status/2127915224745619816 |
+| 65 | Agent Reach：让Agent联网搜X/Reddit/油管的开源工具（约11.6万星） | Ylj158852 | https://x.com/Ylj158852/status/2127947560379883987 |
 | 64 | DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90 | fwqgo_com | https://x.com/fwqgo_com/status/2120313054583988549 |
 | 64 | 华为云免费小鸡：每天签到做任务攒积分换代金券续费（基本无限续费） | 白嫖福利推送 | https://t.me/baipiaofl/64679 |
 | 64 | Altare 免费云：Minecraft/应用托管 4GB 内存免费（帖子说的 6G 内存+10G 硬盘不属实） | 白嫖福利推送 | https://t.me/baipiaofl/65436 |
@@ -1275,6 +1292,7 @@
 | 62 | Porkbun 黑五：域名 $1 起，优惠码再减 $1 | Lovislexus | https://x.com/Lovislexus/status/2126473648299192654 |
 | 62 | Lebara 与 Voxi 海外手机卡保号对比：Lebara 极限 455 天、Voxi 270 天 | OnlyJettTian | https://x.com/OnlyJettTian/status/2126971931006312791 |
 | 62 | Dotdotnetworks美西年付：三网回国优化，月均不到$2.50（官网价未核实） | fwqgo_com | https://x.com/fwqgo_com/status/2127266375156564159 |
+| 62 | pi-antigravity-acp-provider：Pi里直连Antigravity官方ACP的开源插件 | KOF97AI | https://x.com/KOF97AI/status/2127935076126380093 |
 | 61 | 免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录） | OnlyJettTian | https://x.com/OnlyJettTian/status/2122977708162375817 |
 | 61 | ChatGPT Plus 菲区：App Store 内购 ₱999/月（约 $15.7），官网网页版 $20/月 | Lovislexus | https://x.com/Lovislexus/status/2123604744799432805 |
 | 61 | DotDotNetworks 美西三网精品网 $15.9/月 | fwqgo_com | https://x.com/fwqgo_com/status/2124042629503435166 |
