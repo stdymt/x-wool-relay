@@ -2,18 +2,12 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-02T13:49:23+08:00　|　条目数：1317　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-02T14:43:59+08:00　|　条目数：1319　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-02 12:40 轮）
+## 本轮新增（2026-12-02 14:40 轮）
 
-- 82分 [Visa白金/Signature/无限卡免费领Travelgoogoo eSIM一年：无限消息+1–4GB流量（至2027-11-30）](https://x.com/Lniosytest/status/2127987376396136499)
-- 72分 [Bright Data MCP：每月免费5000次请求，免绑卡（Agent联网抓取）](https://x.com/BlockInsight214/status/2127982046127731093)
-- 68分 [Remitly美区借记卡：工资直存≥$300返$50–$100（至12-31）](https://x.com/SecJack96/status/2127975992639783374)
-- 68分 [Immich：自托管照片备份，开源免费（约12万星，Google Photos平替）](https://x.com/BlockInsight214/status/2127976802790330781)
-- 65分 [Periscope：无API老软件也能变API，免费档1个Agent每周10次（免绑卡）](https://x.com/Ylj158852/status/2127972971985936559)
-- 65分 [Google Pomelli：输官网自动出整套营销图文视频，Labs实验免费中](https://x.com/tantanyuli/status/2127982338663665855)
-- 62分 [Google Stitch官方CLI：一句话出网页/App界面，接Antigravity免费玩](https://x.com/Lniosytest/status/2127979067421135010)
-- 62分 [CarWithin：iPhone本机跑CarPlay投摩托车仪表，开源免费（约1000星）](https://x.com/Lniosytest/status/2127987228924432488)
+- 76分 [支付宝“攒黄金”新一期：免费薅30-40消费券红包](https://t.me/baipiaofl/67199)
+- 62分 [Mochi：Mac刘海收纳Claude Code/Codex等6款CLI Agent的开源工具](https://t.me/nodeseekc/1050667)
 
 ## 全部条目（按分数从高到低）
 
@@ -751,6 +745,7 @@
 | 76 | Extended 空投：30% TGE 全解锁，今晚 23:00 上线 | duola_eth | https://x.com/duola_eth/status/2127204256851890619 |
 | 76 | DIA浏览器：14天免费试用高级订阅（免绑卡，Opus 5.5未证实） | yedabinbinah | https://x.com/yedabinbinah/status/2127251019721814147 |
 | 76 | TinyFish免费搜索/抓取API：TinySearch与TinyFetch $0免绑卡（另有$8新人钱包额度） | KOF97AI | https://x.com/KOF97AI/status/2127415245945901093 |
+| 76 | 支付宝“攒黄金”新一期：免费薅30-40消费券红包 | 白嫖福利推送 | https://t.me/baipiaofl/67199 |
 | 75 | Ondo Perps 每周 500 万积分 + USDC 池：交易量与持仓分奖励 | AllForAirdrop | https://x.com/AllForAirdrop/status/2080828560336679096 |
 | 75 | 腾讯 EdgeOne Makers 免费版：每月白拿 50 万 Token 模型额度（免绑卡） | lovethelife2333 | https://x.com/lovethelife2333/status/2119730548385943778 |
 | 75 | 微软 AI Agents 免费开源课程：18 节课从零学做 AI 智能体（中文翻译全） | tantanyuli | https://x.com/tantanyuli/status/2120203834370707476 |
@@ -1302,6 +1297,7 @@
 | 62 | pi-antigravity-acp-provider：Pi里直连Antigravity官方ACP的开源插件 | KOF97AI | https://x.com/KOF97AI/status/2127935076126380093 |
 | 62 | Google Stitch官方CLI：一句话出网页/App界面，接Antigravity免费玩 | Lniosytest | https://x.com/Lniosytest/status/2127979067421135010 |
 | 62 | CarWithin：iPhone本机跑CarPlay投摩托车仪表，开源免费（约1000星） | Lniosytest | https://x.com/Lniosytest/status/2127987228924432488 |
+| 62 | Mochi：Mac刘海收纳Claude Code/Codex等6款CLI Agent的开源工具 | NodeSeek官方频道 | https://t.me/nodeseekc/1050667 |
 | 61 | 免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录） | OnlyJettTian | https://x.com/OnlyJettTian/status/2122977708162375817 |
 | 61 | ChatGPT Plus 菲区：App Store 内购 ₱999/月（约 $15.7），官网网页版 $20/月 | Lovislexus | https://x.com/Lovislexus/status/2123604744799432805 |
 | 61 | DotDotNetworks 美西三网精品网 $15.9/月 | fwqgo_com | https://x.com/fwqgo_com/status/2124042629503435166 |
