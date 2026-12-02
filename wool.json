@@ -1,5 +1,5 @@
 {
-  "count": 1389,
+  "count": 1395,
   "items": [
     {
       "id": 651,
@@ -12597,6 +12597,17 @@
       "notes": "68分。GitHub API实测appwrite/appwrite 58768星、5921 fork、BSD-3-Clause（帖子称58627星/5913 fork，基本相符）。"
     },
     {
+      "id": 1491,
+      "title": "Rally GenLayer活动：两个500 USDC奖池，发帖争奖（至12-10）",
+      "url": "https://t.me/airdropfind/130216",
+      "author": "Airdrop Finder",
+      "category": "其他",
+      "score": 68,
+      "expiry_date": "2026-12-10",
+      "value": "两个500 USDC奖池，最优发帖者获奖",
+      "notes": "68分。x_thread读Rally官方X原帖证实：GenLayer在Rally开两个500 USDC奖池，任务是说服Wizard of Coin给币、或用韩语介绍GenLayer，最优帖子获奖，截止12月10日；免费参与、只须发帖。注意：评审制、不是参与即得，中奖概率未证实。"
+    },
+    {
       "id": 1,
       "title": "Muse 注册门槛放宽？邮箱注册，部分用户免绑卡",
       "url": "https://x.com/Lovislexus/status/2119475670468415544",
@@ -13939,6 +13950,28 @@
       "notes": "65分。搜索核实qdrant/qdrant约35752–35843星、Apache-2.0（帖子称35757星/2860 fork，相符；GitHub API直读遇403限流，改搜索核实）。"
     },
     {
+      "id": 1488,
+      "title": "Nodaroo新开免费VPS：AMD 9950X 2C/4G/50G，IPv6免费（限量）",
+      "url": "https://t.me/nodeseekc/1052389",
+      "author": "NodeSeek官方频道",
+      "category": "云服务器",
+      "score": 65,
+      "expiry_date": null,
+      "value": "免费KVM VPS：AMD 9950X 2C/4G/50G，IPv6免费",
+      "notes": "65分。NodeSeek原帖post-1101876-1直读证实：nodaroo刚开放免费VPS（非之前容器），AMD 9950X/2C/4G/50G，IPv6免费、IPv4须2500积分，作者03:21称现在还能领；同夜多条硬件体检报告佐证（EPYC-Turin 2C/50G KVM、加拿大节点）；跟帖称美国IPv6已无、只剩阿姆斯特丹，限量。注意：与在册id1069容器托管、id765/id1034免费VPS不同批次；作者称上一个同类（altare.gg）已倒， longevity存疑。"
+    },
+    {
+      "id": 1492,
+      "title": "WRIT FI测试网：免费做任务攒积分，潜在空投（GIWA Sepolia）",
+      "url": "https://t.me/airdrop_alert_dot_com/3688",
+      "author": "AirdropAlert-com",
+      "category": "其他",
+      "score": 65,
+      "expiry_date": null,
+      "value": "免费测试网：基础任务950 WP，推荐120 WP/人",
+      "notes": "65分。AirdropAlert专页直读证实：WRIT FI是GIWA（Upbit支持的以太坊L2）上的链上比特币期权协议，Early Access+公开测试网已上线；完成基础任务共950 WP（加入100+社交/学习650+首笔期权200）、每日额外仓位50 WP、推荐120 WP/人；水龙头免费领测试ETH/BTC/USDC，不花真钱。注意：团队未宣布代币、TGE、积分兑换机制，空投只是潜在；智能合约未审计，仅测试网。"
+    },
+    {
       "id": 123,
       "title": "DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90",
       "url": "https://x.com/fwqgo_com/status/2120313054583988549",
@@ -14896,6 +14929,28 @@
       "notes": "62分。LINUX DO原帖证实：国内版仍在，官网kaspersky.com.cn/downloads/free-antivirus下载，安装后跳过试用、输入论坛分享的中国区官方公开通用激活码A23B5-44EXM-85MVF-KM2GQ激活365天（该码未独立核实）；须关代理，否则跳30天试用。"
     },
     {
+      "id": 1487,
+      "title": "AI编码做网站5个环节免费资源：VibePrompts/OpenDesigner等",
+      "url": "https://x.com/tantanyuli/status/2128212103244947864",
+      "author": "tantanyuli",
+      "category": "软件工具",
+      "score": 62,
+      "expiry_date": null,
+      "value": "5款免费工具：提示词库/开源设计规范/Agent Skills/动效库/上线检查",
+      "notes": "62分。x_thread全文证实：VibePrompts收录286个UI提示词、OpenDesigner开源（参照现有CSS/Tailwind出设计规范写DESIGN.md）、Skill Issue汇集Agent Skills、Transitions.dev 43+动效示例核心免费、Is Ready For Launch免费查技术/SEO/无障碍问题；均为免费工具，无直接金钱福利。"
+    },
+    {
+      "id": 1490,
+      "title": "Qoder免费云电脑：4核/8G/30G Ubuntu开发环境（阿里版Muse）",
+      "url": "https://t.me/nodeseekc/1052412",
+      "author": "NodeSeek官方频道",
+      "category": "云服务器",
+      "score": 62,
+      "expiry_date": null,
+      "value": "免费云电脑：4核/8G/30G，Ubuntu 22.04预装开发环境",
+      "notes": "62分。NodeSeek原帖post-1101901-1直读：阿里Qoder（阿里版Muse）自带云电脑，4核/8G/30G盘、预装Ubuntu 22.04，云端运行换设备接着用，作者称实际运行环境实测规格；入口qoder.cn活动页（带邀请码）。注意：与在册id761电信TeleAgent云电脑不同产品、与id1200 Qoder新用户礼卡不同活动；官方活动页细则（免费时长/名额）未读到，帖子带AFF。"
+    },
+    {
       "id": 435,
       "title": "免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录）",
       "url": "https://x.com/OnlyJettTian/status/2122977708162375817",
@@ -15226,6 +15281,17 @@
       "notes": "60分。GitHub直读证实：kgmkm/muse-grok-x-search，555星、MIT，开源Muse X搜索技能，只读设计；注意须Grok Build付费订阅（SuperGrok/X Premium）才能用。"
     },
     {
+      "id": 1489,
+      "title": "Hxmy Domain iOS域名管理工具：免费送50个兑换码（原价$3.99）",
+      "url": "https://t.me/baipiaofl/67303",
+      "author": "白嫖福利推送",
+      "category": "软件工具",
+      "score": 60,
+      "expiry_date": null,
+      "value": "50个兑换码，免$3.99，iOS域名管理工具",
+      "notes": "60分。dalao原帖thread-66711直读证实：作者自研Hxmy Domain已上架App Store，原价$3.99，免费送50个兑换码（全文列出，先到先得）；纯本地工具，支持Cloudflare/腾讯云/DNSPod等主流注册商，一键导入域名、查续费价、改DNS。注意：仅iOS，码先到先得、发帖半小时后可能已被领完；App Store在架未独立核实。"
+    },
+    {
       "id": 173,
       "title": "蚂蚁百灵 Ling-3.2-flash API 上线前两周免费：560B 多模态、1M 上下文（约 11 月 19–20 日截止）",
       "url": "https://x.com/Lovislexus/status/2120776562320847046",
@@ -15284,5 +15350,5 @@
   "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
   "source": "X 羊毛自动化收集 + 人工审计",
   "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
-  "updated_at": "2026-12-03T02:50:16+08:00"
+  "updated_at": "2026-12-03T04:46:31+08:00"
 }
