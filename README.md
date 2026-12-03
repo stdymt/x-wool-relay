@@ -2,9 +2,14 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-03T23:01:14+08:00　|　条目数：1449　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-04T00:51:25+08:00　|　条目数：1453　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-03 22:40 轮：无新增）
+## 本轮新增（2026-12-04 00:40 轮：4 条）
+
+- 68 | Forma：1.7MB Rust 3D 建模引擎，专为 AI Agent 设计（开源） | lovethelife2333 | https://x.com/lovethelife2333/status/2128479499327041946
+- 68 | Sure 开源个人记账理财应用：现金流/净资产汇总面板（18.9k Star） | tantanyuli | https://x.com/tantanyuli/status/2128503271937691987
+- 62 | Muse Agent Operations Kit：Markdown 运维治理套件，让 Muse 自我优化（开源） | 0xjackkk | https://x.com/0xjackkk/status/2128488583728443680
+- 62 | MatrixMedia 开源多平台视频分发工具：8 平台自动发布，支持 CLI/MCP | tantanyuli | https://x.com/tantanyuli/status/2128487920759976428
 
 ## 全部条目（按分数从高到低）
 
@@ -1175,6 +1180,8 @@
 | 68 | Open Duet：自托管 Claude Duet 替代品（7255星，Apache-2.0，多 Agent 工作空间） | tantanyuli | https://x.com/tantanyuli/status/2128426516803449243 |
 | 68 | Hex：免费开源本地 AI 语音输入（9504星，MIT，按住说话即打字） | Ylj158852 | https://x.com/Ylj158852/status/2128445701546004501 |
 | 68 | apple-design-skill：苹果123页设计规范打包成Skill（5139星，MIT） | OnlyJettTian | https://x.com/OnlyJettTian/status/2128477099610800357 |
+| 68 | Forma：1.7MB Rust 3D 建模引擎，专为 AI Agent 设计（开源） | lovethelife2333 | https://x.com/lovethelife2333/status/2128479499327041946 |
+| 68 | Sure 开源个人记账理财应用：现金流/净资产汇总面板（18.9k Star） | tantanyuli | https://x.com/tantanyuli/status/2128503271937691987 |
 | 67 | Muse 注册门槛放宽？邮箱注册，部分用户免绑卡 | Lovislexus | https://x.com/Lovislexus/status/2119475670468415544 |
 | 67 | 京东PLUS 1积分+0.1元兑智谱AI会员周卡（5000积分，约2000万+tokens） | NodeSeek官方频道 | https://t.me/nodeseekc/999068 |
 | 67 | Plasma One 会员调整 11 月 11 日生效：免费 Core 11 月 16 日到期降级（返现口径待官方确认） | mjjwiki | https://x.com/mjjwiki/status/2120142277171667356 |
@@ -1417,6 +1424,8 @@
 | 62 | VelaMost注册送9刀+黑五88折（至12-11） | 白嫖福利推送 | https://t.me/baipiaofl/67367 |
 | 62 | Antigravity CLI进Colab：免费GPU+Gemini 4 Hydrogen，不用装客户端 | Lovislexus | https://x.com/Lovislexus/status/2128468679038046470 |
 | 62 | MuseWallet低门槛U卡：邮箱+身份证可注册，港卡35 USDT开卡（官方称港卡不支持ChatGPT） | mjjwiki | https://x.com/mjjwiki/status/2128455371891364323 |
+| 62 | Muse Agent Operations Kit：Markdown 运维治理套件，让 Muse 自我优化（开源） | 0xjackkk | https://x.com/0xjackkk/status/2128488583728443680 |
+| 62 | MatrixMedia 开源多平台视频分发工具：8 平台自动发布，支持 CLI/MCP | tantanyuli | https://x.com/tantanyuli/status/2128487920759976428 |
 | 61 | 免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录） | OnlyJettTian | https://x.com/OnlyJettTian/status/2122977708162375817 |
 | 61 | ChatGPT Plus 菲区：App Store 内购 ₱999/月（约 $15.7），官网网页版 $20/月 | Lovislexus | https://x.com/Lovislexus/status/2123604744799432805 |
 | 61 | DotDotNetworks 美西三网精品网 $15.9/月 | fwqgo_com | https://x.com/fwqgo_com/status/2124042629503435166 |
