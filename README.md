@@ -2,10 +2,24 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-03T14:43:58+08:00　|　条目数：1424　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-03T15:50:56+08:00　|　条目数：1436　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-03 14:40 轮：无新增）
+## 本轮新增（2026-12-03 15:40 轮：新增 12 条）
 
+| 分数 | 标题 | 作者 | 链接 |
+|---:|---|---|---|
+| 68 | Ollama：一条命令本地跑开源大模型（18.9万星，MIT） | KOF97AI | https://x.com/KOF97AI/status/2128362885604847948 |
+| 68 | Langflow：可视化拖拽搭 RAG 与智能体流程（15.7万星，MIT） | KOF97AI | https://x.com/KOF97AI/status/2128349671739556243 |
+| 68 | diagram-design：Agent 一句话画架构图（54 种图表，7.8万星，MIT） | Ylj158852 | https://x.com/Ylj158852/status/2128376185096962488 |
+| 68 | ECC：给 Claude Code 配一支 AI 开发团队（71 Agents/311 Skills，31.5万星，MIT） | tantanyuli | https://x.com/tantanyuli/status/2128365111429513389 |
+| 68 | ComfyUI：节点式本地生图工作流（14.9万星，GPL-3.0） | KOF97AI | https://x.com/KOF97AI/status/2128357907867881578 |
+| 65 | ffmpeg-skill：给编程 Agent 的本地剪辑技能（41 个 FFmpeg 工具，1.4万星） | Ylj158852 | https://x.com/Ylj158852/status/2128367375720321252 |
+| 62 | ScreenCapture：免费开源截图工具，单 exe 780KB（截图/长截图/录屏/标注） | Ylj158852 | https://x.com/Ylj158852/status/2128369537594872204 |
+| 62 | Primus Labs（融资 $7M）：AlphaNet 积分任务，28 个社交任务（积分关联未来奖励） | Ciciyingying | https://x.com/Ciciyingying/status/2128362327674339630 |
+| 62 | 菲律宾 Maya 银行 12 月充话费返 5%（累计满 ₱5000，上限 ₱5000） | OnlyJettTian | https://x.com/OnlyJettTian/status/2128377442674827703 |
+| 62 | 七个 Grok Bot：歌词转 MV、故事转漫画、产品页转宣传片（免费） | tantanyuli | https://x.com/tantanyuli/status/2128349760549691446 |
+| 60 | KCG 空投：5 万 KCG，关注 X + 填表参与（代币未上线） | Airdrop Cabin | https://t.me/AirdropCabinOfficial/2931 |
+| 60 | WSM：Windows 上跑 macOS 应用（一天破千星；冷启动 48 秒） | Javary324 | https://x.com/Javary324/status/2128363588507324612 |
 
 ## 全部条目（按分数从高到低）
 
@@ -1167,6 +1181,11 @@
 | 68 | Mem0：给智能体加持久记忆层，69,973星 Apache-2.0 | KOF97AI | https://x.com/KOF97AI/status/2128329024585994390 |
 | 68 | whisper.cpp：本机离线语音转写，55,809星 MIT | KOF97AI | https://x.com/KOF97AI/status/2128325069952909561 |
 | 68 | Cline 开源编程智能体：IDE扩展+CLI+SDK，72,039星 Apache-2.0 | KOF97AI | https://x.com/KOF97AI/status/2128341150876708942 |
+| 68 | Ollama：一条命令本地跑开源大模型（18.9万星，MIT） | KOF97AI | https://x.com/KOF97AI/status/2128362885604847948 |
+| 68 | Langflow：可视化拖拽搭 RAG 与智能体流程（15.7万星，MIT） | KOF97AI | https://x.com/KOF97AI/status/2128349671739556243 |
+| 68 | diagram-design：Agent 一句话画架构图（54 种图表，7.8万星，MIT） | Ylj158852 | https://x.com/Ylj158852/status/2128376185096962488 |
+| 68 | ECC：给 Claude Code 配一支 AI 开发团队（71 Agents/311 Skills，31.5万星，MIT） | tantanyuli | https://x.com/tantanyuli/status/2128365111429513389 |
+| 68 | ComfyUI：节点式本地生图工作流（14.9万星，GPL-3.0） | KOF97AI | https://x.com/KOF97AI/status/2128357907867881578 |
 | 67 | Muse 注册门槛放宽？邮箱注册，部分用户免绑卡 | Lovislexus | https://x.com/Lovislexus/status/2119475670468415544 |
 | 67 | 京东PLUS 1积分+0.1元兑智谱AI会员周卡（5000积分，约2000万+tokens） | NodeSeek官方频道 | https://t.me/nodeseekc/999068 |
 | 67 | Plasma One 会员调整 11 月 11 日生效：免费 Core 11 月 16 日到期降级（返现口径待官方确认） | mjjwiki | https://x.com/mjjwiki/status/2120142277171667356 |
@@ -1301,6 +1320,7 @@
 | 65 | Red Bull MOBILE Data：首100MB免费eSIM（A1出品，100+国家） | OnlyJettTian | https://x.com/OnlyJettTian/status/2128328620724941104 |
 | 65 | PromptSpace 免费AI视频生成：Wan 2.2/LTX/H3带声音、免注册无水印 | 白嫖福利推送 | https://t.me/baipiaofl/67350 |
 | 65 | LoreMotion 免费MiniMax H3视频生成：免注册、无水印 | 白嫖福利推送 | https://t.me/baipiaofl/67349 |
+| 65 | ffmpeg-skill：给编程 Agent 的本地剪辑技能（41 个 FFmpeg 工具，1.4万星） | Ylj158852 | https://x.com/Ylj158852/status/2128367375720321252 |
 | 64 | DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90 | fwqgo_com | https://x.com/fwqgo_com/status/2120313054583988549 |
 | 64 | 华为云免费小鸡：每天签到做任务攒积分换代金券续费（基本无限续费） | 白嫖福利推送 | https://t.me/baipiaofl/64679 |
 | 64 | Altare 免费云：Minecraft/应用托管 4GB 内存免费（帖子说的 6G 内存+10G 硬盘不属实） | 白嫖福利推送 | https://t.me/baipiaofl/65436 |
@@ -1398,6 +1418,10 @@
 | 62 | send.io：免费AI Agent专属邮件服务，注册送5000积分 | NodeSeek官方频道 | https://t.me/nodeseekc/1052981 |
 | 62 | muse-tan x_thread：免登录读X帖子单文件脚本（410星，MIT） | OnlyJettTian | https://x.com/OnlyJettTian/status/2128339190798569598 |
 | 62 | CCMonitor：Claude Code 防IP泄漏哨兵（93星，MIT） | Lovislexus | https://x.com/Lovislexus/status/2128323337138913673 |
+| 62 | ScreenCapture：免费开源截图工具，单 exe 780KB（截图/长截图/录屏/标注） | Ylj158852 | https://x.com/Ylj158852/status/2128369537594872204 |
+| 62 | Primus Labs（融资 $7M）：AlphaNet 积分任务，28 个社交任务（积分关联未来奖励） | Ciciyingying | https://x.com/Ciciyingying/status/2128362327674339630 |
+| 62 | 菲律宾 Maya 银行 12 月充话费返 5%（累计满 ₱5000，上限 ₱5000） | OnlyJettTian | https://x.com/OnlyJettTian/status/2128377442674827703 |
+| 62 | 七个 Grok Bot：歌词转 MV、故事转漫画、产品页转宣传片（免费） | tantanyuli | https://x.com/tantanyuli/status/2128349760549691446 |
 | 61 | 免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录） | OnlyJettTian | https://x.com/OnlyJettTian/status/2122977708162375817 |
 | 61 | ChatGPT Plus 菲区：App Store 内购 ₱999/月（约 $15.7），官网网页版 $20/月 | Lovislexus | https://x.com/Lovislexus/status/2123604744799432805 |
 | 61 | DotDotNetworks 美西三网精品网 $15.9/月 | fwqgo_com | https://x.com/fwqgo_com/status/2124042629503435166 |
@@ -1430,6 +1454,8 @@
 | 60 | Muse Grok X搜索技能：开源，须Grok付费订阅（555星，MIT） | 0xjackkk | https://x.com/0xjackkk/status/2128109472023523656 |
 | 60 | Hxmy Domain iOS域名管理工具：免费送50个兑换码（原价$3.99） | 白嫖福利推送 | https://t.me/baipiaofl/67303 |
 | 60 | Infinite：开源AI短剧创作本地工作台 | tantanyuli | https://x.com/tantanyuli/status/2128273004471951542 |
+| 60 | KCG 空投：5 万 KCG，关注 X + 填表参与（代币未上线） | Airdrop Cabin | https://t.me/AirdropCabinOfficial/2931 |
+| 60 | WSM：Windows 上跑 macOS 应用（一天破千星；冷启动 48 秒） | Javary324 | https://x.com/Javary324/status/2128363588507324612 |
 | 55 | 蚂蚁百灵 Ling-3.2-flash API 上线前两周免费：560B 多模态、1M 上下文（约 11 月 19–20 日截止） | Lovislexus | https://x.com/Lovislexus/status/2120776562320847046 |
 | 55 | Sixpence 积分活动：Robinhood Chain 上 10,000 USDG 奖池（11月23日结束） | Airdrop Cabin | https://t.me/AirdropCabinOfficial/2902 |
 | 55 | Daisy Desk Challenge：免费回测赢 5,000,000 $DAISY（一人独得），报名至 11-23 | Airdrop Finder | https://t.me/airdropfind/129657 |
