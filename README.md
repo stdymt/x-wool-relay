@@ -2,13 +2,15 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-03T18:43:53+08:00　|　条目数：1443　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-03T19:47:22+08:00　|　条目数：1446　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-03 18:40 轮：新增 1 条）
+## 本轮新增（2026-12-03 19:40 轮：新增 3 条）
 
 | 分数 | 标题 | 作者 | 链接 |
 |---:|---|---|---|
-| 65 | 兴业寰宇人生依旧是跨境汇款神卡——2026年12月免费汇款iFAST实测 | NodeSeek官方频道 | https://t.me/nodeseekc/1054028 |
+| 68 | Open Duet：自托管 Claude Duet 替代品（7255星，Apache-2.0，多 Agent 工作空间） | tantanyuli | https://x.com/tantanyuli/status/2128426516803449243 |
+| 68 | Hex：免费开源本地 AI 语音输入（9504星，MIT，按住说话即打字） | Ylj158852 | https://x.com/Ylj158852/status/2128445701546004501 |
+| 60 | muse4ai：Muse 视频续到约 60 秒的本地桥接（889星，MIT，仅 Windows） | OnlyJettTian | https://x.com/OnlyJettTian/status/2128430794159136801 |
 
 ## 全部条目（按分数从高到低）
 
@@ -1176,6 +1178,8 @@
 | 68 | ECC：给 Claude Code 配一支 AI 开发团队（71 Agents/311 Skills，31.5万星，MIT） | tantanyuli | https://x.com/tantanyuli/status/2128365111429513389 |
 | 68 | ComfyUI：节点式本地生图工作流（14.9万星，GPL-3.0） | KOF97AI | https://x.com/KOF97AI/status/2128357907867881578 |
 | 68 | Academic Research Skills：AI 写论文全流程 Skills（5.9万星，Claude Code） | tantanyuli | https://x.com/tantanyuli/status/2128380462498304141 |
+| 68 | Open Duet：自托管 Claude Duet 替代品（7255星，Apache-2.0，多 Agent 工作空间） | tantanyuli | https://x.com/tantanyuli/status/2128426516803449243 |
+| 68 | Hex：免费开源本地 AI 语音输入（9504星，MIT，按住说话即打字） | Ylj158852 | https://x.com/Ylj158852/status/2128445701546004501 |
 | 67 | Muse 注册门槛放宽？邮箱注册，部分用户免绑卡 | Lovislexus | https://x.com/Lovislexus/status/2119475670468415544 |
 | 67 | 京东PLUS 1积分+0.1元兑智谱AI会员周卡（5000积分，约2000万+tokens） | NodeSeek官方频道 | https://t.me/nodeseekc/999068 |
 | 67 | Plasma One 会员调整 11 月 11 日生效：免费 Core 11 月 16 日到期降级（返现口径待官方确认） | mjjwiki | https://x.com/mjjwiki/status/2120142277171667356 |
@@ -1452,6 +1456,7 @@
 | 60 | WSM：Windows 上跑 macOS 应用（一天破千星；冷启动 48 秒） | Javary324 | https://x.com/Javary324/status/2128363588507324612 |
 | 60 | PromptDirector：免费开源提示词采集插件（即梦/Higgsfield/X，330星 Apache-2.0） | tantanyuli | https://x.com/tantanyuli/status/2128395813659562187 |
 | 60 | BlueServers 免费服务器一年：学校/非营利/开源项目可申请（1核1G起，可续） | 404jsh | https://x.com/404jsh/status/2128408803846869229 |
+| 60 | muse4ai：Muse 视频续到约 60 秒的本地桥接（889星，MIT，仅 Windows） | OnlyJettTian | https://x.com/OnlyJettTian/status/2128430794159136801 |
 | 55 | 蚂蚁百灵 Ling-3.2-flash API 上线前两周免费：560B 多模态、1M 上下文（约 11 月 19–20 日截止） | Lovislexus | https://x.com/Lovislexus/status/2120776562320847046 |
 | 55 | Sixpence 积分活动：Robinhood Chain 上 10,000 USDG 奖池（11月23日结束） | Airdrop Cabin | https://t.me/AirdropCabinOfficial/2902 |
 | 55 | Daisy Desk Challenge：免费回测赢 5,000,000 $DAISY（一人独得），报名至 11-23 | Airdrop Finder | https://t.me/airdropfind/129657 |
