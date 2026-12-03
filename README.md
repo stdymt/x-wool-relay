@@ -2,12 +2,17 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-03T09:48:22+08:00　|　条目数：1402　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-03T10:47:48+08:00　|　条目数：1409　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-03 09:40 轮）
+## 本轮新增（2026-12-03 10:40 轮）
 
-- 65分 | Yunamo今天免费注册：所有域名免能量，优惠码FORFREEDOM（仅今天） | 白嫖福利推送 | https://t.me/baipiaofl/67322
-- 62分 | DNSHE免费域名站：免费送5个域名、支持托管Cloudflare、到期免费续 | 白嫖福利推送 | https://t.me/baipiaofl/67315
+- 68分 | LLaMA-Factory：Apache-2.0开源大模型微调框架，76317星 | KOF97AI | https://x.com/KOF97AI/status/2128312143682605302
+- 68分 | Excalidraw：MIT开源手绘风白板，136778星 | KOF97AI | https://x.com/KOF97AI/status/2128307914574311434
+- 68分 | vLLM：Apache-2.0开源高吞吐大模型推理引擎，97799星 | KOF97AI | https://x.com/KOF97AI/status/2128316458530967953
+- 68分 | Playwright：微软开源浏览器自动化框架，101291星 | KOF97AI | https://x.com/KOF97AI/status/2128303820337971513
+- 65分 | VPSwala永久免费VPS：1核2G免绑卡，另有$100/30天专业版试用 | Lovislexus | https://x.com/Lovislexus/status/2128308236218757342
+- 65分 | Infini银行虚拟账户全面开放：CN护照可开欧元/美元SWIFT同名账户 | SecJack96 | https://x.com/SecJack96/status/2128303313770971198
+- 62分 | OmniAi公益站：注册送1888额度、签到288，GPT-6全模型1倍率 | 白嫖福利推送 | https://t.me/baipiaofl/67325
 
 ## 全部条目（按分数从高到低）
 
@@ -1158,6 +1163,10 @@
 | 68 | Claude Code Templates：34715星，近2000个Skills/Agents/MCP组件 | Lovislexus | https://x.com/Lovislexus/status/2128278044930715771 |
 | 68 | Typst：Apache-2.0开源排版系统，57653星 | KOF97AI | https://x.com/KOF97AI/status/2128280029251723683 |
 | 68 | AnythingLLM：MIT开源本地知识库聊天应用，68864星 | KOF97AI | https://x.com/KOF97AI/status/2128275833827848202 |
+| 68 | LLaMA-Factory：Apache-2.0开源大模型微调框架，76317星 | KOF97AI | https://x.com/KOF97AI/status/2128312143682605302 |
+| 68 | Excalidraw：MIT开源手绘风白板，136778星 | KOF97AI | https://x.com/KOF97AI/status/2128307914574311434 |
+| 68 | vLLM：Apache-2.0开源高吞吐大模型推理引擎，97799星 | KOF97AI | https://x.com/KOF97AI/status/2128316458530967953 |
+| 68 | Playwright：微软开源浏览器自动化框架，101291星 | KOF97AI | https://x.com/KOF97AI/status/2128303820337971513 |
 | 67 | Muse 注册门槛放宽？邮箱注册，部分用户免绑卡 | Lovislexus | https://x.com/Lovislexus/status/2119475670468415544 |
 | 67 | 京东PLUS 1积分+0.1元兑智谱AI会员周卡（5000积分，约2000万+tokens） | NodeSeek官方频道 | https://t.me/nodeseekc/999068 |
 | 67 | Plasma One 会员调整 11 月 11 日生效：免费 Core 11 月 16 日到期降级（返现口径待官方确认） | mjjwiki | https://x.com/mjjwiki/status/2120142277171667356 |
@@ -1286,6 +1295,8 @@
 | 65 | Weir MCP：免申请开发者API，ChatGPT/Claude直搜X与Reddit，每月5000免费积分 | tantanyuli | https://x.com/tantanyuli/status/2128257653415772417 |
 | 65 | kotaemon：Apache-2.0开源RAG文档对话工具，25951星 | KOF97AI | https://x.com/KOF97AI/status/2128263134205079684 |
 | 65 | Yunamo今天免费注册：所有域名免能量，优惠码FORFREEDOM（仅今天） | 白嫖福利推送 | https://t.me/baipiaofl/67322 |
+| 65 | VPSwala永久免费VPS：1核2G免绑卡，另有$100/30天专业版试用 | Lovislexus | https://x.com/Lovislexus/status/2128308236218757342 |
+| 65 | Infini银行虚拟账户全面开放：CN护照可开欧元/美元SWIFT同名账户 | SecJack96 | https://x.com/SecJack96/status/2128303313770971198 |
 | 64 | DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90 | fwqgo_com | https://x.com/fwqgo_com/status/2120313054583988549 |
 | 64 | 华为云免费小鸡：每天签到做任务攒积分换代金券续费（基本无限续费） | 白嫖福利推送 | https://t.me/baipiaofl/64679 |
 | 64 | Altare 免费云：Minecraft/应用托管 4GB 内存免费（帖子说的 6G 内存+10G 硬盘不属实） | 白嫖福利推送 | https://t.me/baipiaofl/65436 |
@@ -1378,6 +1389,7 @@
 | 62 | VPSLoot免费服务器导航：24个免费VPS/云服务/GPU福利汇总 | Lovislexus | https://x.com/Lovislexus/status/2128247849444098230 |
 | 62 | ALAVPS免费VPS内测：2核6G/120GB，免费120天 | Lovislexus | https://x.com/Lovislexus/status/2128270489634357737 |
 | 62 | DNSHE免费域名站：免费送5个域名、支持托管Cloudflare、到期免费续 | 白嫖福利推送 | https://t.me/baipiaofl/67315 |
+| 62 | OmniAi公益站：注册送1888额度、签到288，GPT-6全模型1倍率 | 白嫖福利推送 | https://t.me/baipiaofl/67325 |
 | 61 | 免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录） | OnlyJettTian | https://x.com/OnlyJettTian/status/2122977708162375817 |
 | 61 | ChatGPT Plus 菲区：App Store 内购 ₱999/月（约 $15.7），官网网页版 $20/月 | Lovislexus | https://x.com/Lovislexus/status/2123604744799432805 |
 | 61 | DotDotNetworks 美西三网精品网 $15.9/月 | fwqgo_com | https://x.com/fwqgo_com/status/2124042629503435166 |
