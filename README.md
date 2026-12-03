@@ -2,14 +2,17 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-03T12:47:22+08:00　|　条目数：1417　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-03T13:46:32+08:00　|　条目数：1424　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-03 12:40 轮）
+## 本轮新增（2026-12-03 13:40 轮）
 
-- 68分 | find-skills：给 Muse 装技能应用商店（vercel-labs/skills，4.2万星） | 0xjackkk | https://x.com/0xjackkk/status/2128333087922905217
-- 65分 | Red Bull MOBILE Data：首100MB免费eSIM（A1出品，100+国家） | OnlyJettTian | https://x.com/OnlyJettTian/status/2128328620724941104
-- 62分 | muse-tan x_thread：免登录读X帖子单文件脚本（410星，MIT） | OnlyJettTian | https://x.com/OnlyJettTian/status/2128339190798569598
-- 62分 | CCMonitor：Claude Code 防IP泄漏哨兵（93星，MIT） | Lovislexus | https://x.com/Lovislexus/status/2128323337138913673
+- 68分 | Open Interpreter：本地开源模型直接改文件跑命令，69,018星 Apache-2.0 | KOF97AI | https://x.com/KOF97AI/status/2128336928005362067
+- 68分 | Continue 开源中间层：编辑器自由切换本地/远程模型，36,611星 Apache-2.0 | KOF97AI | https://x.com/KOF97AI/status/2128333100719693875
+- 68分 | Mem0：给智能体加持久记忆层，69,973星 Apache-2.0 | KOF97AI | https://x.com/KOF97AI/status/2128329024585994390
+- 68分 | whisper.cpp：本机离线语音转写，55,809星 MIT | KOF97AI | https://x.com/KOF97AI/status/2128325069952909561
+- 68分 | Cline 开源编程智能体：IDE扩展+CLI+SDK，72,039星 Apache-2.0 | KOF97AI | https://x.com/KOF97AI/status/2128341150876708942
+- 65分 | PromptSpace 免费AI视频生成：Wan 2.2/LTX/H3带声音、免注册无水印 | 白嫖福利推送 | https://t.me/baipiaofl/67350
+- 65分 | LoreMotion 免费MiniMax H3视频生成：免注册、无水印 | 白嫖福利推送 | https://t.me/baipiaofl/67349
 
 ## 全部条目（按分数从高到低）
 
@@ -1166,6 +1169,11 @@
 | 68 | Playwright：微软开源浏览器自动化框架，101291星 | KOF97AI | https://x.com/KOF97AI/status/2128303820337971513 |
 | 68 | Perplexity限时免费：DeepSeek V4.1 Flash与GLM 5.3 Flash API调用$0，至12-15 | 白嫖福利推送 | https://t.me/baipiaofl/67335 |
 | 68 | find-skills：给 Muse 装技能应用商店（vercel-labs/skills，4.2万星） | 0xjackkk | https://x.com/0xjackkk/status/2128333087922905217 |
+| 68 | Open Interpreter：本地开源模型直接改文件跑命令，69,018星 Apache-2.0 | KOF97AI | https://x.com/KOF97AI/status/2128336928005362067 |
+| 68 | Continue 开源中间层：编辑器自由切换本地/远程模型，36,611星 Apache-2.0 | KOF97AI | https://x.com/KOF97AI/status/2128333100719693875 |
+| 68 | Mem0：给智能体加持久记忆层，69,973星 Apache-2.0 | KOF97AI | https://x.com/KOF97AI/status/2128329024585994390 |
+| 68 | whisper.cpp：本机离线语音转写，55,809星 MIT | KOF97AI | https://x.com/KOF97AI/status/2128325069952909561 |
+| 68 | Cline 开源编程智能体：IDE扩展+CLI+SDK，72,039星 Apache-2.0 | KOF97AI | https://x.com/KOF97AI/status/2128341150876708942 |
 | 67 | Muse 注册门槛放宽？邮箱注册，部分用户免绑卡 | Lovislexus | https://x.com/Lovislexus/status/2119475670468415544 |
 | 67 | 京东PLUS 1积分+0.1元兑智谱AI会员周卡（5000积分，约2000万+tokens） | NodeSeek官方频道 | https://t.me/nodeseekc/999068 |
 | 67 | Plasma One 会员调整 11 月 11 日生效：免费 Core 11 月 16 日到期降级（返现口径待官方确认） | mjjwiki | https://x.com/mjjwiki/status/2120142277171667356 |
@@ -1298,6 +1306,8 @@
 | 65 | Infini银行虚拟账户全面开放：CN护照可开欧元/美元SWIFT同名账户 | SecJack96 | https://x.com/SecJack96/status/2128303313770971198 |
 | 65 | QyroLabs空投：Base活跃用户与Genesis玩家分1500万$QYRO，注册至12-07 | AirdropAlert-com | https://t.me/airdrop_alert_dot_com/3689 |
 | 65 | Red Bull MOBILE Data：首100MB免费eSIM（A1出品，100+国家） | OnlyJettTian | https://x.com/OnlyJettTian/status/2128328620724941104 |
+| 65 | PromptSpace 免费AI视频生成：Wan 2.2/LTX/H3带声音、免注册无水印 | 白嫖福利推送 | https://t.me/baipiaofl/67350 |
+| 65 | LoreMotion 免费MiniMax H3视频生成：免注册、无水印 | 白嫖福利推送 | https://t.me/baipiaofl/67349 |
 | 64 | DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90 | fwqgo_com | https://x.com/fwqgo_com/status/2120313054583988549 |
 | 64 | 华为云免费小鸡：每天签到做任务攒积分换代金券续费（基本无限续费） | 白嫖福利推送 | https://t.me/baipiaofl/64679 |
 | 64 | Altare 免费云：Minecraft/应用托管 4GB 内存免费（帖子说的 6G 内存+10G 硬盘不属实） | 白嫖福利推送 | https://t.me/baipiaofl/65436 |
