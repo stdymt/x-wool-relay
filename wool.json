@@ -1,5 +1,5 @@
 {
-  "count": 1402,
+  "count": 1409,
   "items": [
     {
       "id": 651,
@@ -12597,6 +12597,50 @@
       "notes": "68分（来源24/可验证20/价值14/时效10/风险10）。GitHub API实测Mintplex-Labs/anything-llm 68864星、7774 fork、MIT；本机开箱可用的文档问答应用，私有资料不进公有云。"
     },
     {
+      "id": 1506,
+      "title": "LLaMA-Factory：Apache-2.0开源大模型微调框架，76317星",
+      "url": "https://x.com/KOF97AI/status/2128312143682605302",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "开源免费；开源模型垂直微调统一框架",
+      "notes": "68分（来源24/可验证18/价值14/时效10/风险10）。帖内今日GitHub API实测hiyouga/LLaMA-Factory 76317星、9425 fork、Apache-2.0；开源基座模型统一微调框架。注意：本轮GitHub API未认证限流未独立复核，采信帖内数（同批Excalidraw已复核吻合）。"
+    },
+    {
+      "id": 1507,
+      "title": "Excalidraw：MIT开源手绘风白板，136778星",
+      "url": "https://x.com/KOF97AI/status/2128307914574311434",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "开源免费；手绘风架构图白板",
+      "notes": "68分（来源24/可验证20/价值14/时效10/风险10）。GitHub API实测excalidraw/excalidraw 136778星、16450 fork、MIT，2026-12-02仍活跃；MIT开源手绘风白板，人机协同画架构图。"
+    },
+    {
+      "id": 1509,
+      "title": "vLLM：Apache-2.0开源高吞吐大模型推理引擎，97799星",
+      "url": "https://x.com/KOF97AI/status/2128316458530967953",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "开源免费；自家GPU起OpenAI兼容推理端点",
+      "notes": "68分（来源24/可验证18/价值14/时效10/风险10）。帖内今日GitHub API实测vllm-project/vllm 97799星、25440 fork、Apache-2.0；高吞吐大模型推理服务引擎，自家GPU起OpenAI兼容高并发推理端点。注意：本轮GitHub API限流未独立复核，采信帖内数（知名大库，Excalidraw同批已复核吻合）。"
+    },
+    {
+      "id": 1512,
+      "title": "Playwright：微软开源浏览器自动化框架，101291星",
+      "url": "https://x.com/KOF97AI/status/2128303820337971513",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "开源免费；端到端测试/智能体驱动网页底座",
+      "notes": "68分（来源24/可验证18/价值14/时效10/风险10）。帖内今日GitHub API实测microsoft/playwright 101291星、7005 fork；微软开源浏览器自动化框架，端到端测试与智能体驱动真实网页的底座。注意：本轮GitHub API未认证限流未独立复核，采信帖内数（同批Excalidraw已复核吻合）。"
+    },
+    {
       "id": 1,
       "title": "Muse 注册门槛放宽？邮箱注册，部分用户免绑卡",
       "url": "https://x.com/Lovislexus/status/2119475670468415544",
@@ -14005,6 +14049,28 @@
       "notes": "65分（来源24/可验证20/价值12/时效9/风险0）。NodeLoc原帖t/120491直读证实：站长James发帖，今天Yunamo所有域名均可不使用能量免费注册，优惠码FORFREEDOM；多条跟帖证实已成功注册、LOC.CC已接入CloudFlare。注意：仅限今天（2026-12-03），与在册id348每月16号限量领.loc.cc不同活动；免费域名续费/归属规则未核实。"
     },
     {
+      "id": 1508,
+      "title": "VPSwala永久免费VPS：1核2G免绑卡，另有$100/30天专业版试用",
+      "url": "https://x.com/Lovislexus/status/2128308236218757342",
+      "author": "Lovislexus",
+      "category": "云服务器",
+      "score": 65,
+      "expiry_date": null,
+      "value": "永久免费VPS（1核2G/500MB盘）；专业版30天试用$100额度，免绑卡",
+      "notes": "65分（来源24/可验证18/价值12/时效8/风险3）。官网vpswala.org直读证实：Starter档永久免费——1核ARM64、2GB内存、500MB NVMe、10GB流量、SSH root，免绑卡（.edu/GitHub/公司邮箱验证）；另有Professional档30天试用+$100额度、8核8G/1TB NVMe，亦免绑卡。注意：新商家、无第三方口碑，永久免费的longevity存疑；免费档配置很弱（500MB盘/10GB流量），只适合练手挂小项目。"
+    },
+    {
+      "id": 1510,
+      "title": "Infini银行虚拟账户全面开放：CN护照可开欧元/美元SWIFT同名账户",
+      "url": "https://x.com/SecJack96/status/2128303313770971198",
+      "author": "SecJack96",
+      "category": "其他",
+      "score": 65,
+      "expiry_date": null,
+      "value": "CN护照KYC开欧元/美元银行虚拟账户，同名出入金",
+      "notes": "65分（来源24/可验证15/价值13/时效8/风险5）。源号称刚与官方确认：Infini银行虚拟账户全面开放，更新APP即可申请；CN护照KYC只能拿SWIFT同名出入金的银行虚拟账户（欧元和美元账户），支持ACH的Lead bank美元账户与支持SEPA的欧元账户暂不支持CN护照（官方称后续支持）。注意：未见官方公告原文，采信源号“与官方确认”的说法；与在册id1067订阅返现、id760虚拟卡、id686 Lite卡不同条目。"
+    },
+    {
       "id": 123,
       "title": "DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90",
       "url": "https://x.com/fwqgo_com/status/2120313054583988549",
@@ -15017,6 +15083,17 @@
       "notes": "62分（来源22/可验证18/价值12/时效5/风险5）。NodeLoc原帖t/120486直读证实：my.dnshe.com新发现域名注册站，免费送5个域名、支持托管CF、到期免费续、做任务可增加；跟帖“随便搞搞就有5个名额”佐证。浏览器复核：官网首页（dnshe.com）证实免费注册、无需信用卡、无隐藏费用，免费域名默认1年、到期前180天内可免费续，支持改NS托管第三方DNS；但domain_hub页须登录，“5个”数量与做任务规则未在公开页证实。注意：跟帖有“怕他跑路/估计不会长久”的担忧，小站longevity存疑；后缀多为.de5.net/.us.ci等小众后缀。"
     },
     {
+      "id": 1511,
+      "title": "OmniAi公益站：注册送1888额度、签到288，GPT-6全模型1倍率",
+      "url": "https://t.me/baipiaofl/67325",
+      "author": "白嫖福利推送",
+      "category": "免费额度",
+      "score": 62,
+      "expiry_date": null,
+      "value": "注册送1888额度，每日签到288；GPT-6全模型1倍率",
+      "notes": "62分（来源22/可验证18/价值12/时效5/风险5）。NodeSeek原帖post-1102174-1直读证实：OmniAi公益站，1倍率GPT-6全模型，注册送1888额度、签到288；走TG bot领注册码（须加频道+加群）。注意：公益站longevity存疑，GPT-6 1倍率未独立验证；入口链接带发帖人ref码。"
+    },
+    {
       "id": 435,
       "title": "免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录）",
       "url": "https://x.com/OnlyJettTian/status/2122977708162375817",
@@ -15427,5 +15504,5 @@
   "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
   "source": "X 羊毛自动化收集 + 人工审计",
   "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
-  "updated_at": "2026-12-03T09:48:22+08:00"
+  "updated_at": "2026-12-03T10:47:48+08:00"
 }
