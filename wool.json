@@ -1,5 +1,5 @@
 {
-  "count": 1400,
+  "count": 1402,
   "items": [
     {
       "id": 651,
@@ -13994,6 +13994,17 @@
       "notes": "65分（来源24/可验证20/价值11/时效5/风险5）。GitHub API实测Cinnamon/kotaemon 25951星、2170 fork、Apache-2.0；可上传PDF、带来源引用高亮的开源RAG文档对话界面。但最近一次推送停在2026-07-14，活跃度低扣分。"
     },
     {
+      "id": 1504,
+      "title": "Yunamo今天免费注册：所有域名免能量，优惠码FORFREEDOM（仅今天）",
+      "url": "https://t.me/baipiaofl/67322",
+      "author": "白嫖福利推送",
+      "category": "免费额度",
+      "score": 65,
+      "expiry_date": "2026-12-03",
+      "value": "今天免费注册Yunamo域名，优惠码FORFREEDOM",
+      "notes": "65分（来源24/可验证20/价值12/时效9/风险0）。NodeLoc原帖t/120491直读证实：站长James发帖，今天Yunamo所有域名均可不使用能量免费注册，优惠码FORFREEDOM；多条跟帖证实已成功注册、LOC.CC已接入CloudFlare。注意：仅限今天（2026-12-03），与在册id348每月16号限量领.loc.cc不同活动；免费域名续费/归属规则未核实。"
+    },
+    {
       "id": 123,
       "title": "DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90",
       "url": "https://x.com/fwqgo_com/status/2120313054583988549",
@@ -14995,6 +15006,17 @@
       "notes": "62分（来源22/可验证18/价值12/时效10/风险10）。官网alavps.com证实：Windows VPS内测，2核CPU+6GB DDR5内存+120GB NVMe+完整root，免费120天，内测页称免绑卡；但Linux免费页FAQ称需绑卡验证，口径不一致扣分；免费期后须升级付费或迁移。"
     },
     {
+      "id": 1505,
+      "title": "DNSHE免费域名站：免费送5个域名、支持托管Cloudflare、到期免费续",
+      "url": "https://t.me/baipiaofl/67315",
+      "author": "白嫖福利推送",
+      "category": "免费额度",
+      "score": 62,
+      "expiry_date": null,
+      "value": "免费注册域名（5个名额），1年有效、可免费续，支持托管Cloudflare",
+      "notes": "62分（来源22/可验证18/价值12/时效5/风险5）。NodeLoc原帖t/120486直读证实：my.dnshe.com新发现域名注册站，免费送5个域名、支持托管CF、到期免费续、做任务可增加；跟帖“随便搞搞就有5个名额”佐证。浏览器复核：官网首页（dnshe.com）证实免费注册、无需信用卡、无隐藏费用，免费域名默认1年、到期前180天内可免费续，支持改NS托管第三方DNS；但domain_hub页须登录，“5个”数量与做任务规则未在公开页证实。注意：跟帖有“怕他跑路/估计不会长久”的担忧，小站longevity存疑；后缀多为.de5.net/.us.ci等小众后缀。"
+    },
+    {
       "id": 435,
       "title": "免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录）",
       "url": "https://x.com/OnlyJettTian/status/2122977708162375817",
@@ -15405,5 +15427,5 @@
   "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
   "source": "X 羊毛自动化收集 + 人工审计",
   "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
-  "updated_at": "2026-12-03T08:46:58+08:00"
+  "updated_at": "2026-12-03T09:48:22+08:00"
 }
