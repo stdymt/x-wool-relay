@@ -1,5 +1,5 @@
 {
-  "count": 1417,
+  "count": 1424,
   "items": [
     {
       "id": 651,
@@ -12663,6 +12663,61 @@
       "notes": "68分。GitHub API实测：vercel-labs/skills，42061星，MIT，2026-12-03仍在更新。npx skills 直连 skills.sh 技能目录，Muse 可自助找技能、装技能。原帖称“技能应用商店”，与仓库描述一致。"
     },
     {
+      "id": 1521,
+      "title": "Open Interpreter：本地开源模型直接改文件跑命令，69,018星 Apache-2.0",
+      "url": "https://x.com/KOF97AI/status/2128336928005362067",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "开源免费，Apache-2.0，本地运行",
+      "notes": "68分。GitHub API实测openinterpreter/openinterpreter 69,018星、Apache-2.0，2026-12-03仍更新（原OpenInterpreter/open-interpreter已迁移）；帖内称68,999星。本地开源模型直接在电脑上改文件跑命令，支持本地接Kimi K3.1、GLM等。"
+    },
+    {
+      "id": 1522,
+      "title": "Continue 开源中间层：编辑器自由切换本地/远程模型，36,611星 Apache-2.0",
+      "url": "https://x.com/KOF97AI/status/2128333100719693875",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "开源免费，Apache-2.0",
+      "notes": "68分。GitHub API实测continuedev/continue 36,611星、Apache-2.0，2026-12-03仍更新；帖内称36,588星。开源中间层，主流编辑器里自由切换本地和远程模型，不用换模型就重装插件。"
+    },
+    {
+      "id": 1524,
+      "title": "Mem0：给智能体加持久记忆层，69,973星 Apache-2.0",
+      "url": "https://x.com/KOF97AI/status/2128329024585994390",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "开源免费，Apache-2.0",
+      "notes": "68分。GitHub API实测mem0ai/mem0 69,973星、Apache-2.0，最近推送2026-11-27；帖内称69,615星。给智能体加可持久记忆层，换会话不忘项目规范，省长上下文成本。"
+    },
+    {
+      "id": 1526,
+      "title": "whisper.cpp：本机离线语音转写，55,809星 MIT",
+      "url": "https://x.com/KOF97AI/status/2128325069952909561",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "开源免费，MIT，本机离线",
+      "notes": "68分。GitHub API实测ggml-org/whisper.cpp 55,809星、MIT，最近推送2026-12-01；帖内称55,643星。C/C++把Whisper搬到本机离线转写，会议录音/本地素材转文字，不按分钟买云服务。"
+    },
+    {
+      "id": 1527,
+      "title": "Cline 开源编程智能体：IDE扩展+CLI+SDK，72,039星 Apache-2.0",
+      "url": "https://x.com/KOF97AI/status/2128341150876708942",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "开源免费，Apache-2.0，可自托管/接自有模型",
+      "notes": "68分。GitHub API实测cline/cline 72,039星、Apache-2.0，2026-12-03仍更新；帖内称71,979星已过时。开源编程智能体，IDE扩展+CLI+SDK，可自由切换模型不被订阅绑死。"
+    },
+    {
       "id": 1,
       "title": "Muse 注册门槛放宽？邮箱注册，部分用户免绑卡",
       "url": "https://x.com/Lovislexus/status/2119475670468415544",
@@ -14113,6 +14168,28 @@
       "expiry_date": null,
       "value": "首100MB免费，免绑卡、无订阅；落地应急够用",
       "notes": "65分。Google Play与App Store官方页证实：A1 Telekom Austria AG出品，首100MB免费、无订阅、100+国家；后续按量付费（英国3欧元/GB、香港7欧元/GB）。帖子称有效期365天未在官方页证实，付费包一般30天；需eSIM手机，中国区iPhone有被屏蔽的反馈。"
+    },
+    {
+      "id": 1523,
+      "title": "PromptSpace 免费AI视频生成：Wan 2.2/LTX/H3带声音、免注册无水印",
+      "url": "https://t.me/baipiaofl/67350",
+      "author": "白嫖福利推送",
+      "category": "免费额度",
+      "score": 65,
+      "expiry_date": null,
+      "value": "免费AI视频生成，免注册无水印无限次；2-4秒短片，H3带同步音频",
+      "notes": "65分。官网tools.promptspace.in/ai-video-generator直读证实：免费AI视频生成，Wan 2.2/LTX Video/MiniMax H3，H3与LTX 2.5带同步音频，免注册、无水印、无限次，文生视频/图生视频，2-4秒短片，免费GPU额度共享、高峰可能排队。NodeLoc原帖附截图验证。"
+    },
+    {
+      "id": 1525,
+      "title": "LoreMotion 免费MiniMax H3视频生成：免注册、无水印",
+      "url": "https://t.me/baipiaofl/67349",
+      "author": "白嫖福利推送",
+      "category": "免费额度",
+      "score": 65,
+      "expiry_date": null,
+      "value": "免费AI视频生成，免注册无水印；H3 480p最长15秒/720p最长5秒",
+      "notes": "65分。官网loremotion.com/generate直读证实：MiniMax H3免费，匿名用户无需注册即可生成，480p最长15秒/720p最长5秒，无水印，渲染时看一则短广告；LTX-Video 2.5亦免费不限量。NodeLoc原帖附截图验证。"
     },
     {
       "id": 123,
@@ -15592,5 +15669,5 @@
   "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
   "source": "X 羊毛自动化收集 + 人工审计",
   "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
-  "updated_at": "2026-12-03T12:47:22+08:00"
+  "updated_at": "2026-12-03T13:46:32+08:00"
 }
