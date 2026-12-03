@@ -1,5 +1,5 @@
 {
-  "count": 1453,
+  "count": 1457,
   "items": [
     {
       "id": 651,
@@ -6470,6 +6470,17 @@
       "notes": "78分。Kyivstar官方通稿（GlobeNewswire 2026-12-01）证实：Uklon App内开通独立号码eSIM，首趟送10GB、之后每趟+3GB、上不封顶；25格里夫纳（约$0.55）含eSIM与首个28天套餐，续费25格里夫纳/28天可延长全部流量；仅限乌克兰境内使用。"
     },
     {
+      "id": 1559,
+      "title": "Gemini Tasks免费扩至190个国家和地区（18+、个人账号，欧洲/英国/瑞士/尼日利亚除外）",
+      "url": "https://x.com/Lniosytest/status/2128533218718884068",
+      "author": "Lniosytest",
+      "category": "免费额度",
+      "score": 78,
+      "expiry_date": null,
+      "value": "Gemini任务功能免费扩至190国；15个并行任务、10个日程每天1次；中国大陆因应用未上架实际用不了",
+      "notes": "78分。官方12-02宣布：Gemini Tasks免费扩至190个国家和地区（原11-17仅美/日/韩/加/澳/印6国）；18岁以上、个人账号、须开历史记录；欧洲经济区/英国/瑞士/尼日利亚除外；免费档最多15个并行任务、10个日程每天最多1次；中国大陆因Gemini应用未上架实际用不了。扩在册id482/id696的6国版。来源 @Lniosytest，官方帮助页措辞经多家报道证实。"
+    },
+    {
       "id": 2,
       "title": "腾讯 LightVela 新用户首月免费：4500 AI 积分",
       "url": "https://x.com/yedabinbinah/status/2119462302240121289",
@@ -11607,6 +11618,17 @@
       "notes": "70分。NodeSeek原帖post-1100734-1+官网vps.didushan.org直读证实：收录30家300款VPS（优化线路175款/入门精选79款/家宽住宅46款），库存30–60秒同步，补货TG频道+订阅机器人免费提醒，免注册；购买链接带AFF、不影响价格。注意：纯提醒工具、无直接折扣，补货通知不代表留库存。"
     },
     {
+      "id": 1558,
+      "title": "$2.89/月开 Google AI Ultra：MuMu模拟器+脚本改订阅组合（多人实测，随时可能被收回）",
+      "url": "https://x.com/Lovislexus/status/2128535006972928489",
+      "author": "Lovislexus",
+      "category": "免费额度",
+      "score": 70,
+      "expiry_date": null,
+      "value": "Ultra原价$249.99/月，教程价$2.89/月；需MuMu模拟器+脚本，三次套餐变更；有人订阅秒掉/秒封，小号测试",
+      "notes": "70分。x_thread全文证实：MuMu模拟器（安卓12+Root+ADB）+脚本，三次套餐变更（30GB+Gmail→30GB+Ultra→Ultra单独），结账价$2.89/月；多号确认，工具在GitHub RX-003/g1-multiline-research及Google Drive；NodeSeek原帖跟帖有人成功、也有人订阅秒掉/秒封；属Google Play订阅组合漏洞，随时可能被收回，建议小号测试、别上主力号。GitHub API本轮限流未独立复核仓库星数。来源 @Lovislexus、@0xjackkk。"
+    },
+    {
       "id": 148,
       "title": "Termini iOS 终端软件永久 Pro 限免：美区与国区 App Store 均为 0 元",
       "url": "https://t.me/baipiaofl/64394",
@@ -14357,6 +14379,28 @@
       "notes": "65分：NodeSeek原帖全文证实。2026年12月实测：兴业寰宇人生借记卡购汇英镑后跨境汇款至英国iFAST，60英镑全额到账无损失；2026-11-20新收费标准后仍免费。需兴业寰宇人生借记卡+iFAST英国账户；汇款人地址建议填中文（英文地址曾致分行电话核实）。"
     },
     {
+      "id": 1560,
+      "title": "亚马逊开源1.1T大模型Ergo权重：1M上下文，Bedrock $1/百万tokens",
+      "url": "https://x.com/KOF97AI/status/2128529962894504229",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 65,
+      "expiry_date": null,
+      "value": "权重免费下载（最小量化626GB）；Bedrock $1/百万输入tokens；本地跑需数据中心级显卡",
+      "notes": "65分。亚马逊2026-12-01发布首个开源权重模型Ergo：1.1T总参/55B激活、1M上下文，HF权重免费下载（最小量化版626GB），Bedrock上$1/百万输入tokens、$3/百万输出；自有开源权重许可，可商用；本地跑需数据中心级显卡，API为付费。多家报道+官方模型卡证实。来源 @KOF97AI。"
+    },
+    {
+      "id": 1561,
+      "title": "Ai2开源4B深度研究智能体DR Tulu 2（Apache-2.0，HF可下载）",
+      "url": "https://x.com/KOF97AI/status/2128513982827053533",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 65,
+      "expiry_date": null,
+      "value": "4B参数深度研究智能体，Apache-2.0，HF约9GB，可本地跑",
+      "notes": "65分。Ai2 2026-12-01发布DR Tulu 2：4B深度研究智能体，Apache-2.0，HF allenai/DR-Tulu2-4B约9GB，可本地跑；附DR-Anything训练框架与模拟搜索环境；官方称10项基准9项开源最优。官方博客证实。来源 @KOF97AI。"
+    },
+    {
       "id": 123,
       "title": "DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90",
       "url": "https://x.com/fwqgo_com/status/2120313054583988549",
@@ -15985,8 +16029,8 @@
       "notes": "50分（来源20/可验证20/价值5/时效0/风险5；2026-11-16 晨报复核降分）。多家来源（dev.to、agentstacklist、hashnode、medium）引述 Google Cloud 官方文档原文证实：自 2026 年 11 月 16 日起，新注册免费试用或升级为付费账号的 $300 迎新赠金将不再抵扣 Gemini platform（Vertex AI）服务；关键在“注册+升级”都要在 11 月 16 日前完成——11 月 16 日前注册、但之后才点升级付费的，同样失去抵扣资格；升级不扣掉赠金，$300 仍保留 90 天有效期、优先抵扣。注意：①AI Studio 里的 Gemini API 本来就不在 $300 覆盖内（2026 年 3 月起排除），只走 Vertex AI 这条路；②仅限从未付费的新用户；③试用期不能加 GPU、用 Marketplace、提配额；④本轮未直接打开 Google Cloud 官方免费条款页原文，以上引述以官方页为准。原帖：x.com/KOF97AI/status/2121627082858106965。复核更新 2026-11-16：截止日已到，Vertex AI 抵扣已停止，$300 本身仍可抵其他 GCP 服务 90 天，本条改为信息记录。"
     }
   ],
-  "scoring": "满分100（来源30/可验证25/价值20/时效15/风险10），60+进册，85+值得马上看",
-  "source": "收集册空间 x-yang-mao-tie-zi-shou-ji（listposts 全量）",
-  "sync": "本侧每小时单向同步到 stdymt/x-wool-relay，只读镜像",
-  "updated_at": "2026-12-04T00:51:25+08:00"
+  "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
+  "source": "X 羊毛自动化收集 + 人工审计",
+  "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
+  "updated_at": "2026-12-04T02:46:31+08:00"
 }
