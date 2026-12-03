@@ -1,5 +1,5 @@
 {
-  "count": 1424,
+  "count": 1436,
   "items": [
     {
       "id": 651,
@@ -12715,7 +12715,62 @@
       "score": 68,
       "expiry_date": null,
       "value": "开源免费，Apache-2.0，可自托管/接自有模型",
-      "notes": "68分。GitHub API实测cline/cline 72,039星、Apache-2.0，2026-12-03仍更新；帖内称71,979星已过时。开源编程智能体，IDE扩展+CLI+SDK，可自由切换模型不被订阅绑死。"
+      "notes": "68分（来源/可验证/价值/时效/风险）。GitHub API实测cline/cline 72,039星、Apache-2.0，2026-12-03仍更新；帖内称71,979星已过时。开源编程智能体，IDE扩展+CLI+SDK，可自由切换模型不被订阅绑死。"
+    },
+    {
+      "id": 1528,
+      "title": "Ollama：一条命令本地跑开源大模型（18.9万星，MIT）",
+      "url": "https://x.com/KOF97AI/status/2128362885604847948",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "开源免费，MIT协议；本地跑开源模型，省商业接口月费",
+      "notes": "68分。GitHub API实测ollama/ollama 188944星MIT，2026-12-03仍更新；一条命令本地拉起开源大模型，本地推理入口。"
+    },
+    {
+      "id": 1531,
+      "title": "Langflow：可视化拖拽搭 RAG 与智能体流程（15.7万星，MIT）",
+      "url": "https://x.com/KOF97AI/status/2128349671739556243",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "开源免费，MIT协议；可视化拖拽搭建RAG和智能体流程",
+      "notes": "68分。GitHub API实测langflow-ai/langflow 157076星MIT，2026-12-03仍更新；可视化拖拽搭RAG与智能体流程，浏览器画布拖通提示词/检索器/模型节点。"
+    },
+    {
+      "id": 1535,
+      "title": "diagram-design：Agent 一句话画架构图（54 种图表，7.8万星，MIT）",
+      "url": "https://x.com/Ylj158852/status/2128376185096962488",
+      "author": "Ylj158852",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "开源免费，MIT协议；一句话生成带品牌色的架构图，54种图表",
+      "notes": "68分。GitHub API实测cathrynlavery/diagram-design 78125星MIT，2026-12-01仍更新；Agent一句话画架构图，54种图表，出图单个HTML带品牌色，Mermaid/draw.io旧图可直接转；npx skills add安装。"
+    },
+    {
+      "id": 1536,
+      "title": "ECC：给 Claude Code 配一支 AI 开发团队（71 Agents/311 Skills，31.5万星，MIT）",
+      "url": "https://x.com/tantanyuli/status/2128365111429513389",
+      "author": "tantanyuli",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "开源免费，MIT协议；71个专业Agent+311个Skills固化工程流程（规划/TDD/审查/Hooks/Memory）",
+      "notes": "68分。x_thread全文证实：affaan-m/ECC，GitHub API实测315489星MIT，2026-12-01仍更新；71个AI Agents、311个Skills、97个命令入口，ecc.tools官网；Claude Code支持最完整，Codex有原生插件；模型调用成本另算。"
+    },
+    {
+      "id": 1538,
+      "title": "ComfyUI：节点式本地生图工作流（14.9万星，GPL-3.0）",
+      "url": "https://x.com/KOF97AI/status/2128357907867881578",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "开源免费，GPL-3.0；节点式扩散模型后端与界面，本地生图",
+      "notes": "68分。GitHub API实测Comfy-Org/ComfyUI 149725星GPL-3.0，2026-12-03仍更新；原comfyanonymous仓库已迁移至Comfy-Org；节点图模块化本地生图工作流。"
     },
     {
       "id": 1,
@@ -14192,6 +14247,17 @@
       "notes": "65分。官网loremotion.com/generate直读证实：MiniMax H3免费，匿名用户无需注册即可生成，480p最长15秒/720p最长5秒，无水印，渲染时看一则短广告；LTX-Video 2.5亦免费不限量。NodeLoc原帖附截图验证。"
     },
     {
+      "id": 1537,
+      "title": "ffmpeg-skill：给编程 Agent 的本地剪辑技能（41 个 FFmpeg 工具，1.4万星）",
+      "url": "https://x.com/Ylj158852/status/2128367375720321252",
+      "author": "Ylj158852",
+      "category": "软件工具",
+      "score": 65,
+      "expiry_date": null,
+      "value": "开源免费，MIT协议；41个FFmpeg工具，本地剪辑不上传云端",
+      "notes": "65分。GitHub API实测kajisho5/ffmpeg-skill 13806星MIT，2026-12-02仍更新；给编程Agent的本地剪辑技能，41个FFmpeg工具，剪辑/字幕/转竖屏/去静音/调音量全包，视频不上传云端，本地跑完可自查成片。"
+    },
+    {
       "id": 123,
       "title": "DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90",
       "url": "https://x.com/fwqgo_com/status/2120313054583988549",
@@ -15259,6 +15325,50 @@
       "notes": "62分。GitHub页面实测：cjakey188-sketch/CCMonitor，93星，MIT，2026-12-01新建，5个Release；macOS DMG可下载，Windows版即将推出。功能：菜单栏监控代理/TUN/IPv6/时区，代理掉线自动切断Claude Code联网。新仓库、作者未知，工具常驻监控网络，介意者先审源码。"
     },
     {
+      "id": 1529,
+      "title": "ScreenCapture：免费开源截图工具，单 exe 780KB（截图/长截图/录屏/标注）",
+      "url": "https://x.com/Ylj158852/status/2128369537594872204",
+      "author": "Ylj158852",
+      "category": "软件工具",
+      "score": 62,
+      "expiry_date": null,
+      "value": "开源免费，MIT协议；单exe 780KB，截图/长截图/录屏/标注/取色",
+      "notes": "62分。GitHub API实测xland/ScreenCapture 1608星MIT；免费开源截图工具，整个软件就一个exe，才780KB；截图、长截图、录屏、标注、取色全包，录屏可出MP4/GIF，免安装。"
+    },
+    {
+      "id": 1530,
+      "title": "Primus Labs（融资 $7M）：AlphaNet 积分任务，28 个社交任务（积分关联未来奖励）",
+      "url": "https://x.com/Ciciyingying/status/2128362327674339630",
+      "author": "Ciciyingying",
+      "category": "免费额度",
+      "score": 62,
+      "expiry_date": null,
+      "value": "免费参与；28个社交任务赚AlphaNet积分，关联未来奖励；需装官方扩展+少量gas",
+      "notes": "62分。x_thread全文证实：Primus Labs融资$7M，AlphaNet积分明确关联未来奖励，28个社交任务持续更新，完成即给积分；需安装官方Primus浏览器扩展+准备少量gas；代币/TGE未公布。"
+    },
+    {
+      "id": 1533,
+      "title": "菲律宾 Maya 银行 12 月充话费返 5%（累计满 ₱5000，上限 ₱5000）",
+      "url": "https://x.com/OnlyJettTian/status/2128377442674827703",
+      "author": "OnlyJettTian",
+      "category": "金融卡券",
+      "score": 62,
+      "expiry_date": "2026-12-31",
+      "value": "充话费满₱5000后每笔返5%，上限₱5000；另送5次免费InstaPay转账+充值",
+      "notes": "62分。maya.ph官方活动页证实：2026-12-01至12-31，累计充话费满₱5000后每笔充值返5%，奖励上限₱5000，14个工作日内到账，另送5次免费InstaPay转账+5次免费充值；仅限已升级（实名认证）的Maya账户，菲律宾本地用户，门槛较高。"
+    },
+    {
+      "id": 1539,
+      "title": "七个 Grok Bot：歌词转 MV、故事转漫画、产品页转宣传片（免费）",
+      "url": "https://x.com/tantanyuli/status/2128349760549691446",
+      "author": "tantanyuli",
+      "category": "软件工具",
+      "score": 62,
+      "expiry_date": null,
+      "value": "7个免费Grok Bot，交付MP4草稿/漫画/剪辑工程等成品",
+      "notes": "62分。x_thread全文证实：7个Grok Bot（歌词转MV/故事转漫画/镜头生成剪辑/产品页转宣传片/品牌动效/App演示片/电影镜头提示词），x.ai链接齐全；Grok免费档可用性未单独证实。"
+    },
+    {
       "id": 435,
       "title": "免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录）",
       "url": "https://x.com/OnlyJettTian/status/2122977708162375817",
@@ -15611,6 +15721,28 @@
       "notes": "60分（来源20/可验证20/价值10/时效10/风险10）。GitHub API实测LZ1226-OSS/infinite仅22星、2026-10-24新建、无license；本地AI短剧工作台：批量规划剧情（默认100集）、无限画布10类节点、图片/视频生成与FFmpeg拼接、2D导演台。真实但极新极小，谨慎采用。"
     },
     {
+      "id": 1532,
+      "title": "KCG 空投：5 万 KCG，关注 X + 填表参与（代币未上线）",
+      "url": "https://t.me/AirdropCabinOfficial/2931",
+      "author": "Airdrop Cabin",
+      "category": "免费额度",
+      "score": 60,
+      "expiry_date": null,
+      "value": "5万KCG空投；关注X+填表，免费参与；代币未上线，分配未定",
+      "notes": "60分。Airdrop Cabin与Airdrop Gravity同源转发：KCG空投5万KCG，关注X账号@KCultureGame+填Google表单参与，免费；代币未上线、截止/分配时间未定，项目未独立证实。"
+    },
+    {
+      "id": 1534,
+      "title": "WSM：Windows 上跑 macOS 应用（一天破千星；冷启动 48 秒）",
+      "url": "https://x.com/Javary324/status/2128363588507324612",
+      "author": "Javary324",
+      "category": "软件工具",
+      "score": 60,
+      "expiry_date": null,
+      "value": "开源新工具；Windows上开窗口跑macOS应用，本质虚拟机",
+      "notes": "60分。x_thread全文+GitHub API实测mxhm11cr/WSM 1264星，2026-12-02更新；发布一天破千星，Windows上跑macOS应用（Safari/App Store可开窗口）；冷启动48秒、占18.7GB、不是每个应用都能跑；在非苹果硬件上跑macOS违反苹果许可。"
+    },
+    {
       "id": 173,
       "title": "蚂蚁百灵 Ling-3.2-flash API 上线前两周免费：560B 多模态、1M 上下文（约 11 月 19–20 日截止）",
       "url": "https://x.com/Lovislexus/status/2120776562320847046",
@@ -15669,5 +15801,5 @@
   "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
   "source": "X 羊毛自动化收集 + 人工审计",
   "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
-  "updated_at": "2026-12-03T14:43:58+08:00"
+  "updated_at": "2026-12-03T15:50:56+08:00"
 }
