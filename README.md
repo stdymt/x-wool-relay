@@ -2,24 +2,13 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-03T15:50:56+08:00　|　条目数：1436　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-03T16:46:22+08:00　|　条目数：1437　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-03 15:40 轮：新增 12 条）
+## 本轮新增（2026-12-03 16:40 轮：新增 1 条）
 
 | 分数 | 标题 | 作者 | 链接 |
 |---:|---|---|---|
-| 68 | Ollama：一条命令本地跑开源大模型（18.9万星，MIT） | KOF97AI | https://x.com/KOF97AI/status/2128362885604847948 |
-| 68 | Langflow：可视化拖拽搭 RAG 与智能体流程（15.7万星，MIT） | KOF97AI | https://x.com/KOF97AI/status/2128349671739556243 |
-| 68 | diagram-design：Agent 一句话画架构图（54 种图表，7.8万星，MIT） | Ylj158852 | https://x.com/Ylj158852/status/2128376185096962488 |
-| 68 | ECC：给 Claude Code 配一支 AI 开发团队（71 Agents/311 Skills，31.5万星，MIT） | tantanyuli | https://x.com/tantanyuli/status/2128365111429513389 |
-| 68 | ComfyUI：节点式本地生图工作流（14.9万星，GPL-3.0） | KOF97AI | https://x.com/KOF97AI/status/2128357907867881578 |
-| 65 | ffmpeg-skill：给编程 Agent 的本地剪辑技能（41 个 FFmpeg 工具，1.4万星） | Ylj158852 | https://x.com/Ylj158852/status/2128367375720321252 |
-| 62 | ScreenCapture：免费开源截图工具，单 exe 780KB（截图/长截图/录屏/标注） | Ylj158852 | https://x.com/Ylj158852/status/2128369537594872204 |
-| 62 | Primus Labs（融资 $7M）：AlphaNet 积分任务，28 个社交任务（积分关联未来奖励） | Ciciyingying | https://x.com/Ciciyingying/status/2128362327674339630 |
-| 62 | 菲律宾 Maya 银行 12 月充话费返 5%（累计满 ₱5000，上限 ₱5000） | OnlyJettTian | https://x.com/OnlyJettTian/status/2128377442674827703 |
-| 62 | 七个 Grok Bot：歌词转 MV、故事转漫画、产品页转宣传片（免费） | tantanyuli | https://x.com/tantanyuli/status/2128349760549691446 |
-| 60 | KCG 空投：5 万 KCG，关注 X + 填表参与（代币未上线） | Airdrop Cabin | https://t.me/AirdropCabinOfficial/2931 |
-| 60 | WSM：Windows 上跑 macOS 应用（一天破千星；冷启动 48 秒） | Javary324 | https://x.com/Javary324/status/2128363588507324612 |
+| 62 | VelaMost注册送9刀+黑五88折（至12-11） | 白嫖福利推送 | https://t.me/baipiaofl/67367 |
 
 ## 全部条目（按分数从高到低）
 
@@ -1422,6 +1411,7 @@
 | 62 | Primus Labs（融资 $7M）：AlphaNet 积分任务，28 个社交任务（积分关联未来奖励） | Ciciyingying | https://x.com/Ciciyingying/status/2128362327674339630 |
 | 62 | 菲律宾 Maya 银行 12 月充话费返 5%（累计满 ₱5000，上限 ₱5000） | OnlyJettTian | https://x.com/OnlyJettTian/status/2128377442674827703 |
 | 62 | 七个 Grok Bot：歌词转 MV、故事转漫画、产品页转宣传片（免费） | tantanyuli | https://x.com/tantanyuli/status/2128349760549691446 |
+| 62 | VelaMost注册送9刀+黑五88折（至12-11） | 白嫖福利推送 | https://t.me/baipiaofl/67367 |
 | 61 | 免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录） | OnlyJettTian | https://x.com/OnlyJettTian/status/2122977708162375817 |
 | 61 | ChatGPT Plus 菲区：App Store 内购 ₱999/月（约 $15.7），官网网页版 $20/月 | Lovislexus | https://x.com/Lovislexus/status/2123604744799432805 |
 | 61 | DotDotNetworks 美西三网精品网 $15.9/月 | fwqgo_com | https://x.com/fwqgo_com/status/2124042629503435166 |
