@@ -2,12 +2,12 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-04T06:45:54+08:00　|　条目数：1461　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-04T07:44:44+08:00　|　条目数：1463　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-04 06:40 轮：2 条）
+## 本轮新增（2026-12-04 07:40 晨报轮：2 条）
 
-- 83 | TurboFieldfare：8GB Mac 本地跑 Gemma 4 26B，开源免费 | tantanyuli | https://x.com/tantanyuli/status/2128594372090613859
-- 70 | 随身翻译 Pro 兑换码 0 元解锁终身 Pro（原价 $39） | Lovislexus | https://x.com/Lovislexus/status/2128602678200512609
+- 78 | Google AI Pro 港区黑五：首 3 个月每月 HK$40（原价 HK$158），年缴首年 HK$1,188 | newmobilelife | https://www.newmobilelife.com/2026/11/28/google-ai-black-friday-new-users/
+- 62 | Nodaroo免费Docker机上线：伪root、阿姆斯特丹、NAT访问（2核/3.8G/50G） | NodeSeek官方频道 | https://t.me/nodeseekc/1055154
 
 ## 全部条目（按分数从高到低）
 
@@ -603,6 +603,7 @@
 | 78 | 星展银联钻石扣账卡：内地消费 10% 回赠，丰盛理财专享（至 12-31） | Lniosytest | https://x.com/Lniosytest/status/2128019594334159261 |
 | 78 | Uklon Connect eSIM：首趟送10GB、每趟再加3GB，25格里夫纳/28天（仅限乌克兰境内） | Javary324 | https://x.com/Javary324/status/2128053432921813480 |
 | 78 | Gemini Tasks免费扩至190个国家和地区（18+、个人账号，欧洲/英国/瑞士/尼日利亚除外） | Lniosytest | https://x.com/Lniosytest/status/2128533218718884068 |
+| 78 | Google AI Pro 港区黑五：首 3 个月每月 HK$40（原价 HK$158），年缴首年 HK$1,188 | newmobilelife | https://www.newmobilelife.com/2026/11/28/google-ai-black-friday-new-users/ |
 | 77 | 腾讯 LightVela 新用户首月免费：4500 AI 积分 | yedabinbinah | https://x.com/yedabinbinah/status/2119462302240121289 |
 | 77 | 开源 Toonflow：两小时做一部 AI 短剧的工具 | tantanyuli | https://x.com/tantanyuli/status/2119493906794529019 |
 | 77 | 华为云小红书活动 200 元券有货了：6 个月国内/7 个月新加坡服务器 | yedabinbinah | https://x.com/yedabinbinah/status/2119575005327679850 |
@@ -1432,6 +1433,7 @@
 | 62 | Muse Agent Operations Kit：Markdown 运维治理套件，让 Muse 自我优化（开源） | 0xjackkk | https://x.com/0xjackkk/status/2128488583728443680 |
 | 62 | MatrixMedia 开源多平台视频分发工具：8 平台自动发布，支持 CLI/MCP | tantanyuli | https://x.com/tantanyuli/status/2128487920759976428 |
 | 62 | 墨观 Inkstone：526 种中国传统色开源配色主题（VS Code/Zed/Ghostty 等） | tantanyuli | https://x.com/tantanyuli/status/2128548822468943995 |
+| 62 | Nodaroo免费Docker机上线：伪root、阿姆斯特丹、NAT访问（2核/3.8G/50G） | NodeSeek官方频道 | https://t.me/nodeseekc/1055154 |
 | 61 | 免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录） | OnlyJettTian | https://x.com/OnlyJettTian/status/2122977708162375817 |
 | 61 | ChatGPT Plus 菲区：App Store 内购 ₱999/月（约 $15.7），官网网页版 $20/月 | Lovislexus | https://x.com/Lovislexus/status/2123604744799432805 |
 | 61 | DotDotNetworks 美西三网精品网 $15.9/月 | fwqgo_com | https://x.com/fwqgo_com/status/2124042629503435166 |
