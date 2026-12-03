@@ -2,14 +2,14 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-04T00:51:25+08:00　|　条目数：1453　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-04T02:46:31+08:00　|　条目数：1457　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-04 00:40 轮：4 条）
+## 本轮新增（2026-12-04 02:40 轮）
 
-- 68 | Forma：1.7MB Rust 3D 建模引擎，专为 AI Agent 设计（开源） | lovethelife2333 | https://x.com/lovethelife2333/status/2128479499327041946
-- 68 | Sure 开源个人记账理财应用：现金流/净资产汇总面板（18.9k Star） | tantanyuli | https://x.com/tantanyuli/status/2128503271937691987
-- 62 | Muse Agent Operations Kit：Markdown 运维治理套件，让 Muse 自我优化（开源） | 0xjackkk | https://x.com/0xjackkk/status/2128488583728443680
-- 62 | MatrixMedia 开源多平台视频分发工具：8 平台自动发布，支持 CLI/MCP | tantanyuli | https://x.com/tantanyuli/status/2128487920759976428
+- 78分 | Gemini Tasks免费扩至190个国家和地区（18+、个人账号，欧洲/英国/瑞士/尼日利亚除外） | Lniosytest | https://x.com/Lniosytest/status/2128533218718884068
+- 70分 | $2.89/月开 Google AI Ultra：MuMu模拟器+脚本改订阅组合（多人实测，随时可能被收回） | Lovislexus | https://x.com/Lovislexus/status/2128535006972928489
+- 65分 | 亚马逊开源1.1T大模型Ergo权重：1M上下文，Bedrock $1/百万tokens | KOF97AI | https://x.com/KOF97AI/status/2128529962894504229
+- 65分 | Ai2开源4B深度研究智能体DR Tulu 2（Apache-2.0，HF可下载） | KOF97AI | https://x.com/KOF97AI/status/2128513982827053533
 
 ## 全部条目（按分数从高到低）
 
@@ -603,6 +603,7 @@
 | 78 | 腾讯 Hy3D 3.6 上线：网页每天免费生成 5 次，API 新用户送 100 积分 | KOF97AI | https://x.com/KOF97AI/status/2127633668034428932 |
 | 78 | 星展银联钻石扣账卡：内地消费 10% 回赠，丰盛理财专享（至 12-31） | Lniosytest | https://x.com/Lniosytest/status/2128019594334159261 |
 | 78 | Uklon Connect eSIM：首趟送10GB、每趟再加3GB，25格里夫纳/28天（仅限乌克兰境内） | Javary324 | https://x.com/Javary324/status/2128053432921813480 |
+| 78 | Gemini Tasks免费扩至190个国家和地区（18+、个人账号，欧洲/英国/瑞士/尼日利亚除外） | Lniosytest | https://x.com/Lniosytest/status/2128533218718884068 |
 | 77 | 腾讯 LightVela 新用户首月免费：4500 AI 积分 | yedabinbinah | https://x.com/yedabinbinah/status/2119462302240121289 |
 | 77 | 开源 Toonflow：两小时做一部 AI 短剧的工具 | tantanyuli | https://x.com/tantanyuli/status/2119493906794529019 |
 | 77 | 华为云小红书活动 200 元券有货了：6 个月国内/7 个月新加坡服务器 | yedabinbinah | https://x.com/yedabinbinah/status/2119575005327679850 |
@@ -1070,6 +1071,7 @@
 | 70 | Claude How To：完全免费的Claude Code体系化课程，GitHub约4.7万星、含中文版 | tantanyuli | https://x.com/tantanyuli/status/2127951636949762553 |
 | 70 | DeepTutor：港大团队开源AI家教，把PDF教材变成互动课程（6.5万星，Apache-2.0） | tantanyuli | https://x.com/tantanyuli/status/2128059096381186287 |
 | 70 | VPS补货雷达：30家300款免费监控，补货TG频道+机器人提醒 | NodeSeek官方频道 | https://t.me/nodeseekc/1051337 |
+| 70 | $2.89/月开 Google AI Ultra：MuMu模拟器+脚本改订阅组合（多人实测，随时可能被收回） | Lovislexus | https://x.com/Lovislexus/status/2128535006972928489 |
 | 69 | Termini iOS 终端软件永久 Pro 限免：美区与国区 App Store 均为 0 元 | 白嫖福利推送 | https://t.me/baipiaofl/64394 |
 | 69 | RakSmart 硅谷裸金属云：E5/32G/1TB 月付 $69.90（续费同价），精品 CN2 10T 流量 | fwqgo_com | https://x.com/fwqgo_com/status/2120842372313682373 |
 | 69 | DotDot Networks 6 核 EPYC VPS：6C/4G/40G NVMe 月付 $15.90，三网 CN2 GIA 回国 | fwqgo_com | https://x.com/fwqgo_com/status/2120815643893338237 |
@@ -1320,6 +1322,8 @@
 | 65 | 女娲.skill：14 位大佬思维蒸馏合集（3.9万星，免费开源） | OnlyJettTian | https://x.com/OnlyJettTian/status/2128393296732971132 |
 | 65 | Snow Shot：免费开源截图工具（Win/Mac，8101星，长截图/贴图/离线OCR） | Ylj158852 | https://x.com/Ylj158852/status/2128411868201156761 |
 | 65 | 兴业寰宇人生依旧是跨境汇款神卡——2026年12月免费汇款iFAST实测 | NodeSeek官方频道 | https://t.me/nodeseekc/1054028 |
+| 65 | 亚马逊开源1.1T大模型Ergo权重：1M上下文，Bedrock $1/百万tokens | KOF97AI | https://x.com/KOF97AI/status/2128529962894504229 |
+| 65 | Ai2开源4B深度研究智能体DR Tulu 2（Apache-2.0，HF可下载） | KOF97AI | https://x.com/KOF97AI/status/2128513982827053533 |
 | 64 | DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90 | fwqgo_com | https://x.com/fwqgo_com/status/2120313054583988549 |
 | 64 | 华为云免费小鸡：每天签到做任务攒积分换代金券续费（基本无限续费） | 白嫖福利推送 | https://t.me/baipiaofl/64679 |
 | 64 | Altare 免费云：Minecraft/应用托管 4GB 内存免费（帖子说的 6G 内存+10G 硬盘不属实） | 白嫖福利推送 | https://t.me/baipiaofl/65436 |
