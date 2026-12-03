@@ -2,11 +2,19 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-03T07:43:53+08:00　|　条目数：1391　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-03T08:46:58+08:00　|　条目数：1400　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-03 07:40 轮）
+## 本轮新增（2026-12-03 08:40 轮）
 
-- 82分 | Fish Audio S3 Pro 免费一个月（s3-pro-free） | 白嫖福利推送 | https://t.me/baipiaofl/67310
+- 68分 | LocalAI：OpenAI兼容本地推理网关开源，50662星 | KOF97AI | https://x.com/KOF97AI/status/2128271879341588909
+- 68分 | MLX：苹果芯片机器学习框架开源，29355星 | KOF97AI | https://x.com/KOF97AI/status/2128268036042060012
+- 68分 | Claude Code Templates：34715星，近2000个Skills/Agents/MCP组件 | Lovislexus | https://x.com/Lovislexus/status/2128278044930715771
+- 68分 | Typst：Apache-2.0开源排版系统，57653星 | KOF97AI | https://x.com/KOF97AI/status/2128280029251723683
+- 68分 | AnythingLLM：MIT开源本地知识库聊天应用，68864星 | KOF97AI | https://x.com/KOF97AI/status/2128275833827848202
+- 65分 | Weir MCP：免申请开发者API，ChatGPT/Claude直搜X与Reddit，每月5000免费积分 | tantanyuli | https://x.com/tantanyuli/status/2128257653415772417
+- 65分 | kotaemon：Apache-2.0开源RAG文档对话工具，25951星 | KOF97AI | https://x.com/KOF97AI/status/2128263134205079684
+- 62分 | ALAVPS免费VPS内测：2核6G/120GB，免费120天 | Lovislexus | https://x.com/Lovislexus/status/2128270489634357737
+- 60分 | Infinite：开源AI短剧创作本地工作台 | tantanyuli | https://x.com/tantanyuli/status/2128273004471951542
 
 ## 全部条目（按分数从高到低）
 
@@ -1152,6 +1160,11 @@
 | 68 | Supabase：开源Postgres全栈开发平台（11.6万星） | KOF97AI | https://x.com/KOF97AI/status/2128126372422037532 |
 | 68 | Appwrite：开源后端云平台（5.9万星） | KOF97AI | https://x.com/KOF97AI/status/2128172026087280761 |
 | 68 | Rally GenLayer活动：两个500 USDC奖池，发帖争奖（至12-10） | Airdrop Finder | https://t.me/airdropfind/130216 |
+| 68 | LocalAI：OpenAI兼容本地推理网关开源，50662星 | KOF97AI | https://x.com/KOF97AI/status/2128271879341588909 |
+| 68 | MLX：苹果芯片机器学习框架开源，29355星 | KOF97AI | https://x.com/KOF97AI/status/2128268036042060012 |
+| 68 | Claude Code Templates：34715星，近2000个Skills/Agents/MCP组件 | Lovislexus | https://x.com/Lovislexus/status/2128278044930715771 |
+| 68 | Typst：Apache-2.0开源排版系统，57653星 | KOF97AI | https://x.com/KOF97AI/status/2128280029251723683 |
+| 68 | AnythingLLM：MIT开源本地知识库聊天应用，68864星 | KOF97AI | https://x.com/KOF97AI/status/2128275833827848202 |
 | 67 | Muse 注册门槛放宽？邮箱注册，部分用户免绑卡 | Lovislexus | https://x.com/Lovislexus/status/2119475670468415544 |
 | 67 | 京东PLUS 1积分+0.1元兑智谱AI会员周卡（5000积分，约2000万+tokens） | NodeSeek官方频道 | https://t.me/nodeseekc/999068 |
 | 67 | Plasma One 会员调整 11 月 11 日生效：免费 Core 11 月 16 日到期降级（返现口径待官方确认） | mjjwiki | https://x.com/mjjwiki/status/2120142277171667356 |
@@ -1277,6 +1290,8 @@
 | 65 | Qdrant：开源高性能向量数据库（3.6万星） | KOF97AI | https://x.com/KOF97AI/status/2128158223903629656 |
 | 65 | Nodaroo新开免费VPS：AMD 9950X 2C/4G/50G，IPv6免费（限量） | NodeSeek官方频道 | https://t.me/nodeseekc/1052389 |
 | 65 | WRIT FI测试网：免费做任务攒积分，潜在空投（GIWA Sepolia） | AirdropAlert-com | https://t.me/airdrop_alert_dot_com/3688 |
+| 65 | Weir MCP：免申请开发者API，ChatGPT/Claude直搜X与Reddit，每月5000免费积分 | tantanyuli | https://x.com/tantanyuli/status/2128257653415772417 |
+| 65 | kotaemon：Apache-2.0开源RAG文档对话工具，25951星 | KOF97AI | https://x.com/KOF97AI/status/2128263134205079684 |
 | 64 | DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90 | fwqgo_com | https://x.com/fwqgo_com/status/2120313054583988549 |
 | 64 | 华为云免费小鸡：每天签到做任务攒积分换代金券续费（基本无限续费） | 白嫖福利推送 | https://t.me/baipiaofl/64679 |
 | 64 | Altare 免费云：Minecraft/应用托管 4GB 内存免费（帖子说的 6G 内存+10G 硬盘不属实） | 白嫖福利推送 | https://t.me/baipiaofl/65436 |
@@ -1367,6 +1382,7 @@
 | 62 | AI编码做网站5个环节免费资源：VibePrompts/OpenDesigner等 | tantanyuli | https://x.com/tantanyuli/status/2128212103244947864 |
 | 62 | Qoder免费云电脑：4核/8G/30G Ubuntu开发环境（阿里版Muse） | NodeSeek官方频道 | https://t.me/nodeseekc/1052412 |
 | 62 | VPSLoot免费服务器导航：24个免费VPS/云服务/GPU福利汇总 | Lovislexus | https://x.com/Lovislexus/status/2128247849444098230 |
+| 62 | ALAVPS免费VPS内测：2核6G/120GB，免费120天 | Lovislexus | https://x.com/Lovislexus/status/2128270489634357737 |
 | 61 | 免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录） | OnlyJettTian | https://x.com/OnlyJettTian/status/2122977708162375817 |
 | 61 | ChatGPT Plus 菲区：App Store 内购 ₱999/月（约 $15.7），官网网页版 $20/月 | Lovislexus | https://x.com/Lovislexus/status/2123604744799432805 |
 | 61 | DotDotNetworks 美西三网精品网 $15.9/月 | fwqgo_com | https://x.com/fwqgo_com/status/2124042629503435166 |
@@ -1398,6 +1414,7 @@
 | 60 | Grok Bot免费用户云电脑7/24运行（8CPU/16G/128G） | BlockInsight214 | https://x.com/BlockInsight214/status/2127541906200842474 |
 | 60 | Muse Grok X搜索技能：开源，须Grok付费订阅（555星，MIT） | 0xjackkk | https://x.com/0xjackkk/status/2128109472023523656 |
 | 60 | Hxmy Domain iOS域名管理工具：免费送50个兑换码（原价$3.99） | 白嫖福利推送 | https://t.me/baipiaofl/67303 |
+| 60 | Infinite：开源AI短剧创作本地工作台 | tantanyuli | https://x.com/tantanyuli/status/2128273004471951542 |
 | 55 | 蚂蚁百灵 Ling-3.2-flash API 上线前两周免费：560B 多模态、1M 上下文（约 11 月 19–20 日截止） | Lovislexus | https://x.com/Lovislexus/status/2120776562320847046 |
 | 55 | Sixpence 积分活动：Robinhood Chain 上 10,000 USDG 奖池（11月23日结束） | Airdrop Cabin | https://t.me/AirdropCabinOfficial/2902 |
 | 55 | Daisy Desk Challenge：免费回测赢 5,000,000 $DAISY（一人独得），报名至 11-23 | Airdrop Finder | https://t.me/airdropfind/129657 |
