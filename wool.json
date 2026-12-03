@@ -1,5 +1,5 @@
 {
-  "count": 1449,
+  "count": 1453,
   "items": [
     {
       "id": 651,
@@ -12817,6 +12817,28 @@
       "notes": "68分。x_thread全文+GitHub API实测dickwu/apple-design-skill 5139星MIT，2026-12-03仍更新；把苹果123页官方设计规范（HIG）打包成Skill，SKILL.md齐全，Claude Code/Codex/Cursor全能接；跨平台UI/UX设计评审，支持Flutter/Tauri/Electron/React Native。"
     },
     {
+      "id": 1554,
+      "title": "Forma：1.7MB Rust 3D 建模引擎，专为 AI Agent 设计（开源）",
+      "url": "https://x.com/lovethelife2333/status/2128479499327041946",
+      "author": "lovethelife2333",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "GitHub 开源免费，3,774星；建模导出快约77倍、Token 省约71%，导出 STEP/STL/GLB",
+      "notes": "68分。GitHub wrong-nebula/forma 实测 3,774 星（开源不到一天破 3k）、2026-12-03 仍更新；纯 Rust 1.7MB headless 3D 建模引擎，支持布尔/倒角/扫掠/螺纹，导出 STEP/STL/GLB，自带 Skill 与 MCP，Codex/Claude Code 可接入；来源 @lovethelife2333。"
+    },
+    {
+      "id": 1557,
+      "title": "Sure 开源个人记账理财应用：现金流/净资产汇总面板（18.9k Star）",
+      "url": "https://x.com/tantanyuli/status/2128503271937691987",
+      "author": "tantanyuli",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "GitHub 开源免费，18,966星；Docker 自部署，数据在自己手里，含 AI 助手",
+      "notes": "68分。GitHub we-promise/sure 实测 18,966 星、2026-12-03 仍更新；原 Maybe Finance（近 100 万美元开发后开源）社区维护版；现金流、净资产、支出流向同一面板，支持 Docker 部署、AI 助手问账、Claude 读取账目接口；来源 @tantanyuli。"
+    },
+    {
       "id": 1,
       "title": "Muse 注册门槛放宽？邮箱注册，部分用户免绑卡",
       "url": "https://x.com/Lovislexus/status/2119475670468415544",
@@ -15479,6 +15501,28 @@
       "notes": "62分。x_thread全文+musepay.io官网及官方博客证实：MuseWallet真实产品，港卡Global Subscription Card开卡费35 USDT（含25 USDT预存）、最低充值25 USDT、交易费1%；邮箱+身份证注册，无需地址证明/护照/境外手机号，支持虚拟卡与Apple Pay/Google Pay；注意：官方博客明确港卡不支持ChatGPT及OpenAI服务，帖子称新加坡卡支持ChatGPT/Claude/Midjourney未在官方页证实；开卡付费、非免费。"
     },
     {
+      "id": 1555,
+      "title": "Muse Agent Operations Kit：Markdown 运维治理套件，让 Muse 自我优化（开源）",
+      "url": "https://x.com/0xjackkk/status/2128488583728443680",
+      "author": "0xjackkk",
+      "category": "软件工具",
+      "score": 62,
+      "expiry_date": null,
+      "value": "GitHub 开源免费，122星；Markdown 指示书 + 缺陷审计技能，Muse 自举部署",
+      "notes": "62分。GitHub Chisiki1/muse-agent-operations-kit 实测 122 星、2026-12-03 仍更新；纯 Markdown 指示书，含自我优化循环、机制效果评估/合并/退役、记忆空间审计、防提示词注入等 14 章运维治理，附通用缺陷审计技能；来源 @0xjackkk。"
+    },
+    {
+      "id": 1556,
+      "title": "MatrixMedia 开源多平台视频分发工具：8 平台自动发布，支持 CLI/MCP",
+      "url": "https://x.com/tantanyuli/status/2128487920759976428",
+      "author": "tantanyuli",
+      "category": "软件工具",
+      "score": 62,
+      "expiry_date": null,
+      "value": "GitHub 开源免费，1,901星；抖音/快手/B站/小红书等8平台一键发布",
+      "notes": "62分。GitHub hanliang97/MatrixMedia 实测 1,901 星、2026-12-03 仍更新；打通抖音、快手、百家号、B 站、头条、视频号、小红书、番茄视频 8 平台自动发布，支持命令行与 MCP（Claude Code/Codex/Cursor 可调用）；来源 @tantanyuli。"
+    },
+    {
       "id": 435,
       "title": "免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录）",
       "url": "https://x.com/OnlyJettTian/status/2122977708162375817",
@@ -15944,5 +15988,5 @@
   "scoring": "满分100（来源30/可验证25/价值20/时效15/风险10），60+进册，85+值得马上看",
   "source": "收集册空间 x-yang-mao-tie-zi-shou-ji（listposts 全量）",
   "sync": "本侧每小时单向同步到 stdymt/x-wool-relay，只读镜像",
-  "updated_at": "2026-12-03T23:01:14+08:00"
+  "updated_at": "2026-12-04T00:51:25+08:00"
 }
