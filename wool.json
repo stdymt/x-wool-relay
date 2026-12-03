@@ -1,5 +1,5 @@
 {
-  "count": 1461,
+  "count": 1463,
   "items": [
     {
       "id": 651,
@@ -6490,6 +6490,17 @@
       "expiry_date": null,
       "value": "Gemini任务功能免费扩至190国；15个并行任务、10个日程每天1次；中国大陆因应用未上架实际用不了",
       "notes": "78分。官方12-02宣布：Gemini Tasks免费扩至190个国家和地区（原11-17仅美/日/韩/加/澳/印6国）；18岁以上、个人账号、须开历史记录；欧洲经济区/英国/瑞士/尼日利亚除外；免费档最多15个并行任务、10个日程每天最多1次；中国大陆因Gemini应用未上架实际用不了。扩在册id482/id696的6国版。来源 @Lniosytest，官方帮助页措辞经多家报道证实。"
+    },
+    {
+      "id": 1567,
+      "title": "Google AI Pro 港区黑五：首 3 个月每月 HK$40（原价 HK$158），年缴首年 HK$1,188",
+      "url": "https://www.newmobilelife.com/2026/11/28/google-ai-black-friday-new-users/",
+      "author": "newmobilelife",
+      "category": "免费额度",
+      "score": 78,
+      "expiry_date": null,
+      "value": "港区 Pro 首3个月 HK$40/月，省 HK$354；需香港账号港币支付；截止日未公布",
+      "notes": "78分。newmobilelife 2026-11-28 报道、引 Google AI 订阅页证实：Google 黑五把年缴折扣开放给从未订阅的新用户。香港 Pro 月缴首 3 个月每月 HK$40（原价 HK$158），其后每月 HK$158；年缴首年 HK$1,188（原价 HK$1,588，平均每月 HK$99）；Plus 月缴首 3 个月每月 HK$10（原价 HK$38），年缴首年 HK$288（原价 HK$388）。折扣只限首年，期满按原价续订；新用户优惠按账号派发、实际价格以登录后页面为准。需香港账号/港币支付，内地账号用不了；文章未写明确截止日，黑五档随时可能收口。跟进 00:40 轮预告的“Pro 特惠 100 元 3 个月”（HK$40×3≈¥110）。"
     },
     {
       "id": 2,
@@ -15611,6 +15622,17 @@
       "notes": "62分。GitHub Konata9/inkstone，MIT，6 个版本（玄墨/沧海深色、宣纸/青瓷浅色+两个柔光版），526 种中国传统色；同一份色彩规范可导出 VS Code、Zed、Ghostty、WezTerm、OpenCode 等配置，VS Code 扩展商店/Open VSX 可装；reporank 快照 291 星（2026-11-29）。来源 @tantanyuli。"
     },
     {
+      "id": 1566,
+      "title": "Nodaroo免费Docker机上线：伪root、阿姆斯特丹、NAT访问（2核/3.8G/50G）",
+      "url": "https://t.me/nodeseekc/1055154",
+      "author": "NodeSeek官方频道",
+      "category": "免费额度",
+      "score": 62,
+      "expiry_date": null,
+      "value": "免费Docker机，伪root；仅阿姆斯特丹、NAT IPv4、无独立IP、装不上Tailscale",
+      "notes": "62分。NodeSeek原帖全文证实：Nodaroo免费VPS之后新上伪root Docker机，仅荷兰阿姆斯特丹可选，开机不带IPv4/IPv6、走NAT IPv4访问，需代理要加Extra Port；实测安不上Tailscale；配置2核EPYC-Genoa/3.8G内存/50G盘，硬件跑分89087；直连注册free.nodaroo.com（帖内另有aff链接）；聊天送积分尚未恢复。与在册id1488（Nodaroo免费VPS）不同：本条是新上的Docker机形态。来源 NodeSeek官方频道/白嫖福利推送同帖转发。"
+    },
+    {
       "id": 435,
       "title": "免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录）",
       "url": "https://x.com/OnlyJettTian/status/2122977708162375817",
@@ -16076,5 +16098,5 @@
   "scoring": "满分100（来源30/可验证25/价值20/时效15/风险10），60+进册，85+值得马上看",
   "source": "收集册空间 x-yang-mao-tie-zi-shou-ji（listposts 全量）",
   "sync": "本侧每小时单向同步到 stdymt/x-wool-relay，只读镜像",
-  "updated_at": "2026-12-04T06:45:54+08:00"
+  "updated_at": "2026-12-04T07:44:44+08:00"
 }
