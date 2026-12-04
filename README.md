@@ -2,13 +2,13 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-05T00:52:49+08:00　|　条目数：1517　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-05T02:52:00+08:00　|　条目数：1520　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-05 00:40 轮）
+## 本轮新增（2026-12-05 02:40 轮）
 
-- 75分 | Devin创业公司申请送$15,000编程额度（不过期，后续充值最高再补$50,000） | Lovislexus | https://x.com/Lovislexus/status/2128873349778690219
-- 62分 | 复星证券开户：12/4-20开户+净入金1万港币，官方加送188港币现金券（港美股终身0佣） | SecJack96 | https://x.com/SecJack96/status/2128685723746459762
-- 60分 | TRAE Kuka-T模型限时免费到12月17日 | yedabinbinah | https://x.com/yedabinbinah/status/2128800969765122382
+- 72分 | 12月4日晚间羊毛速报｜12项免费福利：阶跃星辰科研助力、Evalship、Pitch、eSIM、云电脑 | lovethelife2333 | https://x.com/lovethelife2333/status/2128899061319111017
+- 62分 | Moss Private Beta早鸟：最高1万+USDT与OG Pass NFT抽奖（免费参与，12-20截止） | Airdrop Finder | https://t.me/airdropfind/130282
+- 62分 | 虚拟3D头像打印机开源直播程序：抖音直播间评论/点赞/送礼触发打印（MIT，337星） | lovethelife2333 | https://x.com/lovethelife2333/status/2128904561591234727
 
 ## 全部条目（按分数从高到低）
 
@@ -996,6 +996,7 @@
 | 72 | Bright Data MCP：每月免费5000次请求，免绑卡（Agent联网抓取） | BlockInsight214 | https://x.com/BlockInsight214/status/2127982046127731093 |
 | 72 | 免 Key 的公开 X 搜索 API：radar.hashneuron.space，可直接调 | BlockInsight214 | https://x.com/BlockInsight214/status/2128023499994431981 |
 | 72 | Obsidian官方Agent Skills：7个技能，Claude/ChatGPT/Cursor通用（MIT，5.4万星） | Ylj158852 | https://x.com/Ylj158852/status/2128695110842130653 |
+| 72 | 12月4日晚间羊毛速报｜12项免费福利：阶跃星辰科研助力、Evalship、Pitch、eSIM、云电脑 | lovethelife2333 | https://x.com/lovethelife2333/status/2128899061319111017 |
 | 71 | 搬瓦工大阪 Equinix Ultra：$49.99/月，2核2G/40G SSD/500G流量（延迟与流媒体说法未证实） | fwqgo_com | https://x.com/fwqgo_com/status/2123634943838564863 |
 | 71 | buzzchain测试网：质押领验证者NFT分$BUZZ（发帖无奖励，BGE待定） | duola_eth | https://x.com/duola_eth/status/2123685840467702247 |
 | 71 | AWS Quick 免费档+30天Plus试用 | fwqgo_com | https://x.com/fwqgo_com/status/2124179865880641740 |
@@ -1482,6 +1483,8 @@
 | 62 | Clipy：开源AI录屏工具，录屏转文字+截图交给Claude/Codex分析（Apache-2.0） | Ylj158852 | https://x.com/Ylj158852/status/2128814076390175003 |
 | 62 | Sakutto开源本地翻译扩展 | tantanyuli | https://x.com/tantanyuli/status/2128855090463203345 |
 | 62 | 复星证券开户：12/4-20开户+净入金1万港币，官方加送188港币现金券（港美股终身0佣） | SecJack96 | https://x.com/SecJack96/status/2128685723746459762 |
+| 62 | 虚拟3D头像打印机开源直播程序：抖音直播间评论/点赞/送礼触发打印（MIT，337星） | lovethelife2333 | https://x.com/lovethelife2333/status/2128904561591234727 |
+| 62 | Moss Private Beta早鸟：最高1万+USDT与OG Pass NFT抽奖（免费参与，12-20截止） | Airdrop Finder | https://t.me/airdropfind/130282 |
 | 61 | 免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录） | OnlyJettTian | https://x.com/OnlyJettTian/status/2122977708162375817 |
 | 61 | ChatGPT Plus 菲区：App Store 内购 ₱999/月（约 $15.7），官网网页版 $20/月 | Lovislexus | https://x.com/Lovislexus/status/2123604744799432805 |
 | 61 | DotDotNetworks 美西三网精品网 $15.9/月 | fwqgo_com | https://x.com/fwqgo_com/status/2124042629503435166 |
