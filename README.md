@@ -2,17 +2,11 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-04T21:24:32+08:00　|　条目数：1511　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-04T22:06:53+08:00　|　条目数：1512　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-04 20:40 轮）
+## 本轮新增（2026-12-04 21:40 轮）
 
-- 84分 | 杜高斯贝瑞士持牌银行MCA：14岁可开，中国大陆居民可申请，免费开户（约40欧元初始存款） | Lniosytest | https://x.com/Lniosytest/status/2128807260751282223
-- 77分 | Google Gemini 4 Live与Live Translate开发者API免费档：输入输出均$0（TPM 6.5万/2万） | KOF97AI | https://x.com/KOF97AI/status/2128826523906191701
-- 74分 | 12.4羊毛速报15条：扣子每日120积分、Colab免费Antigravity CLI、Mio送$50、eSIM 6.6港币、iOS限免码 | lovethelife2333 | https://x.com/lovethelife2333/status/2128811050699026525
-- 68分 | Arcane：开源Docker可视化管理，浏览器管容器/Compose（BSD-3-Clause，约1万星） | Ylj158852 | https://x.com/Ylj158852/status/2128806536952586622
-- 65分 | Ai2开源Molmo 3视觉语言模型：4B/8B，3D空间感知，Apache-2.0 | KOF97AI | https://x.com/KOF97AI/status/2128801110102012376
-- 65分 | Jane Street开源socratic-tutor：把大模型变成苏格拉底式私人导师（MIT，约9700星） | tantanyuli | https://x.com/tantanyuli/status/2128809036963262536
-- 62分 | Clipy：开源AI录屏工具，录屏转文字+截图交给Claude/Codex分析（Apache-2.0） | Ylj158852 | https://x.com/Ylj158852/status/2128814076390175003
+- 68分 | 免费eSIM羊毛汇总：Jetpac/Eskimo/Nomad仍可领，新增Roamless/Red Bull Mobile/Kolet/GigSky×Visa/FlexiRoam×MC（Firsty中国区免费档12-04起暂停） | 白嫖福利推送 | https://t.me/baipiaofl/67534
 
 ## 全部条目（按分数从高到低）
 
@@ -1208,6 +1202,7 @@
 | 68 | Beszel：轻量开源服务器监控，CPU/内存/Docker/告警全有（约2.8万星） | Ylj158852 | https://x.com/Ylj158852/status/2128768285063974968 |
 | 68 | ArchiveBox：自托管私人互联网档案馆，网页存HTML/PDF/视频（约2.9万星） | Ylj158852 | https://x.com/Ylj158852/status/2128776343433441411 |
 | 68 | Arcane：开源Docker可视化管理，浏览器管容器/Compose（BSD-3-Clause，约1万星） | Ylj158852 | https://x.com/Ylj158852/status/2128806536952586622 |
+| 68 | 免费eSIM羊毛汇总：Jetpac/Eskimo/Nomad仍可领，新增Roamless/Red Bull Mobile/Kolet/GigSky×Visa/FlexiRoam×MC（Firsty中国区免费档12-04起暂停） | 白嫖福利推送 | https://t.me/baipiaofl/67534 |
 | 67 | Muse 注册门槛放宽？邮箱注册，部分用户免绑卡 | Lovislexus | https://x.com/Lovislexus/status/2119475670468415544 |
 | 67 | 京东PLUS 1积分+0.1元兑智谱AI会员周卡（5000积分，约2000万+tokens） | NodeSeek官方频道 | https://t.me/nodeseekc/999068 |
 | 67 | Plasma One 会员调整 11 月 11 日生效：免费 Core 11 月 16 日到期降级（返现口径待官方确认） | mjjwiki | https://x.com/mjjwiki/status/2120142277171667356 |
