@@ -2,12 +2,13 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-04T22:52:12+08:00　|　条目数：1514　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-05T00:52:49+08:00　|　条目数：1517　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-04 22:40 轮）
+## 本轮新增（2026-12-05 00:40 轮）
 
-- 65分 | anidoodle开源代码视频制作Skill | tantanyuli | https://x.com/tantanyuli/status/2128839739209871664
-- 62分 | Sakutto开源本地翻译扩展 | tantanyuli | https://x.com/tantanyuli/status/2128855090463203345
+- 75分 | Devin创业公司申请送$15,000编程额度（不过期，后续充值最高再补$50,000） | Lovislexus | https://x.com/Lovislexus/status/2128873349778690219
+- 62分 | 复星证券开户：12/4-20开户+净入金1万港币，官方加送188港币现金券（港美股终身0佣） | SecJack96 | https://x.com/SecJack96/status/2128685723746459762
+- 60分 | TRAE Kuka-T模型限时免费到12月17日 | yedabinbinah | https://x.com/yedabinbinah/status/2128800969765122382
 
 ## 全部条目（按分数从高到低）
 
@@ -815,6 +816,7 @@
 | 75 | ExtraOrbital免费档免绑卡（一键配数据库/存储/模型网关） | KOF97AI | https://x.com/KOF97AI/status/2127564763354005836 |
 | 75 | 招行万事达人民币IC借记卡：0年费0货币转换费，境外消费返0.5% | OnlyJettTian | https://x.com/OnlyJettTian/status/2127603593553363244 |
 | 75 | 600元起步自建出海物理专机：二手 Pixel 7 + 内置免费 Google VPN | KOF97AI | https://x.com/KOF97AI/status/2127808199323681101 |
+| 75 | Devin创业公司申请送$15,000编程额度（不过期，后续充值最高再补$50,000） | Lovislexus | https://x.com/Lovislexus/status/2128873349778690219 |
 | 74 | 10个免费工具凑一套AI工作室 | Lovislexus | https://x.com/Lovislexus/status/2119610928572350576 |
 | 74 | RackNerd 年付 $21.99：1核1G/20G SSD/每月3TB 流量 KVM（续费同价） | Lovislexus | https://x.com/Lovislexus/status/2120371448170881199 |
 | 74 | VPS.Taxi 新加坡 ISP VPS：1核1G/4TB 年付$40（续费同价） | fwqgo_com | https://x.com/fwqgo_com/status/2120709533999968354 |
@@ -1479,6 +1481,7 @@
 | 62 | Claude 101：24篇免费Claude教程合集，从入门到进阶（claude101.com） | Lovislexus | https://x.com/Lovislexus/status/2128783878173151689 |
 | 62 | Clipy：开源AI录屏工具，录屏转文字+截图交给Claude/Codex分析（Apache-2.0） | Ylj158852 | https://x.com/Ylj158852/status/2128814076390175003 |
 | 62 | Sakutto开源本地翻译扩展 | tantanyuli | https://x.com/tantanyuli/status/2128855090463203345 |
+| 62 | 复星证券开户：12/4-20开户+净入金1万港币，官方加送188港币现金券（港美股终身0佣） | SecJack96 | https://x.com/SecJack96/status/2128685723746459762 |
 | 61 | 免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录） | OnlyJettTian | https://x.com/OnlyJettTian/status/2122977708162375817 |
 | 61 | ChatGPT Plus 菲区：App Store 内购 ₱999/月（约 $15.7），官网网页版 $20/月 | Lovislexus | https://x.com/Lovislexus/status/2123604744799432805 |
 | 61 | DotDotNetworks 美西三网精品网 $15.9/月 | fwqgo_com | https://x.com/fwqgo_com/status/2124042629503435166 |
@@ -1522,6 +1525,7 @@
 | 60 | 分享一个目前免费的中转站，现在只有国模 | NodeSeek官方频道 | https://t.me/nodeseekc/1055823 |
 | 60 | OmniPush v2.0.2 开源：自托管全渠道推送与多密码 SMTP 中继，给 Claude Code 加手机防删库锁 | 白嫖福利推送 | https://t.me/baipiaofl/67509 |
 | 60 | Salesforce开源端到端语音大模型SOV-Omni-1-Mini：语音直出工具调用（Apache-2.0） | KOF97AI | https://x.com/KOF97AI/status/2128792128574926977 |
+| 60 | TRAE Kuka-T模型限时免费到12月17日 | yedabinbinah | https://x.com/yedabinbinah/status/2128800969765122382 |
 | 55 | 蚂蚁百灵 Ling-3.2-flash API 上线前两周免费：560B 多模态、1M 上下文（约 11 月 19–20 日截止） | Lovislexus | https://x.com/Lovislexus/status/2120776562320847046 |
 | 55 | Sixpence 积分活动：Robinhood Chain 上 10,000 USDG 奖池（11月23日结束） | Airdrop Cabin | https://t.me/AirdropCabinOfficial/2902 |
 | 55 | Daisy Desk Challenge：免费回测赢 5,000,000 $DAISY（一人独得），报名至 11-23 | Airdrop Finder | https://t.me/airdropfind/129657 |
