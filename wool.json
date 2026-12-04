@@ -1,5 +1,5 @@
 {
-  "count": 1469,
+  "count": 1471,
   "items": [
     {
       "id": 651,
@@ -14500,6 +14500,28 @@
       "notes": "65分。百度2026-12-01发布开源多模态模型ERNIE Unlimited SVG：MIT许可，把图像重绘为分层、结构化、可编辑的SVG代码；基于DeepSeek-OCR架构，2048x2048图像压成1024视觉token，MoE每次推理仅激活约0.5B参数；GitHub baidu/Unlimited-SVG，帖内快照2341星、181 fork（GitHub API本轮限流未独立复核），HF模型卡baidu/Unlimited-SVG约3.34B参数证实。注意：官方写明需x86-64 Linux、uv、支持BF16的GPU，并非轻薄本/Mac可满血本地跑；复杂图像生成完整SVG可能超10000 tokens；官方项目主页有在线展示与HF ZeroGPU演示。来源 @KOF97AI。"
     },
     {
+      "id": 1575,
+      "title": "小豆免费10T容量：容器存储可openlist挂载",
+      "url": "https://t.me/baipiaofl/67466",
+      "author": "白嫖福利推送",
+      "category": "免费额度",
+      "score": 65,
+      "expiry_date": null,
+      "value": "免费10TB容器存储，可openlist挂载；30分钟闲置自动关容器，需邀请码",
+      "notes": "65分：NodeSeek原帖全文证实（2026-12-04）：小豆分配容器，内含10T存储目录，可用openlist挂载；30分钟不用自动关闭容器，需保活研究；邀请制，需邀请码。来源20/可验证20/价值15/时效5/风险5。与在册id926（豆包工作额度）不同benefit。"
+    },
+    {
+      "id": 1576,
+      "title": "Tide英国商业账户：90天内消费满£500返现£100",
+      "url": "https://t.me/baipiaofl/67460",
+      "author": "白嫖福利推送",
+      "category": "金融卡券",
+      "score": 65,
+      "expiry_date": null,
+      "value": "90天内消费满£500返现£100（约¥900）；英国商业账户，需英国地址证明+护照KYC",
+      "notes": "65分：NodeSeek原帖全文证实（2026-12-04）：注册链接/邀请码NW4GRB，90天内消费满500英镑返现100英镑（约5天到账）；需英国区商店下载App、英国地址证明、英国IP、护照KYC，选Sole trader免费计划开户。来源20/可验证20/价值15/时效5/风险5。注意：需英国地址证明，门槛高；商业账户涉税务登记含义。"
+    },
+    {
       "id": 123,
       "title": "DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90",
       "url": "https://x.com/fwqgo_com/status/2120313054583988549",
@@ -16164,5 +16186,5 @@
   "scoring": "满分100（来源30/可验证25/价值20/时效15/风险10），60+进册，85+值得马上看",
   "source": "收集册空间 x-yang-mao-tie-zi-shou-ji（listposts 全量）",
   "sync": "本侧每小时单向同步到 stdymt/x-wool-relay，只读镜像",
-  "updated_at": "2026-12-04T10:52:51+08:00"
+  "updated_at": "2026-12-04T11:46:50+08:00"
 }
