@@ -2,17 +2,13 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-04T12:52:14+08:00　|　条目数：1478　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-04T13:52:47+08:00　|　条目数：1481　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
 ## 本轮新增（2026-12-04 12:40 轮：7 条）
 
-- 72 | Obsidian官方Agent Skills：7个技能，Claude/ChatGPT/Cursor通用（MIT，5.4万星） | Ylj158852 | https://x.com/Ylj158852/status/2128695110842130653
-- 68 | Qwen4-35B-A3B开源：Apache-2.0，百万上下文，本地可跑 | Mileson07 | https://x.com/Mileson07/status/2128693084443885663
-- 65 | 抖音官方CLI上线：AI Agent可操作抖音账号，免爬虫 | Mileson07 | https://x.com/Mileson07/status/2128691122788778287
-- 65 | open-net-worth：开源AI理财助手，自部署管预算投资（AGPL，约834星） | Ylj158852 | https://x.com/Ylj158852/status/2128685730725810673
-- 62 | 苹果开源实时视频模型FastFrames：36ms/帧，浏览器可免费用 | BlockInsight214 | https://x.com/BlockInsight214/status/2128692770139508918
-- 62 | creator-generalist：开源3D角色Skill，250条Blender配方（MIT，约400星） | tantanyuli | https://x.com/tantanyuli/status/2128686228195381339
-- 60 | 白熊智算融合模型限时免费：12-03至12-31，无限调用不限速 | 白嫖福利推送 | https://t.me/baipiaofl/67470
+- 60 | 【自制工具】余值：算小鸡还值多少钱 + 动态交易卡片 | 白嫖福利推送 | https://t.me/baipiaofl/67475
+- 60 | 大马 YouTrip 开卡攻略 | NodeSeek官方频道 | https://t.me/nodeseekc/1055739
+- 60 | 分享一个目前免费的中转站，现在只有国模 | NodeSeek官方频道 | https://t.me/nodeseekc/1055823
 
 ## 全部条目（按分数从高到低）
 
@@ -1491,6 +1487,9 @@
 | 60 | BlueServers 免费服务器一年：学校/非营利/开源项目可申请（1核1G起，可续） | 404jsh | https://x.com/404jsh/status/2128408803846869229 |
 | 60 | muse4ai：Muse 视频续到约 60 秒的本地桥接（889星，MIT，仅 Windows） | OnlyJettTian | https://x.com/OnlyJettTian/status/2128430794159136801 |
 | 60 | 白熊智算融合模型限时免费：12-03至12-31，无限调用不限速 | 白嫖福利推送 | https://t.me/baipiaofl/67470 |
+| 60 | 大马 YouTrip 开卡攻略 | NodeSeek官方频道 | https://t.me/nodeseekc/1055739 |
+| 60 | 【自制工具】余值：算小鸡还值多少钱 + 动态交易卡片 | 白嫖福利推送 | https://t.me/baipiaofl/67475 |
+| 60 | 分享一个目前免费的中转站，现在只有国模 | NodeSeek官方频道 | https://t.me/nodeseekc/1055823 |
 | 55 | 蚂蚁百灵 Ling-3.2-flash API 上线前两周免费：560B 多模态、1M 上下文（约 11 月 19–20 日截止） | Lovislexus | https://x.com/Lovislexus/status/2120776562320847046 |
 | 55 | Sixpence 积分活动：Robinhood Chain 上 10,000 USDG 奖池（11月23日结束） | Airdrop Cabin | https://t.me/AirdropCabinOfficial/2902 |
 | 55 | Daisy Desk Challenge：免费回测赢 5,000,000 $DAISY（一人独得），报名至 11-23 | Airdrop Finder | https://t.me/airdropfind/129657 |
