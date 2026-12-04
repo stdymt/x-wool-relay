@@ -2,11 +2,32 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-04T17:44:13+08:00　|　条目数：1493　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-04T18:51:03+08:00　|　条目数：1504　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-04 17:40 轮）
+## 本轮新增（2026-12-04 18:40 轮）
 
-- 60分 | OmniPush v2.0.2 开源：自托管全渠道推送与多密码 SMTP 中继，给 Claude Code 加手机防删库锁 | 白嫖福利推送 | https://t.me/baipiaofl/67509
+- 82分 | Anthropic 官方：开源开发者免费领 6 个月 Claude Ultra（价值 $1200） | Lovislexus | https://x.com/Lovislexus/status/2128775062501351797
+
+- 68分 | AI 角色参考与合成工作台：1439组姿势+3224套服装+1499人像，开源免费（约1万星） | OnlyJettTian | https://x.com/OnlyJettTian/status/2128795196049797388
+
+- 68分 | ARTEX v0.3.35：开源AI自主渗透测试系统，任务进独立沙箱（3020星） | Lniosytest | https://x.com/Lniosytest/status/2128792404467859478
+
+- 68分 | Linkding：自托管开源书签管理，标签+稍后读+网页快照（约1.15万星） | Ylj158852 | https://x.com/Ylj158852/status/2128793936864895062
+
+- 68分 | Beszel：轻量开源服务器监控，CPU/内存/Docker/告警全有（约2.8万星） | Ylj158852 | https://x.com/Ylj158852/status/2128768285063974968
+
+- 68分 | ArchiveBox：自托管私人互联网档案馆，网页存HTML/PDF/视频（约2.9万星） | Ylj158852 | https://x.com/Ylj158852/status/2128776343433441411
+
+- 65分 | Ideogram 官方 CLI：终端/Agent 里直接出图改图出视频（Apache-2.0） | Lniosytest | https://x.com/Lniosytest/status/2128766254739759576
+
+- 65分 | ZenLink：开源Windows投屏工具，iPhone/Android投电脑最高120帧（721星） | tantanyuli | https://x.com/tantanyuli/status/2128778334436003917
+
+- 65分 | Kandinsky ImageSR 2.0：MIT开源单步超分，×4放大约4秒（HF模型卡证实） | KOF97AI | https://x.com/KOF97AI/status/2128782745010868653
+
+- 62分 | Claude 101：24篇免费Claude教程合集，从入门到进阶（claude101.com） | Lovislexus | https://x.com/Lovislexus/status/2128783878173151689
+
+- 60分 | Salesforce开源端到端语音大模型SOV-Omni-1-Mini：语音直出工具调用（Apache-2.0） | KOF97AI | https://x.com/KOF97AI/status/2128792128574926977
+
 
 ## 全部条目（按分数从高到低）
 
@@ -415,6 +436,7 @@
 | 82 | Visa白金/Signature/无限卡免费领Travelgoogoo eSIM一年：无限消息+1–4GB流量（至2027-11-30） | Lniosytest | https://x.com/Lniosytest/status/2127987376396136499 |
 | 82 | PayPal订ChatGPT Plus每月返$10，连返6个月共$60（限美国居民，至12-31） | OnlyJettTian | https://x.com/OnlyJettTian/status/2128049279969501355 |
 | 82 | Fish Audio S3 Pro 免费一个月（s3-pro-free） | 白嫖福利推送 | https://t.me/baipiaofl/67310 |
+| 82 | Anthropic 官方：开源开发者免费领 6 个月 Claude Ultra（价值 $1200） | Lovislexus | https://x.com/Lovislexus/status/2128775062501351797 |
 | 81 | OpenFilm开源AI视频剪辑：把编程智能体变成视频智能体（MIT，8.6k Stars） | KOF97AI | https://x.com/KOF97AI/status/2123581474775658977 |
 | 81 | LunaRoute Pro免费试用7天：$99/月档，含GLM 5.3/DeepSeek 4.1 Flash（需绑卡，到期自动扣费） | yedabinbinah | https://x.com/yedabinbinah/status/2123685996328054919 |
 | 81 | figures4papers：给 Codex/Claude Code/Cursor 的论文绘图 Skill（12.3k Star，CC BY-NC 仅限非商业） | tantanyuli | https://x.com/tantanyuli/status/2123791474378551637 |
@@ -1192,6 +1214,11 @@
 | 68 | Cursor官方插件库：156个插件，Gmail/日历/X/Playwright等官方出品（21458星） | Ylj158852 | https://x.com/Ylj158852/status/2128703339731005652 |
 | 68 | OhMyGame：开源AI游戏工作室，描述需求出设计+素材+代码+发布链接（Apache-2.0，5220星） | tantanyuli | https://x.com/tantanyuli/status/2128747632000487587 |
 | 68 | IBM开源文档解析模型Granite Docling V2：整页转结构化DocLang（Apache-2.0） | KOF97AI | https://x.com/KOF97AI/status/2128760425873596495 |
+| 68 | AI 角色参考与合成工作台：1439组姿势+3224套服装+1499人像，开源免费（约1万星） | OnlyJettTian | https://x.com/OnlyJettTian/status/2128795196049797388 |
+| 68 | ARTEX v0.3.35：开源AI自主渗透测试系统，任务进独立沙箱（3020星） | Lniosytest | https://x.com/Lniosytest/status/2128792404467859478 |
+| 68 | Linkding：自托管开源书签管理，标签+稍后读+网页快照（约1.15万星） | Ylj158852 | https://x.com/Ylj158852/status/2128793936864895062 |
+| 68 | Beszel：轻量开源服务器监控，CPU/内存/Docker/告警全有（约2.8万星） | Ylj158852 | https://x.com/Ylj158852/status/2128768285063974968 |
+| 68 | ArchiveBox：自托管私人互联网档案馆，网页存HTML/PDF/视频（约2.9万星） | Ylj158852 | https://x.com/Ylj158852/status/2128776343433441411 |
 | 67 | Muse 注册门槛放宽？邮箱注册，部分用户免绑卡 | Lovislexus | https://x.com/Lovislexus/status/2119475670468415544 |
 | 67 | 京东PLUS 1积分+0.1元兑智谱AI会员周卡（5000积分，约2000万+tokens） | NodeSeek官方频道 | https://t.me/nodeseekc/999068 |
 | 67 | Plasma One 会员调整 11 月 11 日生效：免费 Core 11 月 16 日到期降级（返现口径待官方确认） | mjjwiki | https://x.com/mjjwiki/status/2120142277171667356 |
@@ -1346,6 +1373,9 @@
 | 65 | PhoneBox：旧手机变电脑第二块控制屏，实时看Claude/Codex会话状态（MIT，11545星） | Ylj158852 | https://x.com/Ylj158852/status/2128723475132989794 |
 | 65 | SwiftDL：免费开源多连接下载器，断点续传+视频下载（MIT，861星） | tantanyuli | https://x.com/tantanyuli/status/2128762983061057609 |
 | 65 | OctoBot：开源量化交易机器人，网格/DCA/TradingView策略自部署（GPL-3.0，7017星） | Ylj158852 | https://x.com/Ylj158852/status/2128747121197355411 |
+| 65 | Ideogram 官方 CLI：终端/Agent 里直接出图改图出视频（Apache-2.0） | Lniosytest | https://x.com/Lniosytest/status/2128766254739759576 |
+| 65 | ZenLink：开源Windows投屏工具，iPhone/Android投电脑最高120帧（721星） | tantanyuli | https://x.com/tantanyuli/status/2128778334436003917 |
+| 65 | Kandinsky ImageSR 2.0：MIT开源单步超分，×4放大约4秒（HF模型卡证实） | KOF97AI | https://x.com/KOF97AI/status/2128782745010868653 |
 | 64 | DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90 | fwqgo_com | https://x.com/fwqgo_com/status/2120313054583988549 |
 | 64 | 华为云免费小鸡：每天签到做任务攒积分换代金券续费（基本无限续费） | 白嫖福利推送 | https://t.me/baipiaofl/64679 |
 | 64 | Altare 免费云：Minecraft/应用托管 4GB 内存免费（帖子说的 6G 内存+10G 硬盘不属实） | 白嫖福利推送 | https://t.me/baipiaofl/65436 |
@@ -1458,6 +1488,7 @@
 | 62 | creator-generalist：开源3D角色Skill，250条Blender配方（MIT，约400星） | tantanyuli | https://x.com/tantanyuli/status/2128686228195381339 |
 | 62 | 苹果开源实时视频模型FastFrames：36ms/帧，浏览器可免费用 | BlockInsight214 | https://x.com/BlockInsight214/status/2128692770139508918 |
 | 62 | Magic NTFS for Mac：免费Basic版，Mac读写NTFS硬盘（官网免费） | Javary324 | https://x.com/Javary324/status/2128713682888884323 |
+| 62 | Claude 101：24篇免费Claude教程合集，从入门到进阶（claude101.com） | Lovislexus | https://x.com/Lovislexus/status/2128783878173151689 |
 | 61 | 免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录） | OnlyJettTian | https://x.com/OnlyJettTian/status/2122977708162375817 |
 | 61 | ChatGPT Plus 菲区：App Store 内购 ₱999/月（约 $15.7），官网网页版 $20/月 | Lovislexus | https://x.com/Lovislexus/status/2123604744799432805 |
 | 61 | DotDotNetworks 美西三网精品网 $15.9/月 | fwqgo_com | https://x.com/fwqgo_com/status/2124042629503435166 |
@@ -1500,6 +1531,7 @@
 | 60 | 【自制工具】余值：算小鸡还值多少钱 + 动态交易卡片 | 白嫖福利推送 | https://t.me/baipiaofl/67475 |
 | 60 | 分享一个目前免费的中转站，现在只有国模 | NodeSeek官方频道 | https://t.me/nodeseekc/1055823 |
 | 60 | OmniPush v2.0.2 开源：自托管全渠道推送与多密码 SMTP 中继，给 Claude Code 加手机防删库锁 | 白嫖福利推送 | https://t.me/baipiaofl/67509 |
+| 60 | Salesforce开源端到端语音大模型SOV-Omni-1-Mini：语音直出工具调用（Apache-2.0） | KOF97AI | https://x.com/KOF97AI/status/2128792128574926977 |
 | 55 | 蚂蚁百灵 Ling-3.2-flash API 上线前两周免费：560B 多模态、1M 上下文（约 11 月 19–20 日截止） | Lovislexus | https://x.com/Lovislexus/status/2120776562320847046 |
 | 55 | Sixpence 积分活动：Robinhood Chain 上 10,000 USDG 奖池（11月23日结束） | Airdrop Cabin | https://t.me/AirdropCabinOfficial/2902 |
 | 55 | Daisy Desk Challenge：免费回测赢 5,000,000 $DAISY（一人独得），报名至 11-23 | Airdrop Finder | https://t.me/airdropfind/129657 |
