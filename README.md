@@ -2,11 +2,17 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-04T19:44:43+08:00　|　条目数：1504　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-04T21:24:32+08:00　|　条目数：1511　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-04 19:40 轮）
+## 本轮新增（2026-12-04 20:40 轮）
 
-本轮无新增。
+- 84分 | 杜高斯贝瑞士持牌银行MCA：14岁可开，中国大陆居民可申请，免费开户（约40欧元初始存款） | Lniosytest | https://x.com/Lniosytest/status/2128807260751282223
+- 77分 | Google Gemini 4 Live与Live Translate开发者API免费档：输入输出均$0（TPM 6.5万/2万） | KOF97AI | https://x.com/KOF97AI/status/2128826523906191701
+- 74分 | 12.4羊毛速报15条：扣子每日120积分、Colab免费Antigravity CLI、Mio送$50、eSIM 6.6港币、iOS限免码 | lovethelife2333 | https://x.com/lovethelife2333/status/2128811050699026525
+- 68分 | Arcane：开源Docker可视化管理，浏览器管容器/Compose（BSD-3-Clause，约1万星） | Ylj158852 | https://x.com/Ylj158852/status/2128806536952586622
+- 65分 | Ai2开源Molmo 3视觉语言模型：4B/8B，3D空间感知，Apache-2.0 | KOF97AI | https://x.com/KOF97AI/status/2128801110102012376
+- 65分 | Jane Street开源socratic-tutor：把大模型变成苏格拉底式私人导师（MIT，约9700星） | tantanyuli | https://x.com/tantanyuli/status/2128809036963262536
+- 62分 | Clipy：开源AI录屏工具，录屏转文字+截图交给Claude/Codex分析（Apache-2.0） | Ylj158852 | https://x.com/Ylj158852/status/2128814076390175003
 
 ## 全部条目（按分数从高到低）
 
@@ -261,6 +267,7 @@
 | 84 | RackNerd 黑五入门款 $15.98/年（终身续费同价） | fwqgo_com | https://x.com/fwqgo_com/status/2127221076425916593 |
 | 84 | Framer黑五：年付Pro首年5折码BLACKFRIDAY26，送2000 Agent credits（至12-01） | KOF97AI | https://x.com/KOF97AI/status/2127351502864027725 |
 | 84 | Qoder Developer Pass：开源贡献者免费领1个月Ultra+20000积分（$200） | yedabinbinah | https://x.com/yedabinbinah/status/2127904367047258272 |
+| 84 | 杜高斯贝瑞士持牌银行MCA：14岁可开，中国大陆居民可申请，免费开户（约40欧元初始存款） | Lniosytest | https://x.com/Lniosytest/status/2128807260751282223 |
 | 83 | Pulsar Money 11月返现提到4%：Pro用户前$3000消费全按4%返积分（到11月30日） | SecJack96 | https://x.com/SecJack96/status/2120889366524698761 |
 | 83 | Coarena 每天 $5 免费调 22 个模型：含 Opus 5.5、GPT-6.1 Sol、Gemini 4 Carbon，免绑卡 | lovethelife2333 | https://x.com/lovethelife2333/status/2121106000249827689 |
 | 83 | Oumi 免费送 $50 训练额度 + Vercel 免费 30B/501B 推理模型 | Ylj158852 | https://x.com/Ylj158852/status/2123265011111928188 |
@@ -722,6 +729,7 @@
 | 77 | mobile-agent-testers：GitHub免费Runner上20个AI测试员并行跑iOS/Android模拟器（MIT，2,761 star） | KOF97AI | https://x.com/KOF97AI/status/2127202592476541203 |
 | 77 | Google AI Pro 土区前3个月每月219.99里拉（约30元/月） | NodeSeek官方频道 | https://t.me/nodeseekc/1045052 |
 | 77 | Ghostdrive 激励测试网：做任务赚积分，主网按 9.63% 社区份额兑换 DRIVE | AirdropAlert-com | https://t.me/airdrop_alert_dot_com/3685 |
+| 77 | Google Gemini 4 Live与Live Translate开发者API免费档：输入输出均$0（TPM 6.5万/2万） | KOF97AI | https://x.com/KOF97AI/status/2128826523906191701 |
 | 76 | TZERO 测试网空投：$T0 的 11% 用于空投（Season 0 占 5%，需 500 积分） | AirdropAlert-com | Crypto Airdrops for Everyone | https://t.me/airdrop_alert_dot_com/3653 |
 | 76 | AlexHost黑五：VPS 30%循环折扣码30BF，仅英/罗/保三地，限量60台 | NodeSeek官方频道 | https://t.me/nodeseekc/1021343 |
 | 76 | 免费开源可视化提示词库：AI绘画服饰/姿态/机位（Deeyu/ai-costume-gallery-zh） | KOF97AI | https://x.com/KOF97AI/status/2123734998151008530 |
@@ -840,6 +848,7 @@
 | 74 | free-claude-code：Claude Code 直连免费模型，开源仓库 74k Star（61 家服务商） | tantanyuli | https://x.com/tantanyuli/status/2127009692090265701 |
 | 74 | OpenUncensored GLM-5.3 Flash无审查API：$0.11/$0.45每百万Token，1M上下文 | BlockInsight214 | https://x.com/BlockInsight214/status/2127367789774291126 |
 | 74 | 汇立银行冬日赏：寰球钱包借记卡消费2%回赠（12-01至02-28，月上限150港元） | SecJack96 | https://x.com/SecJack96/status/2127400525029355581 |
+| 74 | 12.4羊毛速报15条：扣子每日120积分、Colab免费Antigravity CLI、Mio送$50、eSIM 6.6港币、iOS限免码 | lovethelife2333 | https://x.com/lovethelife2333/status/2128811050699026525 |
 | 73 | Simular Box 免费云电脑：一次性 $5 额度（约 5000 credits，90 天有效），每日免费已结束 | Lovislexus | https://x.com/Lovislexus/status/2119725396023545953 |
 | 73 | Claude Duet 研究预览入选送一次完整额度重置：5小时+周额度全满，11月30日前可用 | 白嫖福利推送 | https://t.me/baipiaofl/64552 |
 | 73 | Polyester 测试网：每天领测试币练单，竞赛奖品是真加密货币（空投未官宣） | Ciciyingying | https://x.com/Ciciyingying/status/2121165745115857401 |
@@ -1198,6 +1207,7 @@
 | 68 | Linkding：自托管开源书签管理，标签+稍后读+网页快照（约1.15万星） | Ylj158852 | https://x.com/Ylj158852/status/2128793936864895062 |
 | 68 | Beszel：轻量开源服务器监控，CPU/内存/Docker/告警全有（约2.8万星） | Ylj158852 | https://x.com/Ylj158852/status/2128768285063974968 |
 | 68 | ArchiveBox：自托管私人互联网档案馆，网页存HTML/PDF/视频（约2.9万星） | Ylj158852 | https://x.com/Ylj158852/status/2128776343433441411 |
+| 68 | Arcane：开源Docker可视化管理，浏览器管容器/Compose（BSD-3-Clause，约1万星） | Ylj158852 | https://x.com/Ylj158852/status/2128806536952586622 |
 | 67 | Muse 注册门槛放宽？邮箱注册，部分用户免绑卡 | Lovislexus | https://x.com/Lovislexus/status/2119475670468415544 |
 | 67 | 京东PLUS 1积分+0.1元兑智谱AI会员周卡（5000积分，约2000万+tokens） | NodeSeek官方频道 | https://t.me/nodeseekc/999068 |
 | 67 | Plasma One 会员调整 11 月 11 日生效：免费 Core 11 月 16 日到期降级（返现口径待官方确认） | mjjwiki | https://x.com/mjjwiki/status/2120142277171667356 |
@@ -1355,6 +1365,8 @@
 | 65 | Ideogram 官方 CLI：终端/Agent 里直接出图改图出视频（Apache-2.0） | Lniosytest | https://x.com/Lniosytest/status/2128766254739759576 |
 | 65 | ZenLink：开源Windows投屏工具，iPhone/Android投电脑最高120帧（721星） | tantanyuli | https://x.com/tantanyuli/status/2128778334436003917 |
 | 65 | Kandinsky ImageSR 2.0：MIT开源单步超分，×4放大约4秒（HF模型卡证实） | KOF97AI | https://x.com/KOF97AI/status/2128782745010868653 |
+| 65 | Jane Street开源socratic-tutor：把大模型变成苏格拉底式私人导师（MIT，约9700星） | tantanyuli | https://x.com/tantanyuli/status/2128809036963262536 |
+| 65 | Ai2开源Molmo 3视觉语言模型：4B/8B，3D空间感知，Apache-2.0 | KOF97AI | https://x.com/KOF97AI/status/2128801110102012376 |
 | 64 | DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90 | fwqgo_com | https://x.com/fwqgo_com/status/2120313054583988549 |
 | 64 | 华为云免费小鸡：每天签到做任务攒积分换代金券续费（基本无限续费） | 白嫖福利推送 | https://t.me/baipiaofl/64679 |
 | 64 | Altare 免费云：Minecraft/应用托管 4GB 内存免费（帖子说的 6G 内存+10G 硬盘不属实） | 白嫖福利推送 | https://t.me/baipiaofl/65436 |
@@ -1468,6 +1480,7 @@
 | 62 | 苹果开源实时视频模型FastFrames：36ms/帧，浏览器可免费用 | BlockInsight214 | https://x.com/BlockInsight214/status/2128692770139508918 |
 | 62 | Magic NTFS for Mac：免费Basic版，Mac读写NTFS硬盘（官网免费） | Javary324 | https://x.com/Javary324/status/2128713682888884323 |
 | 62 | Claude 101：24篇免费Claude教程合集，从入门到进阶（claude101.com） | Lovislexus | https://x.com/Lovislexus/status/2128783878173151689 |
+| 62 | Clipy：开源AI录屏工具，录屏转文字+截图交给Claude/Codex分析（Apache-2.0） | Ylj158852 | https://x.com/Ylj158852/status/2128814076390175003 |
 | 61 | 免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录） | OnlyJettTian | https://x.com/OnlyJettTian/status/2122977708162375817 |
 | 61 | ChatGPT Plus 菲区：App Store 内购 ₱999/月（约 $15.7），官网网页版 $20/月 | Lovislexus | https://x.com/Lovislexus/status/2123604744799432805 |
 | 61 | DotDotNetworks 美西三网精品网 $15.9/月 | fwqgo_com | https://x.com/fwqgo_com/status/2124042629503435166 |
