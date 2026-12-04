@@ -1,5 +1,5 @@
 {
-  "count": 1471,
+  "count": 1478,
   "items": [
     {
       "id": 651,
@@ -10727,6 +10727,17 @@
       "notes": "72分；实测证实：curl 请求 radar.hashneuron.space/api/public/search 返回 live 结果（q=Buffett，3 条），免 Key、免登录；第三方非官方接口，随时可能限流或失效。"
     },
     {
+      "id": 1581,
+      "title": "Obsidian官方Agent Skills：7个技能，Claude/ChatGPT/Cursor通用（MIT，5.4万星）",
+      "url": "https://x.com/Ylj158852/status/2128695110842130653",
+      "author": "Ylj158852",
+      "category": "软件工具",
+      "score": 72,
+      "expiry_date": null,
+      "value": "官方免费，MIT；AI Agent读写Obsidian笔记库，7个技能一句话装",
+      "notes": "72分：官方帮助页+多家报道证实，obsidianmd/obsidian-skills，MIT，约5.4万星，7个技能（Markdown/Bases/Canvas/CLI/Headless/Defuddle/Knap），npx skills add一句话装，Claude Code/ChatGPT/Codex/Cursor/Gemini CLI等通用；来源30/可验证25/价值12/时效5/风险0。"
+    },
+    {
       "id": 550,
       "title": "搬瓦工大阪 Equinix Ultra：$49.99/月，2核2G/40G SSD/500G流量（延迟与流媒体说法未证实）",
       "url": "https://x.com/fwqgo_com/status/2123634943838564863",
@@ -12916,6 +12927,17 @@
       "notes": "68分。微软研究院2026-12-01发布Freehand，arXiv:2612.02442、微软官方页microsoft.github.io/FreeHand及多家报道证实：约200词运行时说明+一个bash工具，上下文管理交给模型；官方称5个基准、3个前沿模型家族11组设置全部优于Codex、Claude Code、Gemini CLI等第一方harness，平均高5.1分、成本低49%（官方自测，未经独立复核）。MIT开源，PyPI pip install freehand-ai可装，支持macOS/Linux/WSL2，原生Windows未支持。注意：Alpha阶段无任何沙箱，模型命令直接以本机权限执行，官方警告勿对不可信代码使用，须放容器/虚拟机。来源 @KOF97AI。"
     },
     {
+      "id": 1579,
+      "title": "Qwen4-35B-A3B开源：Apache-2.0，百万上下文，本地可跑",
+      "url": "https://x.com/Mileson07/status/2128693084443885663",
+      "author": "Mileson07",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "开源免费，Apache-2.0；35B/3B激活多模态MoE，1M上下文，本地可跑",
+      "notes": "68分：HF官方博客证实，2026-12-04发布，Apache-2.0，35B总量/约3B激活，多模态MoE，百万Token原生上下文，llama.cpp/vLLM/SGLang/MLX首日支持，3-bit量化18GB内存可跑；来源25/可验证25/价值15/时效3/风险0。与在册Qwen4-Max网页版不同：本条是开权重本地部署。"
+    },
+    {
       "id": 1,
       "title": "Muse 注册门槛放宽？邮箱注册，部分用户免绑卡",
       "url": "https://x.com/Lovislexus/status/2119475670468415544",
@@ -14522,6 +14544,28 @@
       "notes": "65分：NodeSeek原帖全文证实（2026-12-04）：注册链接/邀请码NW4GRB，90天内消费满500英镑返现100英镑（约5天到账）；需英国区商店下载App、英国地址证明、英国IP、护照KYC，选Sole trader免费计划开户。来源20/可验证20/价值15/时效5/风险5。注意：需英国地址证明，门槛高；商业账户涉税务登记含义。"
     },
     {
+      "id": 1577,
+      "title": "抖音官方CLI上线：AI Agent可操作抖音账号，免爬虫",
+      "url": "https://x.com/Mileson07/status/2128691122788778287",
+      "author": "Mileson07",
+      "category": "软件工具",
+      "score": 65,
+      "expiry_date": null,
+      "value": "官方免费CLI；AI Agent可分析/投稿/互动/发兴趣卡，免爬虫",
+      "notes": "65分：x_thread全文+引用原帖证实，抖音CLI/AI分身CLI/兴趣卡CLI，官方安装指南lf-aihub.douyinpic.com，AI Agent可分析作品/投稿/评论互动/发布兴趣卡，支持macOS/Linux/Windows；来源25/可验证20/价值15/时效5/风险0。"
+    },
+    {
+      "id": 1578,
+      "title": "open-net-worth：开源AI理财助手，自部署管预算投资（AGPL，约834星）",
+      "url": "https://x.com/Ylj158852/status/2128685730725810673",
+      "author": "Ylj158852",
+      "category": "软件工具",
+      "score": 65,
+      "expiry_date": null,
+      "value": "开源免费，AGPL；自部署AI理财助手，可接免费本地模型",
+      "notes": "65分：x_thread全文+多家收录证实，GitHub open-net-worth-ai/open-net-worth，AGPL-3.0，约834星，多币种账本/预算/投资簿+AI代理Lucius可读写记录，桌面版可装、可接免费本地模型；注意AI可代下单、须自担交易风险。来源25/可验证20/价值15/时效5/风险0。"
+    },
+    {
       "id": 123,
       "title": "DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90",
       "url": "https://x.com/fwqgo_com/status/2120313054583988549",
@@ -15721,6 +15765,28 @@
       "notes": "62分。x_thread 全文 + DeepMind 官方博客（2026-12-01）与 HF google/cellgemma-e4b 核实：基于 Gemma 4 E4B 的开源单细胞预测基础模型，Apache-2.0，5.64 亿细胞状态训练、近 2 万基因专用 token；官方称单张工作站 GPU 可跑大规模虚拟筛选；科研工具、非通用聊天模型，普通人勿作医疗用途。来源 @KOF97AI。"
     },
     {
+      "id": 1580,
+      "title": "creator-generalist：开源3D角色Skill，250条Blender配方（MIT，约400星）",
+      "url": "https://x.com/tantanyuli/status/2128686228195381339",
+      "author": "tantanyuli",
+      "category": "软件工具",
+      "score": 62,
+      "expiry_date": null,
+      "value": "开源免费，MIT；3D角色建模/绑定/动画Skill，Claude Code等可用",
+      "notes": "62分：x_thread全文+多家收录证实，GitHub codepawl/creator-generalist，MIT，约364-407星，250条Blender操作配方，建模/雕刻/骨骼绑定/动画+GLB/FBX导出、Unity/Godot/Unreal导入，Claude Code/Codex/Cursor可用；来源25/可验证20/价值12/时效5/风险0。"
+    },
+    {
+      "id": 1582,
+      "title": "苹果开源实时视频模型FastFrames：36ms/帧，浏览器可免费用",
+      "url": "https://x.com/BlockInsight214/status/2128692770139508918",
+      "author": "BlockInsight214",
+      "category": "软件工具",
+      "score": 62,
+      "expiry_date": null,
+      "value": "开源免费（研究许可）；实时文生视频，36ms/帧，浏览器可免费试",
+      "notes": "62分：多家报道+HF/官方仓库证实，2026-11-16发布，FastFrames-S 1.3B单帧36ms、FastFrames-L 14B，权重HF、代码github.com/apple-aiml-research/ml-fastframes，社区HF Space可浏览器免费试；注意研究许可不可商用、官方代码需Linux+英伟达CUDA 12.8，Mac跑不动。来源25/可验证20/价值12/时效5/风险0。"
+    },
+    {
       "id": 435,
       "title": "免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录）",
       "url": "https://x.com/OnlyJettTian/status/2122977708162375817",
@@ -16128,6 +16194,17 @@
       "notes": "60分。x_thread全文+GitHub API实测andrew-babo/muse4ai 889星MIT，2026-12-03仍更新；Muse视频本地桥接：单次10秒续到6步约60秒，会话可接ChatGPT/Claude/Cursor/Codex/n8n；仅支持Windows、安装器未签名（须点“仍要运行”）、作者明言或违反Meta服务条款，用前自担风险。"
     },
     {
+      "id": 1583,
+      "title": "白熊智算融合模型限时免费：12-03至12-31，无限调用不限速",
+      "url": "https://t.me/baipiaofl/67470",
+      "author": "白嫖福利推送",
+      "category": "免费额度",
+      "score": 60,
+      "expiry_date": "2026-12-31",
+      "value": "12-31前免费；融合模型无限调用，注册取Key即用",
+      "notes": "60分：大佬论坛原帖全文证实，2026-12-03至2026-12-31，Baixiong-Free模型调用全免、无限调用、不限速、不限量，注册用户登录控制台取Key即用；注意第三方聚合平台、具体包含哪些模型未列明、禁刷量封号。来源20/可验证20/价值10/时效5/风险5。与在册白熊Hy4-Flash-Free不同活动。"
+    },
+    {
       "id": 173,
       "title": "蚂蚁百灵 Ling-3.2-flash API 上线前两周免费：560B 多模态、1M 上下文（约 11 月 19–20 日截止）",
       "url": "https://x.com/Lovislexus/status/2120776562320847046",
@@ -16186,5 +16263,5 @@
   "scoring": "满分100（来源30/可验证25/价值20/时效15/风险10），60+进册，85+值得马上看",
   "source": "收集册空间 x-yang-mao-tie-zi-shou-ji（listposts 全量）",
   "sync": "本侧每小时单向同步到 stdymt/x-wool-relay，只读镜像",
-  "updated_at": "2026-12-04T11:46:50+08:00"
+  "updated_at": "2026-12-04T12:52:14+08:00"
 }
