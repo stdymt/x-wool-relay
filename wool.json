@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T06:49:14+08:00",
+ "updated_at": "2026-12-05T07:51:41+08:00",
  "count": 1524,
  "scoring": "满分100（来源30/可验证25/价值20/时效15/风险10），60+进册，85+值得马上看",
  "sync": "本仓库是收集册的公开只读镜像，由本侧每小时单向同步；只含标题、链接、分数与核实备注，不含任何凭据",
@@ -1557,17 +1557,6 @@
    "notes": "86分。官方核实属实（kimi.com/news/kimi-for-science-program，2026-11-27独立浏览器刚查过）：入选申请者最高15万元Kimi API额度（约70亿tokens），按研究项目申请、评审入选后发放，非人人可得、额度不固定；自然科学、工程学及相关交叉学科的科研人员与研究团队可申请（博士生、博士后、课题负责人均可）；须Kimi账号登录后在官方页提交（联系方式与身份、研究任务、信息确认），可多次提交以最后一次为准，评审结果发至申请邮箱；联系邮箱ai4science@moonshot.ai。首期截止12月8日，更多批次陆续开放，官方未公布名额。来源26/可验证25/价值14/时效12/风险9。"
   },
   {
-   "id": 1021,
-   "title": "Namecheap 黑五域名：.com 首年 $8.98、.xyz $1.28（码 THEGAMESTLD26，限 5 个）",
-   "url": "https://x.com/BlockInsight214/status/2125754503156908441",
-   "author": "BlockInsight214",
-   "category": "其他",
-   "score": 86,
-   "expiry_date": "2026-12-04",
-   "value": ".com首年$8.98、.xyz首年$1.28、.shop首年$0.48",
-   "notes": "86分（来源25/可验证25/价值15/时效13/风险8）。属实：官网黑五页（namecheap.com/domain-web-hosting-ssl-deals/black-friday/，“The Black Friday Games”）逐项一致。活动 2026-11-20 00:00 至 12-04 23:59（美东时间），注册码 THEGAMESTLD26，限 5 个域名，首年价：.com $8.98/年（续费 $15.98）、.xyz $1.28/年（续费 $21.48）、.shop $0.48/年、.online/.site $0.68/年、.co $3.48/年、.org $6.48/年、.net $10.98/年、.ai $77.98/年、.io $27.98/年；转入 .com $10.98/年。注意：首年便宜但续费大幅回升（如 .xyz 续费 $21.48），只适合确实要用、且接受续费价的域名，不适合为囤而囤。X 原帖正文仅一句话，价格在两张配图里，以 fxtwitter 镜像读到全文及配图。85+二审由本次官方核实完成。"
-  },
-  {
    "id": 1017,
    "title": "RackNerd 黑五 4GB KVM VPS $47.98/年终身续费（4核/60GB/10TB）",
    "url": "https://x.com/fwqgo_com/status/2125748873998331951",
@@ -1731,17 +1720,6 @@
    "expiry_date": null,
    "value": "Xing4.1-Preview API免费调用，输入/输出¥0",
    "notes": "85分（来源28/可验证20/价值15/时效13/风险9）。核心免费证实（2026-11-28独立浏览器核实）：TokenPlus模型页 teleai/xing4.1-preview:free，发布2026/11/23，上下文1M、最大输出128K，输入/输出/缓存均为¥0/M tok，标签“限时免费”但无具体截止。两处未证实：帖称“送10亿Tokens”在TokenPlus全站未找到，该数字实为讯飞星火X2.6的活动（2026-10-22发布、有效期31天），与本活动无关；285B/17B参数规模官网未出现。85+二审：本轮核实即为报前复核（官方页面刚核实）。来源：X @Lovislexus；TG白嫖福利推送/NodeSeek论坛同题合并。补充（2026-11-29 00:40轮，yedabinbinah同题帖）：帖称模型是下等马、Token有效期30天、领取截止北京时间2026-12-15。"
-  },
-  {
-   "id": 1111,
-   "title": "Spaceship 黑五 .com 首年 $3.60（码 COM67）",
-   "url": "https://x.com/Lovislexus/status/2126256277408133126",
-   "author": "Lovislexus",
-   "category": "订阅优惠",
-   "score": 85,
-   "expiry_date": "2026-12-04",
-   "value": ".com首年$3.60（原价$10.38），码COM67",
-   "notes": "85分（来源28/可验证24/价值15/时效11/风险7）。官网核实部分属实：.com首年实为$3.60/年（原价$10.38，65% off），码COM67，帖称$3.8有误；活动2026-11-02至2026-12-04，每位客户限1个域名、仅新注册首年、每人限用一次、不含高级域名。85+二审：19:43-19:52刚核实的官方页，计为已复核。"
   },
   {
    "id": 1083,
@@ -3257,9 +3235,9 @@
    "author": "yedabinbinah",
    "category": "免费额度",
    "score": 82,
-   "expiry_date": "2026-12-14",
+   "expiry_date": "2026-12-31",
    "value": "DeepSeek V4.1 Flash 与 Hy4 Flash 免费调用，活动期间每天封顶 1 亿 Token（帖子口径）",
-   "notes": "82分（来源25/可验证22/价值14/时效13/风险8）。核实：多家独立追踪站印证（aipromonow/token-fbi/赛博鸡蛋）——WorkBuddy 国际版官方宣布 12-01 至 12-14 DeepSeek V4.1 Flash 免费调用不扣积分；Hy4 flash 每日免费额度已延至 12-31。注意：免费期按国际版口径，国内版规则另算；“每天封顶 1 亿 Token”为原帖说法，未在追踪站核到具体数字；额度用完转积分计费，资源繁忙时排队。"
+   "notes": "82分（来源25/可验证22/价值14/时效13/风险8）。核实：多家独立追踪站印证（aipromonow/token-fbi/赛博鸡蛋）——WorkBuddy 国际版官方宣布 12-01 至 12-14 DeepSeek V4.1 Flash 免费调用不扣积分；Hy4 flash 每日免费额度已延至 12-31。注意：免费期按国际版口径，国内版规则另算；“每天封顶 1 亿 Token”为原帖说法，未在追踪站核到具体数字；额度用完转积分计费，资源繁忙时排队。\n\n2026-12-05晨报复核：Hy4 flash 免费额度已延至 12-31（02:40轮帖子证实），expiry 更新为 12-31；DeepSeek V4.1 Flash 免费仍为 12-01 至 12-14。"
   },
   {
    "id": 1345,
@@ -8135,6 +8113,17 @@
    "notes": "76分（来源25/可验证23/价值12/时效9/风险7）。AirdropAlert 页（已重定向至 /airdrops/tzero-testnet/）与项目官方 testnet.tzer0.fun/docs/points 核实：$T0 的 11% 用于空投，测试网 Season 0 占 5%、未来主网季占 6%；需 500 积分才有资格，单钱包上限为供应量的 0.1%，按积分比例分配，Base Sepolia 测试网，测试 ETH 可领，90 天内未领取滚入下一季。积分规则：Fuel 每买 1 ETH 得 1,000 分（需持有 60 分钟、每日每钱包最多计 1 ETH、低于 0.0005 ETH 不计），Crew +150（每日最多 5 次）、Liftoff 创建者 +500、质押每日共 5,000 分（单钱包每日上限 1,000 分）、Signal 回复/引用 +200、关注 @T0dotfun +100；快照提前 7 天公告，快照前公开女巫审查。无需押金、无邀请要求，只需钱包 + X 账号关联；主网上线时间、代币价格均未公布，分配为未来空投、非即时到账。"
   },
   {
+   "id": 1631,
+   "title": "Manus 墨西哥用户白送 10 万积分（价值 $500）",
+   "url": "https://x.com/Lovislexus/status/2128995264023413076",
+   "author": "Lovislexus",
+   "category": "免费额度",
+   "score": 75,
+   "expiry_date": "2026-12-07",
+   "value": "墨西哥用户白送 10 万积分，价值 $500，72 小时有效",
+   "notes": "75分。Manus 官方活动页 manus.im/events/mexico-app-of-the-day-202612 证实活动真实：2026-12-04 15:00 UTC 至 12-07 15:00 UTC（北京时间 12-07 23:00 截止），与帖子所说 72 小时有效期吻合；10 万积分、价值 $500、新老用户自动到账为帖子说法，活动页正文未展开。仅限墨西哥用户，国内用户需换区领取（灰色操作，未实测）。"
+  },
+  {
    "id": 1620,
    "title": "Devin创业公司申请送$15,000编程额度（不过期，后续充值最高再补$50,000）",
    "url": "https://x.com/Lovislexus/status/2128873349778690219",
@@ -10181,17 +10170,6 @@
    "notes": "72分（来源20/可验证20/价值12/时效15/风险5）。AI 羊毛日报经独立浏览器只读核实全文：微信小程序成长计划二期，微信团队给小程序开发者的扶持，报名送 AI 资源包——10 亿 Token + 10 万张混元生图，申请成功起 6 个月内有效；报名走云开发控制台，须上传营业执照完成企业认证（官方未公布报名截止；已参与一期不能重复领）。注意：①须企业认证，个人用户没有营业执照领不了；②额度只能在小程序前端和云开发服务端内部用，接不进 Cursor 等外部工具；③hy4-preview 12 月 7 日下线、旧生图模型 12 月 1 日下线。日报里 ZCode 项按规则不收；同日报的 Tavily、Gravatar 均已在册，不重复收。"
   },
   {
-   "id": 409,
-   "title": "免费 eSIM 盘点：Firsty 看广告永久免费流量 + Nomad 新用户 1GB/3 天（Airalo 公开试用已停）",
-   "url": "https://x.com/KOF97AI/status/2122861184080920696",
-   "author": "KOF97AI",
-   "category": "免费额度",
-   "score": 72,
-   "expiry_date": null,
-   "value": "Firsty 看广告永久免费低速流量（150 国）；Nomad 新用户 1GB/3 天；Airalo 公开试用已停别去领",
-   "notes": "72分（来源20/可验证15/价值12/时效15/风险10）。原帖经独立浏览器只读核实全文 + 官方/多家比价站核对：免费 eSIM 梯队盘点——第一梯队 Firsty 看广告无限续杯低速流量（官网 firsty.app：永久免费、无合约、无需注册、看短广告解锁，150 个国家，限速约 1Mbps，应急收发消息与查地图够用）；第二梯队 Nomad 新用户 1GB/3 天（81 个目的地，App 内领取，免绑卡；与在册 id378 同款）；第三梯队本地运营商体验卡与 RedteaGO 促销，100–500MB 短途备用。注意：①帖子说 Airalo“新用户送 1–3GB”已过时——Airalo 公开免费试用已于 2025 年停用，现仅 Mastercard 持卡人约 200–300MB，别按帖子去领；②RedteaGO 的 100–500MB 本轮未在官方口径中核实；③最差一档（须绑高额预授权信用卡的冷门平台）帖子未点名，作者建议直接避坑；④免费 eSIM 额度小、速度慢，只适合备用/短途，别当主力流量。"
-  },
-  {
    "id": 399,
    "title": "Wirex 卡：免费开卡，每月 ATM 免费额度 200 英镑/欧元（澳洲 400 澳元），超出收 2%",
    "url": "https://x.com/Aisiverto/status/2122682668223521151",
@@ -10894,17 +10872,6 @@
    "expiry_date": null,
    "value": "首尔世宗电信双ISP，1核1G/20G SSD/100Mbps/1TB，年付约250元",
    "notes": "71分。官网购物车证实：首尔-世宗电信双ISP、1核1G/20G SSD/100Mbps/1TB/1 IPv4、月付¥50起、库存65；250元年付算式自洽（年8.3折约¥498，5折后约¥250），发帖人博客称优惠码BlackFriday、5折循环、仅限年付、续费同价、支持支付宝，五档年付250/500/995/1995/3995元——但官网页只显示月付价，码与250元仅间接佐证（站内黑五公告为2025年旧公告）；“68台库存”无依据（首尔-1G库存65，五档合计308）；“住宅属性”官网未写。"
-  },
-  {
-   "id": 940,
-   "title": "openference 免费 DeepSeek-V4.1-Flash 与 GLM-5.3-Flash（须用 -Free 模型，余额>$1）",
-   "url": "https://t.me/baipiaofl/66124",
-   "author": "白嫖福利推送",
-   "category": "免费额度",
-   "score": 71,
-   "expiry_date": "2026-12-04",
-   "value": "免费 DeepSeek-V4.1-Flash（至12-31）与 GLM-5.3-Flash（至12-04），各 1M 上下文；须余额>$1 或订阅套餐",
-   "notes": "71分（来源20/可验证18/价值14/时效12/风险7）。官网模型页证实仅有的 2 个免费模型：DeepSeek-V4.1-Flash-1017-Free（输入/输出 Free，至 12-31，1M 上下文）、GLM-5.3-Flash-Free（至 12-04，1M 上下文）；不带 -Free 后缀的同名模型是付费的（DeepSeek $0.30/$1.20、GLM $0.15/$0.50 每百万 Token），必须用 -Free 变体才免费。关键条件：2026-11-25 00:01 UTC 起，无套餐账号须余额高于 $1 才能用免费模型（或订 Minion $20/月、Boss $80/月）；注册暂不支持邮箱、仅 Google/GitHub；免费额度具体请求数/Token 上限官网未公布，不得当作不限量。NodeLoc 原帖只写“12 月左右到期”，未提额度与条件；其评论“Looks like it's gone”含义不明，与官网仍在列免费模型相冲突，不作下线证据。官方来源：openference.com/models、/pricing、/register。"
   },
   {
    "id": 893,
@@ -12040,6 +12007,17 @@
    "notes": "69分（来源20/可验证20/价值12/时效12/风险5）：LINUX DO 福利羊毛帖核实：打开 App Store 搜「Termini」，本体双区免费、永久 Pro 美区与国区均为 0 元；多名网友回帖确认已领到。注意：①个人开发的小众 SSH 终端 app，有网友反馈评价一般；②终端软件要填服务器账号密码，介意者慎用；③限免无明确截止时间，随时可能恢复收费。"
   },
   {
+   "id": 1630,
+   "title": "Forma 开源 AI Agent 建模引擎（纯 Rust，1.7MB）",
+   "url": "https://x.com/Lniosytest/status/2128989304215199890",
+   "author": "Lniosytest",
+   "category": "软件工具",
+   "score": 68,
+   "expiry_date": null,
+   "value": "开源 3D 建模引擎，Agent 可直接调用",
+   "notes": "68分。GitHub API 实测 wrong-nebula/forma：7684 星、GPL-3.0，2026-12-02 创建；纯 Rust 重写无头 Blender 建模/布尔/预览，1.7MB，自带 SKILL.md，MCP/CLI 可接，丢给 Claude Code 或 Codex 就能装。"
+  },
+  {
    "id": 1627,
    "title": "腾讯 WorkBuddy 每天免费100积分跑 MiniMax M4",
    "url": "https://x.com/Lovislexus/status/2128980168916000809",
@@ -13008,6 +12986,17 @@
    "notes": "68分（来源20/可验证20/价值12/时效11/风险5）。独立浏览器核实：两篇NodeSeek原帖均被Cloudflare验证拦截未读到全文，改由PO0官方商店逐项核实。官网证实：腾讯云华东/广州 Black Friday Special 均为¥1,127.00/年，两地同价；配置2 vCore/2G内存/20G SSD/300G单向流量/200Mbps/1个独立BGP地址、“鸡险”共6个槽位（含加赠1个）。注意：官方商店与搜索摘要均未注明截止日（只写“黑五限定”“资源有限”）与续费价，不可默认续费同价；须实名、购买即强制绑定“鸡险”套餐、一经购买不支持退款；禁止用于回国访问，默认封禁双向80、443、8080、8443、8000、1080端口，禁HTTP/HTTPS。核查时（2026-11-25 18:47）两地款均在售。不要与官网首页另一款Power Special ¥1,888/年混淆。"
   },
   {
+   "id": 940,
+   "title": "openference 免费 DeepSeek-V4.1-Flash 与 GLM-5.3-Flash（须用 -Free 模型，余额>$1）",
+   "url": "https://t.me/baipiaofl/66124",
+   "author": "白嫖福利推送",
+   "category": "免费额度",
+   "score": 68,
+   "expiry_date": "2026-12-31",
+   "value": "免费 DeepSeek-V4.1-Flash（至12-31）与 GLM-5.3-Flash（至12-04），各 1M 上下文；须余额>$1 或订阅套餐",
+   "notes": "68分（来源20/可验证18/价值14/时效12/风险7）。官网模型页证实仅有的 2 个免费模型：DeepSeek-V4.1-Flash-1017-Free（输入/输出 Free，至 12-31，1M 上下文）、GLM-5.3-Flash-Free（至 12-04，1M 上下文）；不带 -Free 后缀的同名模型是付费的（DeepSeek $0.30/$1.20、GLM $0.15/$0.50 每百万 Token），必须用 -Free 变体才免费。关键条件：2026-11-25 00:01 UTC 起，无套餐账号须余额高于 $1 才能用免费模型（或订 Minion $20/月、Boss $80/月）；注册暂不支持邮箱、仅 Google/GitHub；免费额度具体请求数/Token 上限官网未公布，不得当作不限量。NodeLoc 原帖只写“12 月左右到期”，未提额度与条件；其评论“Looks like it's gone”含义不明，与官网仍在列免费模型相冲突，不作下线证据。官方来源：openference.com/models、/pricing、/register。\n\n2026-12-05晨报复核：官方文档（docs.openference.com）确认 GLM-5.3-Flash-Free 免费至 12-04 已结束，DeepSeek-V4.1-Flash-1017-Free 免费至 12-31；另新增 Inkling-2-Mini-Uncensored-Free（至 12-31）与 Qwen4-35B-A3B-Free（至 12-11）。分数 71→68。"
+  },
+  {
    "id": 916,
    "title": "DataWave 台湾 G1 年付黑五特惠 218 元/年起",
    "url": "https://x.com/fwqgo_com/status/2125233557249413621",
@@ -13149,6 +13138,17 @@
    "expiry_date": null,
    "value": "Cloudflare 免费层 + 开源自托管项目整理，可替代密码库/博客/短链/监控等付费 SaaS",
    "notes": "68分（来源20/可验证20/价值8/时效10/风险10）：独立浏览器重抓X原帖全文核实。帖子介绍 GitHub 仓库 theoephraim/awesome-cloudflare-selfhosted：用 Cloudflare Workers + D1 + R2 + KV 的免费额度自托管开源应用，替代网站统计、Bitwarden 类密码库、博客/CMS、在线聊天、文件分享、短链接、状态监控、Calendly/Canny/Zendesk/Ahrefs/Semrush 等付费 SaaS，不少项目配有一键部署。注意：帖子本身未给具体额度数字，Cloudflare 免费层额度（Workers/R2 等）以官网为准；仓库是整理清单，部署效果因项目而异。"
+  },
+  {
+   "id": 409,
+   "title": "免费 eSIM 盘点：Firsty 看广告永久免费流量 + Nomad 新用户 1GB/3 天（Airalo 公开试用已停）",
+   "url": "https://x.com/KOF97AI/status/2122861184080920696",
+   "author": "KOF97AI",
+   "category": "免费额度",
+   "score": 68,
+   "expiry_date": null,
+   "value": "Firsty 看广告永久免费低速流量（150 国）；Nomad 新用户 1GB/3 天；Airalo 公开试用已停别去领",
+   "notes": "68分（来源20/可验证15/价值12/时效15/风险10）。原帖经独立浏览器只读核实全文 + 官方/多家比价站核对：免费 eSIM 梯队盘点——第一梯队 Firsty 看广告无限续杯低速流量（官网 firsty.app：永久免费、无合约、无需注册、看短广告解锁，150 个国家，限速约 1Mbps，应急收发消息与查地图够用）；第二梯队 Nomad 新用户 1GB/3 天（81 个目的地，App 内领取，免绑卡；与在册 id378 同款）；第三梯队本地运营商体验卡与 RedteaGO 促销，100–500MB 短途备用。注意：①帖子说 Airalo“新用户送 1–3GB”已过时——Airalo 公开免费试用已于 2025 年停用，现仅 Mastercard 持卡人约 200–300MB，别按帖子去领；②RedteaGO 的 100–500MB 本轮未在官方口径中核实；③最差一档（须绑高额预授权信用卡的冷门平台）帖子未点名，作者建议直接避坑；④免费 eSIM 额度小、速度慢，只适合备用/短途，别当主力流量。\n\n2026-12-05晨报复核：Firsty 自 2026-12-04 起中国大陆等 26 个目的地暂停免费看广告档，本条对中国区已过时；其余 Nomad 等仍有效。分数 72→68。"
   },
   {
    "id": 135,
