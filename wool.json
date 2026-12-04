@@ -1,5 +1,5 @@
 {
-  "count": 1481,
+  "count": 1488,
   "items": [
     {
       "id": 651,
@@ -8076,6 +8076,17 @@
       "notes": "76分；NodeLoc原帖t/120374证实：支付宝首页搜“攒黄金”，挖到“攒一笔”15元左右消费红包或18mg黄金任务；买¥800积存金后即卖，磨损约¥3-4；新一期刚出，无明确截止；不是所有账号都有任务，可换账号试。"
     },
     {
+      "id": 1587,
+      "title": "TRAE中国版MiniMax新人限时免费体验：活动期间新注册账号每日免费（至12-06）",
+      "url": "https://x.com/KOF97AI/status/2128719935497191773",
+      "author": "KOF97AI",
+      "category": "免费额度",
+      "score": 76,
+      "expiry_date": "2026-12-06",
+      "value": "活动期间新注册TRAE账号每日限免MiniMax模型；每日0点重置",
+      "notes": "76分。TRAE中国版官方文档页证实：2026-12-03 21:00至2026-12-06 23:59:59（北京时间），活动期间首次注册的TRAE账号每日免费额度有限（具体次数未写），适用本次上线的指定MiniMax模型（带“新用户限免”标识、倍率0x）；每日0点重置，12-06用完不再发放；老账号换设备/重装不获得资格；实名/绑卡要求页面未写。来源 @KOF97AI。"
+    },
+    {
       "id": 38,
       "title": "Ondo Perps 每周 500 万积分 + USDC 池：交易量与持仓分奖励",
       "url": "https://x.com/AllForAirdrop/status/2080828560336679096",
@@ -12938,6 +12949,17 @@
       "notes": "68分：HF官方博客证实，2026-12-04发布，Apache-2.0，35B总量/约3B激活，多模态MoE，百万Token原生上下文，llama.cpp/vLLM/SGLang/MLX首日支持，3-bit量化18GB内存可跑；来源25/可验证25/价值15/时效3/风险0。与在册Qwen4-Max网页版不同：本条是开权重本地部署。"
     },
     {
+      "id": 1589,
+      "title": "Cursor官方插件库：156个插件，Gmail/日历/X/Playwright等官方出品（21458星）",
+      "url": "https://x.com/Ylj158852/status/2128703339731005652",
+      "author": "Ylj158852",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "官方免费；156个Cursor插件，Gmail/日历/X/Playwright",
+      "notes": "68分。GitHub仓库页证实cursor/plugins 21458星，Cursor官方插件库，156个插件：Gmail/日历/X/Playwright/Orchestrate等多Agent并行，插件市场直接装；MIT开源。来源 @Ylj158852。"
+    },
+    {
       "id": 1,
       "title": "Muse 注册门槛放宽？邮箱注册，部分用户免绑卡",
       "url": "https://x.com/Lovislexus/status/2119475670468415544",
@@ -13475,6 +13497,17 @@
       "expiry_date": null,
       "value": "免费开源，多轮推理智能体框架",
       "notes": "66分。GitHub API实测43,361星、Apache-2.0；2022年建仓的老项目，非本周新作。"
+    },
+    {
+      "id": 1591,
+      "title": "FreeToken：本地跑290B+ MoE大模型推理引擎，游戏显卡可用（Apache-2.0，17891星）",
+      "url": "https://x.com/tantanyuli/status/2128716930177716698",
+      "author": "tantanyuli",
+      "category": "软件工具",
+      "score": 66,
+      "expiry_date": null,
+      "value": "开源免费，Apache-2.0；本地跑290B+ MoE模型，支持RTX 30/40/50系",
+      "notes": "66分。GitHub API实测FlashML-org/FreeToken 17891星、Apache-2.0，2026-12-04仍更新；本地跑290B+ MoE模型，兼容Anthropic/OpenAI接口，Claude Code/Codex可直连；支持RTX 30/40/50系，Win/Linux桌面版。来源 @tantanyuli。"
     },
     {
       "id": 14,
@@ -14564,6 +14597,39 @@
       "expiry_date": null,
       "value": "开源免费，AGPL；自部署AI理财助手，可接免费本地模型",
       "notes": "65分：x_thread全文+多家收录证实，GitHub open-net-worth-ai/open-net-worth，AGPL-3.0，约834星，多币种账本/预算/投资簿+AI代理Lucius可读写记录，桌面版可装、可接免费本地模型；注意AI可代下单、须自担交易风险。来源25/可验证20/价值15/时效5/风险0。"
+    },
+    {
+      "id": 1588,
+      "title": "App Store合规手册：128种被拒原因+修复办法，提交前自查扫描（11051星）",
+      "url": "https://x.com/Ylj158852/status/2128710889633460412",
+      "author": "Ylj158852",
+      "category": "软件工具",
+      "score": 65,
+      "expiry_date": null,
+      "value": "开源免费；128种被拒原因+修复办法，提交前扫描",
+      "notes": "65分。GitHub仓库页证实mjmirza/app-store-compliance 11051星，128种App Store/Google Play被拒原因+修复办法，隐私清单/Demo账号/欧盟新规，git clone后两条命令跑扫描；2026-06-06创建，165次提交。来源 @Ylj158852。"
+    },
+    {
+      "id": 1590,
+      "title": "LearnHarness：开源AI学习应用，测基础+规划+讲解+练习+知识图谱（AGPL，15177星）",
+      "url": "https://x.com/tantanyuli/status/2128701579075203264",
+      "author": "tantanyuli",
+      "category": "软件工具",
+      "score": 65,
+      "expiry_date": null,
+      "value": "开源免费，AGPL；AI学习应用，知识图谱，Mac/Win/Linux",
+      "notes": "65分。GitHub仓库页证实amosblomqvist/learnharness 15177星、AGPL-3.0，1352次提交；开源AI学习应用，测基础、规划、讲解、练习四阶段+知识图谱，PDF/照片/笔记可导入，Mac/Win/Linux均有安装包，聊天记录存本机。来源 @tantanyuli。"
+    },
+    {
+      "id": 1593,
+      "title": "PhoneBox：旧手机变电脑第二块控制屏，实时看Claude/Codex会话状态（MIT，11545星）",
+      "url": "https://x.com/Ylj158852/status/2128723475132989794",
+      "author": "Ylj158852",
+      "category": "软件工具",
+      "score": 65,
+      "expiry_date": null,
+      "value": "开源免费，MIT；旧手机变桌面控制屏，124个小组件",
+      "notes": "65分。GitHub仓库页证实ersinkoc/phonebox 11545星、MIT，984次提交；旧手机变电脑第二块控制屏，124个小组件+30模板，实时显示CPU/GPU/内存/网速、Claude/Codex等AI会话状态，可控音量/音乐/OBS，Win/Mac/Linux，USB或Wi-Fi连接，无需云账号。来源 @Ylj158852。"
     },
     {
       "id": 123,
@@ -15787,6 +15853,17 @@
       "notes": "62分：多家报道+HF/官方仓库证实，2026-11-16发布，FastFrames-S 1.3B单帧36ms、FastFrames-L 14B，权重HF、代码github.com/apple-aiml-research/ml-fastframes，社区HF Space可浏览器免费试；注意研究许可不可商用、官方代码需Linux+英伟达CUDA 12.8，Mac跑不动。来源25/可验证20/价值12/时效5/风险0。"
     },
     {
+      "id": 1592,
+      "title": "Magic NTFS for Mac：免费Basic版，Mac读写NTFS硬盘（官网免费）",
+      "url": "https://x.com/Javary324/status/2128713682888884323",
+      "author": "Javary324",
+      "category": "软件工具",
+      "score": 62,
+      "expiry_date": null,
+      "value": "官网免费Basic版；Mac读写NTFS硬盘",
+      "notes": "62分。官网amagicsoft.com/magic-ntfs-for-mac证实：Basic版免费（Free forever，$0，无需信用卡），Mac上读写NTFS硬盘，Finder直接改；v1.1.8，2026-11-30发布，macOS 13+。付费终身版$14.95。来源 @Javary324。"
+    },
+    {
       "id": 435,
       "title": "免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录）",
       "url": "https://x.com/OnlyJettTian/status/2122977708162375817",
@@ -16296,5 +16373,5 @@
   "scoring": "满分100（来源30/可验证25/价值20/时效15/风险10），60+进册，85+值得马上看",
   "source": "收集册空间 x-yang-mao-tie-zi-shou-ji（listposts 全量）",
   "sync": "本侧每小时单向同步到 stdymt/x-wool-relay，只读镜像",
-  "updated_at": "2026-12-04T13:52:47+08:00"
+  "updated_at": "2026-12-04T14:53:38+08:00"
 }
