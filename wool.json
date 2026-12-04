@@ -1,5 +1,5 @@
 {
- "count": 1517,
+ "count": 1520,
  "items": [
   {
    "id": 651,
@@ -10804,6 +10804,17 @@
    "notes": "72分：官方帮助页+多家报道证实，obsidianmd/obsidian-skills，MIT，约5.4万星，7个技能（Markdown/Bases/Canvas/CLI/Headless/Defuddle/Knap），npx skills add一句话装，Claude Code/ChatGPT/Codex/Cursor/Gemini CLI等通用；来源30/可验证25/价值12/时效5/风险0。"
   },
   {
+   "id": 1624,
+   "title": "12月4日晚间羊毛速报｜12项免费福利：阶跃星辰科研助力、Evalship、Pitch、eSIM、云电脑",
+   "url": "https://x.com/lovethelife2333/status/2128899061319111017",
+   "author": "lovethelife2333",
+   "category": "其他",
+   "score": 72,
+   "expiry_date": "2026-12-06",
+   "value": "12条汇总：阶跃星辰科研助力、Evalship每月25万评测事件、Pitch 500 credits、Eskimo/Jetpac eSIM、天翼云电脑、App限免",
+   "notes": "72分。12条汇总：阶跃星辰StepThesis科研助力计划经澎湃新闻证实（12-04启动，高校/科研院所/企业研究机构+高中生可申请，专属模型API额度，3分钟表单、审核1-3工作日）；其余子项以帖面为准、未逐一核实。注意：Bivia为决策模型非聊天模型；ChainReactors开源守护计划与在册id1601同一项目；ChatGPT Plus Dots须Plus订阅；天翼云电脑截止时间未确认；TRAE MiniMax限免12-06 23:59截止。"
+  },
+  {
    "id": 550,
    "title": "搬瓦工大阪 Equinix Ultra：$49.99/月，2核2G/40G SSD/500G流量（延迟与流媒体说法未证实）",
    "url": "https://x.com/fwqgo_com/status/2123634943838564863",
@@ -16150,6 +16161,28 @@
    "notes": "62分（来源20/可验证18/价值12/时效7/风险5）：x_thread读原帖全文证实，复星证券（Fosun Wealth）限时加码：12月4日-20日成功开户并净入金大于1万港币，官方限时加送188港币现金券（留存5个工作日后发放）；开户入金1万港币以上还享港股/美股/期权终身0佣，美债0平台0托管费；入金2万港币起还有额外现金券。注意：开户必须有港卡；帖主另返300港币为个人返现（用邀请码2EVBCS开户、入金1万留存7天以上找帖主登记），不计入官方福利。"
   },
   {
+   "id": 1623,
+   "title": "虚拟3D头像打印机开源直播程序：抖音直播间评论/点赞/送礼触发打印（MIT，337星）",
+   "url": "https://x.com/lovethelife2333/status/2128904561591234727",
+   "author": "lovethelife2333",
+   "category": "软件工具",
+   "score": 62,
+   "expiry_date": null,
+   "value": "MIT开源免费；抖音直播间虚拟3D头像打印机，评论/点赞/送礼触发打印，附零基础视频教程",
+   "notes": "62分。GitHub仓库页核实：rhfbgfgfdg999999/3d-printer-live，337星、MIT、2026-10-31建库、42提交；Three.js模拟3D打印机联动抖音直播间互动（评论打印观众头像、点赞触发、送礼大尺寸优先排队），OBS竖屏采集，附B站零基础视频教程；需电脑+直播权限，收益靠观众打赏、无保底。"
+  },
+  {
+   "id": 1625,
+   "title": "Moss Private Beta早鸟：最高1万+USDT与OG Pass NFT抽奖（免费参与，12-20截止）",
+   "url": "https://t.me/airdropfind/130282",
+   "author": "Airdrop Finder",
+   "category": "免费额度",
+   "score": 62,
+   "expiry_date": "2026-12-20",
+   "value": "免费参与抽奖：最高1万+USDT与限量OG Pass NFT，须连X+关注+进TG群+发分享卡",
+   "notes": "62分。x_thread读官方X帖全文证实：MossAI_Official 12-04发布Private Beta早鸟活动，奖励最高1万+USDT与限量OG Pass NFT，12月20日12:00 UTC截止；参与免费：连接X、关注官方、加入TG群、发布分享卡进入抽奖。注意：抽奖制非人人有奖，奖池分配方式未公布；新项目。"
+  },
+  {
    "id": 435,
    "title": "免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录）",
    "url": "https://x.com/OnlyJettTian/status/2122977708162375817",
@@ -16692,5 +16725,5 @@
  "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
  "source": "X 羊毛自动化收集 + 人工审计",
  "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
- "updated_at": "2026-12-05T00:52:49+08:00"
+ "updated_at": "2026-12-05T02:52:00+08:00"
 }
