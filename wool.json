@@ -1,5 +1,5 @@
 {
-  "count": 1463,
+  "count": 1465,
   "items": [
     {
       "id": 651,
@@ -1474,17 +1474,6 @@
       "expiry_date": "2026-12-24",
       "value": "Coding Plan额度翻倍一个月，Lite/Pro/Max全覆盖",
       "notes": "87分（来源28/可验证24/价值13/时效13/风险9）。智谱AI开放文档套餐概览证实：限时活动11月24日至12月24日，调用GLM-5.3-Flash所产生的消耗全部按原抵扣系数的50%结算，即可用额度为原来的2倍；系数表显示Flash（含视觉理解MCP）输入2.3→1.15、缓存输入0.56→0.28、输出8→4；“所有套餐均支持GLM-5.4、GLM-5.3、GLM-5.3-Flash”，Lite/Pro/Max全覆盖、无需另领。注意：非高峰时段本身也按50%抵扣（高峰为周一至周五14:00—18:00），活动与非高峰是否叠加页面未说明。X原帖403未读到全文，以官方文档核实。85+二审由本次官方核实完成。"
-    },
-    {
-      "id": 1040,
-      "title": "SafePal黑五：满$200减$20/满$400减$50，码BFCM2026再享85折（至12-03）",
-      "url": "https://x.com/Ciciyingying/status/2125879501200781555",
-      "author": "Ciciyingying",
-      "category": "订阅优惠",
-      "score": 87,
-      "expiry_date": "2026-12-03",
-      "value": "满减+85折三重叠加；适用全部硬件钱包及配件；中国能否直邮未证实",
-      "notes": "87分（来源27/可验证22/价值16/时效14/风险8）。属实：SafePal官方黑五博客（2026-11-20发布）确认Black Friday & Cyber Monday Mega Sale，2026-11-20 8:00 UTC至12-03 23:59 UTC。折扣三重叠加：满$200自动减$20、满$400自动减$50；折扣码BFCM2026结账时全单再享额外15% OFF（官网示例：满$200先减$20至$180，再用码减15%）。另有每日抽奖（活动14天每天1名LUCKYSTAR得50% OFF专属码，参与方式为关注@SafePal并转发/点赞/评论其置顶黑五帖）与下单抽奖（2份GTA 6）。适用范围为所有SafePal硬件钱包及配件，博客未列具体单品折后价。是否全球包邮/中国可买：官网运费政策未列中国大陆（列出美国$15、加拿大$13、英国/法国/意大利/德国$11、西班牙$10，买2件以上免标准运费；未列出国家须在结账时确认），中国大陆能否直邮未证实。85+二审由本次官方核实完成。来源：https://www.safepal.com/en/blog/bf-cm-deals"
     },
     {
       "id": 1176,
@@ -12894,6 +12883,17 @@
       "notes": "68分。GitHub we-promise/sure 实测 18,966 星、2026-12-03 仍更新；原 Maybe Finance（近 100 万美元开发后开源）社区维护版；现金流、净资产、支出流向同一面板，支持 Docker 部署、AI 助手问账、Claude 读取账目接口；来源 @tantanyuli。"
     },
     {
+      "id": 1568,
+      "title": "Tether QVAC 开源 VisionPsy2 端侧视觉模型：490M/850M，Apache-2.0，手机可跑",
+      "url": "https://x.com/BlockInsight214/status/2128617273195724913",
+      "author": "BlockInsight214",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "开源免费，Apache-2.0；490M/850M 端侧视觉模型，手机/树莓派可跑",
+      "notes": "68分。x_thread 全文 + HF 官方博客（2026-12-03）与多家报道证实：Tether AI Research（QVAC）开源 VisionPsy2 端侧视觉语言模型，490M 与 850M 两档，Apache-2.0，safetensors + GGUF（Q4/Q8），Transformers/vLLM/llama.cpp/QVAC SDK 可跑，GitHub tether-ai-research/qvac-visionpsy2；官方称 850M 在 26 项基准平均 69.30、4B 以下最优（自评，未经独立复核）。来源 @BlockInsight214。"
+    },
+    {
       "id": 1,
       "title": "Muse 注册门槛放宽？邮箱注册，部分用户免绑卡",
       "url": "https://x.com/Lovislexus/status/2119475670468415544",
@@ -14445,6 +14445,17 @@
       "notes": "65分。Mistral 2026-12-02 官宣：生成内容水印标记 + C2PA 签名元数据，检测工具包括 API 与公开检测页 mistral.ai/verify，免登录上传文件/粘贴文本即可查；Vibe 默认开启、API 默认关闭；检测为统计方法，长文本更可靠，仅查 Mistral 自家标记。官方博客证实。来源 @Lniosytest。"
     },
     {
+      "id": 1570,
+      "title": "Cinematic Skill：Agent 调用做 90 秒纪录片，开源免费（MIT，1325 星）",
+      "url": "https://x.com/tantanyuli/status/2128624822989291834",
+      "author": "tantanyuli",
+      "category": "软件工具",
+      "score": 65,
+      "expiry_date": null,
+      "value": "开源免费，MIT；Agent 自动做纪录片/科普片，Claude Code 等可用",
+      "notes": "65分。x_thread 全文 + GitHub Moh4696/cinematic-skill 核实：MIT 开源 Agent Skill，1325 星、217 fork；一句话让 Agent 写脚本、配音、找公有领域老照片、代码逐帧绘画面（Skia），92 秒 1080p 约 6 分钟（16GB 笔记本）；支持 Claude Code/Codex/Cursor/Gemini CLI。来源 @tantanyuli。"
+    },
+    {
       "id": 123,
       "title": "DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90",
       "url": "https://x.com/fwqgo_com/status/2120313054583988549",
@@ -15633,6 +15644,17 @@
       "notes": "62分。NodeSeek原帖全文证实：Nodaroo免费VPS之后新上伪root Docker机，仅荷兰阿姆斯特丹可选，开机不带IPv4/IPv6、走NAT IPv4访问，需代理要加Extra Port；实测安不上Tailscale；配置2核EPYC-Genoa/3.8G内存/50G盘，硬件跑分89087；直连注册free.nodaroo.com（帖内另有aff链接）；聊天送积分尚未恢复。与在册id1488（Nodaroo免费VPS）不同：本条是新上的Docker机形态。来源 NodeSeek官方频道/白嫖福利推送同帖转发。"
     },
     {
+      "id": 1569,
+      "title": "Google DeepMind 开源单细胞预测模型 CellGemma（Apache-2.0）",
+      "url": "https://x.com/KOF97AI/status/2128625485035065486",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 62,
+      "expiry_date": null,
+      "value": "开源免费，Apache-2.0；单细胞药物筛选科研模型，需工作站 GPU",
+      "notes": "62分。x_thread 全文 + DeepMind 官方博客（2026-12-01）与 HF google/cellgemma-e4b 核实：基于 Gemma 4 E4B 的开源单细胞预测基础模型，Apache-2.0，5.64 亿细胞状态训练、近 2 万基因专用 token；官方称单张工作站 GPU 可跑大规模虚拟筛选；科研工具、非通用聊天模型，普通人勿作医疗用途。来源 @KOF97AI。"
+    },
+    {
       "id": 435,
       "title": "免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录）",
       "url": "https://x.com/OnlyJettTian/status/2122977708162375817",
@@ -16098,5 +16120,5 @@
   "scoring": "满分100（来源30/可验证25/价值20/时效15/风险10），60+进册，85+值得马上看",
   "source": "收集册空间 x-yang-mao-tie-zi-shou-ji（listposts 全量）",
   "sync": "本侧每小时单向同步到 stdymt/x-wool-relay，只读镜像",
-  "updated_at": "2026-12-04T07:44:44+08:00"
+  "updated_at": "2026-12-04T08:50:38+08:00"
 }
