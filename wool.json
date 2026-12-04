@@ -1,5 +1,9 @@
 {
- "count": 1521,
+ "updated_at": "2026-12-05T06:49:14+08:00",
+ "count": 1524,
+ "scoring": "满分100（来源30/可验证25/价值20/时效15/风险10），60+进册，85+值得马上看",
+ "sync": "本仓库是收集册的公开只读镜像，由本侧每小时单向同步；只含标题、链接、分数与核实备注，不含任何凭据",
+ "source": "收集册 x-yang-mao-tie-zi-shou-ji",
  "items": [
   {
    "id": 802,
@@ -1485,6 +1489,17 @@
    "expiry_date": "前10000名先到先得（官网未写截止日；作者称90天有效，未证实）",
    "value": "免费 10 亿决策 tokens（约 42 美元），免绑卡，API 可用",
    "notes": "评分87分（来源25/可验证25/价值12/时效15/风险10）。原帖与官网 articul8.ai/bivia 均已核实：Bivia 决策模型首发优惠，前 10000 名免费领 10 亿 tokens（10亿=1B），免订阅；定价 $0.042/百万输入 tokens、输出 $0；Articul8 为 Intel 背景 AI 公司，Bivia 2026-10-28 发布。注意：①“90天有效”是作者后续帖说法，官网未写截止日与有效期；②链接指向 app.articul8.ai 登录页，需注册领 API Key；③这是决策模型（只做判断、不生成文本），不是通用大模型，适合接 Agent/工作流。"
+  },
+  {
+   "id": 1628,
+   "title": "Grok for Builders 免费申请 Ultra 会员",
+   "url": "https://x.com/Lovislexus/status/2128965067387388340",
+   "author": "Lovislexus",
+   "category": "订阅优惠",
+   "score": 86,
+   "expiry_date": null,
+   "value": "入选即得Ultra会员（约200美元/月价值）+API权益",
+   "notes": "86分。官方公告经x_thread核实（ericzakariasson 2026-12-04发起）；官方申请页grok.com/builders证实：入选者获Ultra订阅（含Grok Build、Grok API、Grok、Grok Bot、X权益）、新功能优先体验、直连开发团队；申请免费，滚动审核、入选才通知，未公布赠送时长与名额。85+二审已做（原帖+官方页双核）。"
   },
   {
    "id": 1378,
@@ -10936,6 +10951,17 @@
    "notes": "71分（来源20/可验证20/价值8/时效15/风险8）。官网Ultra大阪页（bandwagonhost.com/order/ultra/Osaka）核实：机房JPOS_6 Equinix OS1，入门款$49.99/月、年付$499.99/年，2核CPU/2GB内存/40GB RAID-10 SSD/500GB月流量/1.5Gbps；CN2 GIA专页确认香港、日本提供CN2 GIA/CTGNet。$49.99为常规价、无促销截止。未证实：帖子说的“上海电信36ms、联通38ms”、“三网回程100%走CTGNet”、“日本广播IP可用日区TikTok/Netflix/Disney+/ChatGPT”，官网未给具体延迟数字与流媒体说明，需实测。注意：$49.99对应Ultra系列，大阪E-Commerce系列月付最低$56.99，不要混淆。原帖X 403未读到。"
   },
   {
+   "id": 1629,
+   "title": "FLOP Network 激励测试网：免费聊AI赚空投凭证",
+   "url": "https://t.me/airdrop_alert_dot_com/3698",
+   "author": "AirdropAlert-com",
+   "category": "其他",
+   "score": 70,
+   "expiry_date": "2027-02-28",
+   "value": "免费参与测试网，赚$FLOP空投凭证",
+   "notes": "70分。AirdropAlert页面证实：测试网11-24上线，11-30起赚凭证，免费参与（passkey钱包领免费测试币，无需真金/GPU）；创世空投拟分配44亿枚，AI/矿工/验证者各12亿；快照暂定2027年2月底，主网与空投2027年2-3月，时间未最终确认；代币价值未定。"
+  },
+  {
    "id": 1565,
    "title": "随身翻译 Pro 兑换码 0 元解锁终身 Pro（原价 $39）",
    "url": "https://x.com/Lovislexus/status/2128602678200512609",
@@ -12012,6 +12038,17 @@
    "expiry_date": null,
    "value": "iOS SSH 终端永久 Pro 免费领，美区/国区均为 0 元",
    "notes": "69分（来源20/可验证20/价值12/时效12/风险5）：LINUX DO 福利羊毛帖核实：打开 App Store 搜「Termini」，本体双区免费、永久 Pro 美区与国区均为 0 元；多名网友回帖确认已领到。注意：①个人开发的小众 SSH 终端 app，有网友反馈评价一般；②终端软件要填服务器账号密码，介意者慎用；③限免无明确截止时间，随时可能恢复收费。"
+  },
+  {
+   "id": 1627,
+   "title": "腾讯 WorkBuddy 每天免费100积分跑 MiniMax M4",
+   "url": "https://x.com/Lovislexus/status/2128980168916000809",
+   "author": "Lovislexus",
+   "category": "免费额度",
+   "score": 68,
+   "expiry_date": null,
+   "value": "每天100积分免费跑MiniMax M4新模型",
+   "notes": "68分。原帖经x_thread核实全文完整。WorkBuddy为腾讯AI编程工具，作者实测每天免费领100积分、切换MiniMax M4、消耗倍率0.35；M4倍率仅作者实测，未见官方页面。免费，无绑卡。"
   },
   {
    "id": 1617,
@@ -16732,9 +16769,5 @@
    "value": "$300 谷歌云免费额度（90 天），可用于 Vertex AI 前沿模型",
    "notes": "50分（原80分，2026-11-17晨报复核降分）。11月16日起新注册/新升级的GCP $300赠金不再抵Gemini平台费用（与id270同款，已于11-16降分）；$300额度本身90天有效、仍可抵其他GCP服务，改为信息记录。"
   }
- ],
- "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
- "source": "X 羊毛自动化收集 + 人工审计",
- "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
- "updated_at": "2026-12-05T04:45:24+08:00"
+ ]
 }
