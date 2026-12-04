@@ -2,12 +2,13 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-04T07:44:44+08:00　|　条目数：1463　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-04T08:50:38+08:00　|　条目数：1465　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-04 07:40 晨报轮：2 条）
+## 本轮新增（2026-12-04 08:40 轮：3 条）
 
-- 78 | Google AI Pro 港区黑五：首 3 个月每月 HK$40（原价 HK$158），年缴首年 HK$1,188 | newmobilelife | https://www.newmobilelife.com/2026/11/28/google-ai-black-friday-new-users/
-- 62 | Nodaroo免费Docker机上线：伪root、阿姆斯特丹、NAT访问（2核/3.8G/50G） | NodeSeek官方频道 | https://t.me/nodeseekc/1055154
+- 68 | Tether QVAC 开源 VisionPsy2 端侧视觉模型：490M/850M，Apache-2.0，手机可跑 | BlockInsight214 | https://x.com/BlockInsight214/status/2128617273195724913
+- 65 | Cinematic Skill：Agent 调用做 90 秒纪录片，开源免费（MIT，1325 星） | tantanyuli | https://x.com/tantanyuli/status/2128624822989291834
+- 62 | Google DeepMind 开源单细胞预测模型 CellGemma（Apache-2.0） | KOF97AI | https://x.com/KOF97AI/status/2128625485035065486
 
 ## 全部条目（按分数从高到低）
 
@@ -147,7 +148,6 @@
 | 87 | Google 官方开源 gemini-api-cli：终端免费调 Gemini API（需 API Key，免费层） | KOF97AI | https://x.com/KOF97AI/status/2125438201762652238 |
 | 87 | RackNerd黑五2.5GB KVM VPS $27.98/年终身续费 | fwqgo_com | https://x.com/fwqgo_com/status/2125522379594146185 |
 | 87 | 智谱Coding Plan：GLM-5.3-Flash消耗按50%结算（11-24至12-24，额度翻倍） | Lniosytest | https://x.com/Lniosytest/status/2125558474411221340 |
-| 87 | SafePal黑五：满$200减$20/满$400减$50，码BFCM2026再享85折（至12-03） | Ciciyingying | https://x.com/Ciciyingying/status/2125879501200781555 |
 | 87 | Hetzner推理API实验期免费至12-08（Qwen3.6-35B/Qwen3.8-27B） | BlockInsight214 | https://x.com/BlockInsight214/status/2126547383496401163 |
 | 86 | RackNerd 2026 黑五：VPS 最低 $15.98/年、终身续费同价（帖子说的 $7.99/年不属实） | NodeSeek官方频道 | https://t.me/nodeseekc/1019919 |
 | 86 | 币安Agent ID黑客松：奖池6万USDC，20个项目+20名社区作者获奖，截止12-09 | OnlyJettTian | https://x.com/OnlyJettTian/status/2123712201823600724 |
@@ -1185,6 +1185,7 @@
 | 68 | apple-design-skill：苹果123页设计规范打包成Skill（5139星，MIT） | OnlyJettTian | https://x.com/OnlyJettTian/status/2128477099610800357 |
 | 68 | Forma：1.7MB Rust 3D 建模引擎，专为 AI Agent 设计（开源） | lovethelife2333 | https://x.com/lovethelife2333/status/2128479499327041946 |
 | 68 | Sure 开源个人记账理财应用：现金流/净资产汇总面板（18.9k Star） | tantanyuli | https://x.com/tantanyuli/status/2128503271937691987 |
+| 68 | Tether QVAC 开源 VisionPsy2 端侧视觉模型：490M/850M，Apache-2.0，手机可跑 | BlockInsight214 | https://x.com/BlockInsight214/status/2128617273195724913 |
 | 67 | Muse 注册门槛放宽？邮箱注册，部分用户免绑卡 | Lovislexus | https://x.com/Lovislexus/status/2119475670468415544 |
 | 67 | 京东PLUS 1积分+0.1元兑智谱AI会员周卡（5000积分，约2000万+tokens） | NodeSeek官方频道 | https://t.me/nodeseekc/999068 |
 | 67 | Plasma One 会员调整 11 月 11 日生效：免费 Core 11 月 16 日到期降级（返现口径待官方确认） | mjjwiki | https://x.com/mjjwiki/status/2120142277171667356 |
@@ -1326,6 +1327,7 @@
 | 65 | 亚马逊开源1.1T大模型Ergo权重：1M上下文，Bedrock $1/百万tokens | KOF97AI | https://x.com/KOF97AI/status/2128529962894504229 |
 | 65 | Ai2开源4B深度研究智能体DR Tulu 2（Apache-2.0，HF可下载） | KOF97AI | https://x.com/KOF97AI/status/2128513982827053533 |
 | 65 | Mistral 官方 AI 内容检测页 mistral.ai/verify：免登录查水印与 C2PA 标记 | Lniosytest | https://x.com/Lniosytest/status/2128546053620473940 |
+| 65 | Cinematic Skill：Agent 调用做 90 秒纪录片，开源免费（MIT，1325 星） | tantanyuli | https://x.com/tantanyuli/status/2128624822989291834 |
 | 64 | DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90 | fwqgo_com | https://x.com/fwqgo_com/status/2120313054583988549 |
 | 64 | 华为云免费小鸡：每天签到做任务攒积分换代金券续费（基本无限续费） | 白嫖福利推送 | https://t.me/baipiaofl/64679 |
 | 64 | Altare 免费云：Minecraft/应用托管 4GB 内存免费（帖子说的 6G 内存+10G 硬盘不属实） | 白嫖福利推送 | https://t.me/baipiaofl/65436 |
@@ -1434,6 +1436,7 @@
 | 62 | MatrixMedia 开源多平台视频分发工具：8 平台自动发布，支持 CLI/MCP | tantanyuli | https://x.com/tantanyuli/status/2128487920759976428 |
 | 62 | 墨观 Inkstone：526 种中国传统色开源配色主题（VS Code/Zed/Ghostty 等） | tantanyuli | https://x.com/tantanyuli/status/2128548822468943995 |
 | 62 | Nodaroo免费Docker机上线：伪root、阿姆斯特丹、NAT访问（2核/3.8G/50G） | NodeSeek官方频道 | https://t.me/nodeseekc/1055154 |
+| 62 | Google DeepMind 开源单细胞预测模型 CellGemma（Apache-2.0） | KOF97AI | https://x.com/KOF97AI/status/2128625485035065486 |
 | 61 | 免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录） | OnlyJettTian | https://x.com/OnlyJettTian/status/2122977708162375817 |
 | 61 | ChatGPT Plus 菲区：App Store 内购 ₱999/月（约 $15.7），官网网页版 $20/月 | Lovislexus | https://x.com/Lovislexus/status/2123604744799432805 |
 | 61 | DotDotNetworks 美西三网精品网 $15.9/月 | fwqgo_com | https://x.com/fwqgo_com/status/2124042629503435166 |
