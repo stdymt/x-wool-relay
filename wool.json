@@ -1,5 +1,5 @@
 {
-  "count": 1478,
+  "count": 1481,
   "items": [
     {
       "id": 651,
@@ -16205,6 +16205,39 @@
       "notes": "60分：大佬论坛原帖全文证实，2026-12-03至2026-12-31，Baixiong-Free模型调用全免、无限调用、不限速、不限量，注册用户登录控制台取Key即用；注意第三方聚合平台、具体包含哪些模型未列明、禁刷量封号。来源20/可验证20/价值10/时效5/风险5。与在册白熊Hy4-Flash-Free不同活动。"
     },
     {
+      "id": 1584,
+      "title": "大马 YouTrip 开卡攻略",
+      "url": "https://t.me/nodeseekc/1055739",
+      "author": "NodeSeek官方频道",
+      "category": "金融卡券",
+      "score": 60,
+      "expiry_date": null,
+      "value": "邀开卡消费10RM返15RM，支付宝3%返现",
+      "notes": "60分。NodeSeek原帖全文证实：大马YouTrip开卡攻略，需马来手机号+中国护照+马来地址银行账单；一张实体卡一张虚拟卡；Wise/TNG充值0手续费；邀请开卡后消费10RM返15RM；可绑钱包/支付宝，支付宝消费明确3%返现；邀请码ub3gmvbd。门槛较高，含邀请码。"
+    },
+    {
+      "id": 1585,
+      "title": "【自制工具】余值：算小鸡还值多少钱 + 动态交易卡片",
+      "url": "https://t.me/baipiaofl/67475",
+      "author": "白嫖福利推送",
+      "category": "软件工具",
+      "score": 60,
+      "expiry_date": null,
+      "value": "免费工具，无需注册",
+      "notes": "60分。NodeSeek原帖全文证实：免费VPS剩余价值计算器 432199.xyz，算剩余价值/溢价/交易费用/汇率/拼车分摊，交易卡片贴进帖子后每天自动更新；全部浏览器本地计算，不注册、不上传、不收集。"
+    },
+    {
+      "id": 1586,
+      "title": "分享一个目前免费的中转站，现在只有国模",
+      "url": "https://t.me/nodeseekc/1055823",
+      "author": "NodeSeek官方频道",
+      "category": "免费额度",
+      "score": 60,
+      "expiry_date": null,
+      "value": "GitHub注册送30额度，每日签到",
+      "notes": "60分。NodeSeek原帖全文证实：免费中转站，TG入口 t.me/gwai893；GitHub注册送30额度，每日签到也有；目前只有国模（DeepSeek 4.1-flash、GLM-5.3-flash），站主说明天上GPT；免费、无卡。"
+    },
+    {
       "id": 173,
       "title": "蚂蚁百灵 Ling-3.2-flash API 上线前两周免费：560B 多模态、1M 上下文（约 11 月 19–20 日截止）",
       "url": "https://x.com/Lovislexus/status/2120776562320847046",
@@ -16263,5 +16296,5 @@
   "scoring": "满分100（来源30/可验证25/价值20/时效15/风险10），60+进册，85+值得马上看",
   "source": "收集册空间 x-yang-mao-tie-zi-shou-ji（listposts 全量）",
   "sync": "本侧每小时单向同步到 stdymt/x-wool-relay，只读镜像",
-  "updated_at": "2026-12-04T12:52:14+08:00"
+  "updated_at": "2026-12-04T13:52:47+08:00"
 }
