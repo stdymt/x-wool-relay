@@ -2,11 +2,12 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-04T22:06:53+08:00　|　条目数：1512　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-04T22:52:12+08:00　|　条目数：1514　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-04 21:40 轮）
+## 本轮新增（2026-12-04 22:40 轮）
 
-- 68分 | 免费eSIM羊毛汇总：Jetpac/Eskimo/Nomad仍可领，新增Roamless/Red Bull Mobile/Kolet/GigSky×Visa/FlexiRoam×MC（Firsty中国区免费档12-04起暂停） | 白嫖福利推送 | https://t.me/baipiaofl/67534
+- 65分 | anidoodle开源代码视频制作Skill | tantanyuli | https://x.com/tantanyuli/status/2128839739209871664
+- 62分 | Sakutto开源本地翻译扩展 | tantanyuli | https://x.com/tantanyuli/status/2128855090463203345
 
 ## 全部条目（按分数从高到低）
 
@@ -1362,6 +1363,7 @@
 | 65 | Kandinsky ImageSR 2.0：MIT开源单步超分，×4放大约4秒（HF模型卡证实） | KOF97AI | https://x.com/KOF97AI/status/2128782745010868653 |
 | 65 | Jane Street开源socratic-tutor：把大模型变成苏格拉底式私人导师（MIT，约9700星） | tantanyuli | https://x.com/tantanyuli/status/2128809036963262536 |
 | 65 | Ai2开源Molmo 3视觉语言模型：4B/8B，3D空间感知，Apache-2.0 | KOF97AI | https://x.com/KOF97AI/status/2128801110102012376 |
+| 65 | anidoodle开源代码视频制作Skill | tantanyuli | https://x.com/tantanyuli/status/2128839739209871664 |
 | 64 | DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90 | fwqgo_com | https://x.com/fwqgo_com/status/2120313054583988549 |
 | 64 | 华为云免费小鸡：每天签到做任务攒积分换代金券续费（基本无限续费） | 白嫖福利推送 | https://t.me/baipiaofl/64679 |
 | 64 | Altare 免费云：Minecraft/应用托管 4GB 内存免费（帖子说的 6G 内存+10G 硬盘不属实） | 白嫖福利推送 | https://t.me/baipiaofl/65436 |
@@ -1476,6 +1478,7 @@
 | 62 | Magic NTFS for Mac：免费Basic版，Mac读写NTFS硬盘（官网免费） | Javary324 | https://x.com/Javary324/status/2128713682888884323 |
 | 62 | Claude 101：24篇免费Claude教程合集，从入门到进阶（claude101.com） | Lovislexus | https://x.com/Lovislexus/status/2128783878173151689 |
 | 62 | Clipy：开源AI录屏工具，录屏转文字+截图交给Claude/Codex分析（Apache-2.0） | Ylj158852 | https://x.com/Ylj158852/status/2128814076390175003 |
+| 62 | Sakutto开源本地翻译扩展 | tantanyuli | https://x.com/tantanyuli/status/2128855090463203345 |
 | 61 | 免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录） | OnlyJettTian | https://x.com/OnlyJettTian/status/2122977708162375817 |
 | 61 | ChatGPT Plus 菲区：App Store 内购 ₱999/月（约 $15.7），官网网页版 $20/月 | Lovislexus | https://x.com/Lovislexus/status/2123604744799432805 |
 | 61 | DotDotNetworks 美西三网精品网 $15.9/月 | fwqgo_com | https://x.com/fwqgo_com/status/2124042629503435166 |
