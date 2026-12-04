@@ -1,5 +1,5 @@
 {
-  "count": 1488,
+  "count": 1492,
   "items": [
     {
       "id": 651,
@@ -12960,6 +12960,28 @@
       "notes": "68分。GitHub仓库页证实cursor/plugins 21458星，Cursor官方插件库，156个插件：Gmail/日历/X/Playwright/Orchestrate等多Agent并行，插件市场直接装；MIT开源。来源 @Ylj158852。"
     },
     {
+      "author": "tantanyuli",
+      "category": "软件工具",
+      "expiry_date": null,
+      "id": 1595,
+      "notes": "68分。x_thread全文+GitHub仓库页证实：WhiteTowerAI/ohmygame 5220星、Apache-2.0，3095次提交；开源AI游戏开发工作室，Agent出设计方案+生成素材+写代码+自我试玩修复+发布成链接，Godot/Unity/Blender插件，可发微信/抖音小游戏/TapTap；模型需自备Key，beta阶段。来源 @tantanyuli。",
+      "score": 68,
+      "title": "OhMyGame：开源AI游戏工作室，描述需求出设计+素材+代码+发布链接（Apache-2.0，5220星）",
+      "url": "https://x.com/tantanyuli/status/2128747632000487587",
+      "value": "开源免费，Apache-2.0；AI做游戏全流程，5220星"
+    },
+    {
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "expiry_date": null,
+      "id": 1596,
+      "notes": "68分。x_thread全文+IBM官方博客（2026-11-30）+HF模型卡证实：ibm-granite/granite-docling-v2-2b与500m，Apache-2.0；单步把整页转结构化DocLang（标题/表格/公式/代码/图注+坐标），可导出Markdown/HTML/JSON；2B版95.8分、约10页/秒（H100官方自测），500M版94.0分；支持Transformers/vLLM/MLX。来源 @KOF97AI。",
+      "score": 68,
+      "title": "IBM开源文档解析模型Granite Docling V2：整页转结构化DocLang（Apache-2.0）",
+      "url": "https://x.com/KOF97AI/status/2128760425873596495",
+      "value": "开源免费，Apache-2.0；整页文档转结构化标记，2B/500M"
+    },
+    {
       "id": 1,
       "title": "Muse 注册门槛放宽？邮箱注册，部分用户免绑卡",
       "url": "https://x.com/Lovislexus/status/2119475670468415544",
@@ -14630,6 +14652,28 @@
       "expiry_date": null,
       "value": "开源免费，MIT；旧手机变桌面控制屏，124个小组件",
       "notes": "65分。GitHub仓库页证实ersinkoc/phonebox 11545星、MIT，984次提交；旧手机变电脑第二块控制屏，124个小组件+30模板，实时显示CPU/GPU/内存/网速、Claude/Codex等AI会话状态，可控音量/音乐/OBS，Win/Mac/Linux，USB或Wi-Fi连接，无需云账号。来源 @Ylj158852。"
+    },
+    {
+      "author": "tantanyuli",
+      "category": "软件工具",
+      "expiry_date": null,
+      "id": 1594,
+      "notes": "65分。x_thread全文+GitHub仓库页证实：harshsinghsv/swiftdl 861星、MIT，115次提交；免费开源下载器，多连接并行（最高32条）、断点续传、浏览器插件接管下载、视频站4K下载、种子/磁力链接，Win/Mac/Linux均有安装包；2026-10-30创建。来源 @tantanyuli。",
+      "score": 65,
+      "title": "SwiftDL：免费开源多连接下载器，断点续传+视频下载（MIT，861星）",
+      "url": "https://x.com/tantanyuli/status/2128762983061057609",
+      "value": "开源免费，MIT；多连接并行下载+断点续传，Win/Mac/Linux"
+    },
+    {
+      "author": "Ylj158852",
+      "category": "软件工具",
+      "expiry_date": null,
+      "id": 1597,
+      "notes": "65分。x_thread全文+GitHub仓库页证实：Drakkar-Software/OctoBot 7017星、GPL-3.0，6074次提交，2018年创建；免费开源量化交易机器人，网格/DCA/TradingView/AI策略，支持Binance/Coinbase/MEXC/Hyperliquid等15+交易所，回测+模拟盘；注意可接实盘交易、须自担资金风险。来源 @Ylj158852。",
+      "score": 65,
+      "title": "OctoBot：开源量化交易机器人，网格/DCA/TradingView策略自部署（GPL-3.0，7017星）",
+      "url": "https://x.com/Ylj158852/status/2128747121197355411",
+      "value": "开源免费，GPL-3.0；量化交易机器人，7017星"
     },
     {
       "id": 123,
@@ -16370,8 +16414,8 @@
       "notes": "50分（来源20/可验证20/价值5/时效0/风险5；2026-11-16 晨报复核降分）。多家来源（dev.to、agentstacklist、hashnode、medium）引述 Google Cloud 官方文档原文证实：自 2026 年 11 月 16 日起，新注册免费试用或升级为付费账号的 $300 迎新赠金将不再抵扣 Gemini platform（Vertex AI）服务；关键在“注册+升级”都要在 11 月 16 日前完成——11 月 16 日前注册、但之后才点升级付费的，同样失去抵扣资格；升级不扣掉赠金，$300 仍保留 90 天有效期、优先抵扣。注意：①AI Studio 里的 Gemini API 本来就不在 $300 覆盖内（2026 年 3 月起排除），只走 Vertex AI 这条路；②仅限从未付费的新用户；③试用期不能加 GPU、用 Marketplace、提配额；④本轮未直接打开 Google Cloud 官方免费条款页原文，以上引述以官方页为准。原帖：x.com/KOF97AI/status/2121627082858106965。复核更新 2026-11-16：截止日已到，Vertex AI 抵扣已停止，$300 本身仍可抵其他 GCP 服务 90 天，本条改为信息记录。"
     }
   ],
-  "scoring": "满分100（来源30/可验证25/价值20/时效15/风险10），60+进册，85+值得马上看",
-  "source": "收集册空间 x-yang-mao-tie-zi-shou-ji（listposts 全量）",
-  "sync": "本侧每小时单向同步到 stdymt/x-wool-relay，只读镜像",
-  "updated_at": "2026-12-04T15:48:44+08:00"
+  "scoring": "满分 100：来源 30 / 可验证 25 / 价值 20 / 时效 15 / 风险 10；60 分以上入册",
+  "source": "X 羊毛收集册（st12 twikit 扫描，本侧审计打分）",
+  "sync": "单向同步：本侧推送，另一侧只读；每小时审计一轮后更新，85 分以上立即推送",
+  "updated_at": "2026-12-04T16:47:11+08:00"
 }
