@@ -2,11 +2,14 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-04T09:45:35+08:00　|　条目数：1465　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-04T10:52:51+08:00　|　条目数：1469　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-04 09:40 轮：0 条）
+## 本轮新增（2026-12-04 10:40 轮：4 条）
 
-本轮无新进收集册条目。
+- 68分 | logo-design-skill：开源Logo设计Skill，1400+真实品牌矢量库（MIT，8466星） | tantanyuli | https://x.com/tantanyuli/status/2128655535692038161
+- 68分 | 微软开源极简Agent框架Freehand：200词说明+一个bash工具（MIT） | KOF97AI | https://x.com/KOF97AI/status/2128661836673499357
+- 65分 | Ai2开源视觉网页智能体MolmoWeb 2：4B-27B，权重+训练数据全公开（Apache-2.0） | KOF97AI | https://x.com/KOF97AI/status/2128645150813622481
+- 65分 | 百度开源ERNIE Unlimited SVG：图像重绘为可编辑矢量（MIT） | KOF97AI | https://x.com/KOF97AI/status/2128642161570988531
 
 ## 全部条目（按分数从高到低）
 
@@ -1184,6 +1187,8 @@
 | 68 | Forma：1.7MB Rust 3D 建模引擎，专为 AI Agent 设计（开源） | lovethelife2333 | https://x.com/lovethelife2333/status/2128479499327041946 |
 | 68 | Sure 开源个人记账理财应用：现金流/净资产汇总面板（18.9k Star） | tantanyuli | https://x.com/tantanyuli/status/2128503271937691987 |
 | 68 | Tether QVAC 开源 VisionPsy2 端侧视觉模型：490M/850M，Apache-2.0，手机可跑 | BlockInsight214 | https://x.com/BlockInsight214/status/2128617273195724913 |
+| 68 | logo-design-skill：开源Logo设计Skill，1400+真实品牌矢量库（MIT，8466星） | tantanyuli | https://x.com/tantanyuli/status/2128655535692038161 |
+| 68 | 微软开源极简Agent框架Freehand：200词说明+一个bash工具（MIT） | KOF97AI | https://x.com/KOF97AI/status/2128661836673499357 |
 | 67 | Muse 注册门槛放宽？邮箱注册，部分用户免绑卡 | Lovislexus | https://x.com/Lovislexus/status/2119475670468415544 |
 | 67 | 京东PLUS 1积分+0.1元兑智谱AI会员周卡（5000积分，约2000万+tokens） | NodeSeek官方频道 | https://t.me/nodeseekc/999068 |
 | 67 | Plasma One 会员调整 11 月 11 日生效：免费 Core 11 月 16 日到期降级（返现口径待官方确认） | mjjwiki | https://x.com/mjjwiki/status/2120142277171667356 |
@@ -1326,6 +1331,8 @@
 | 65 | Ai2开源4B深度研究智能体DR Tulu 2（Apache-2.0，HF可下载） | KOF97AI | https://x.com/KOF97AI/status/2128513982827053533 |
 | 65 | Mistral 官方 AI 内容检测页 mistral.ai/verify：免登录查水印与 C2PA 标记 | Lniosytest | https://x.com/Lniosytest/status/2128546053620473940 |
 | 65 | Cinematic Skill：Agent 调用做 90 秒纪录片，开源免费（MIT，1325 星） | tantanyuli | https://x.com/tantanyuli/status/2128624822989291834 |
+| 65 | Ai2开源视觉网页智能体MolmoWeb 2：4B-27B，权重+训练数据全公开（Apache-2.0） | KOF97AI | https://x.com/KOF97AI/status/2128645150813622481 |
+| 65 | 百度开源ERNIE Unlimited SVG：图像重绘为可编辑矢量（MIT） | KOF97AI | https://x.com/KOF97AI/status/2128642161570988531 |
 | 64 | DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90 | fwqgo_com | https://x.com/fwqgo_com/status/2120313054583988549 |
 | 64 | 华为云免费小鸡：每天签到做任务攒积分换代金券续费（基本无限续费） | 白嫖福利推送 | https://t.me/baipiaofl/64679 |
 | 64 | Altare 免费云：Minecraft/应用托管 4GB 内存免费（帖子说的 6G 内存+10G 硬盘不属实） | 白嫖福利推送 | https://t.me/baipiaofl/65436 |
