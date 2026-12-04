@@ -2,32 +2,11 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-04T18:51:03+08:00　|　条目数：1504　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-04T19:44:43+08:00　|　条目数：1504　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-04 18:40 轮）
+## 本轮新增（2026-12-04 19:40 轮）
 
-- 82分 | Anthropic 官方：开源开发者免费领 6 个月 Claude Ultra（价值 $1200） | Lovislexus | https://x.com/Lovislexus/status/2128775062501351797
-
-- 68分 | AI 角色参考与合成工作台：1439组姿势+3224套服装+1499人像，开源免费（约1万星） | OnlyJettTian | https://x.com/OnlyJettTian/status/2128795196049797388
-
-- 68分 | ARTEX v0.3.35：开源AI自主渗透测试系统，任务进独立沙箱（3020星） | Lniosytest | https://x.com/Lniosytest/status/2128792404467859478
-
-- 68分 | Linkding：自托管开源书签管理，标签+稍后读+网页快照（约1.15万星） | Ylj158852 | https://x.com/Ylj158852/status/2128793936864895062
-
-- 68分 | Beszel：轻量开源服务器监控，CPU/内存/Docker/告警全有（约2.8万星） | Ylj158852 | https://x.com/Ylj158852/status/2128768285063974968
-
-- 68分 | ArchiveBox：自托管私人互联网档案馆，网页存HTML/PDF/视频（约2.9万星） | Ylj158852 | https://x.com/Ylj158852/status/2128776343433441411
-
-- 65分 | Ideogram 官方 CLI：终端/Agent 里直接出图改图出视频（Apache-2.0） | Lniosytest | https://x.com/Lniosytest/status/2128766254739759576
-
-- 65分 | ZenLink：开源Windows投屏工具，iPhone/Android投电脑最高120帧（721星） | tantanyuli | https://x.com/tantanyuli/status/2128778334436003917
-
-- 65分 | Kandinsky ImageSR 2.0：MIT开源单步超分，×4放大约4秒（HF模型卡证实） | KOF97AI | https://x.com/KOF97AI/status/2128782745010868653
-
-- 62分 | Claude 101：24篇免费Claude教程合集，从入门到进阶（claude101.com） | Lovislexus | https://x.com/Lovislexus/status/2128783878173151689
-
-- 60分 | Salesforce开源端到端语音大模型SOV-Omni-1-Mini：语音直出工具调用（Apache-2.0） | KOF97AI | https://x.com/KOF97AI/status/2128792128574926977
-
+本轮无新增。
 
 ## 全部条目（按分数从高到低）
 
