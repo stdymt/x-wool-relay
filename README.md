@@ -2,14 +2,12 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-04T10:52:51+08:00　|　条目数：1469　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-04T11:46:50+08:00　|　条目数：1471　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-04 10:40 轮：4 条）
+## 本轮新增（2026-12-04 11:40 轮：2 条）
 
-- 68分 | logo-design-skill：开源Logo设计Skill，1400+真实品牌矢量库（MIT，8466星） | tantanyuli | https://x.com/tantanyuli/status/2128655535692038161
-- 68分 | 微软开源极简Agent框架Freehand：200词说明+一个bash工具（MIT） | KOF97AI | https://x.com/KOF97AI/status/2128661836673499357
-- 65分 | Ai2开源视觉网页智能体MolmoWeb 2：4B-27B，权重+训练数据全公开（Apache-2.0） | KOF97AI | https://x.com/KOF97AI/status/2128645150813622481
-- 65分 | 百度开源ERNIE Unlimited SVG：图像重绘为可编辑矢量（MIT） | KOF97AI | https://x.com/KOF97AI/status/2128642161570988531
+- 65 | 小豆免费10T容量：容器存储可openlist挂载 | 白嫖福利推送 | https://t.me/baipiaofl/67466
+- 65 | Tide英国商业账户：90天内消费满£500返现£100 | 白嫖福利推送 | https://t.me/baipiaofl/67460
 
 ## 全部条目（按分数从高到低）
 
@@ -1333,6 +1331,8 @@
 | 65 | Cinematic Skill：Agent 调用做 90 秒纪录片，开源免费（MIT，1325 星） | tantanyuli | https://x.com/tantanyuli/status/2128624822989291834 |
 | 65 | Ai2开源视觉网页智能体MolmoWeb 2：4B-27B，权重+训练数据全公开（Apache-2.0） | KOF97AI | https://x.com/KOF97AI/status/2128645150813622481 |
 | 65 | 百度开源ERNIE Unlimited SVG：图像重绘为可编辑矢量（MIT） | KOF97AI | https://x.com/KOF97AI/status/2128642161570988531 |
+| 65 | 小豆免费10T容量：容器存储可openlist挂载 | 白嫖福利推送 | https://t.me/baipiaofl/67466 |
+| 65 | Tide英国商业账户：90天内消费满£500返现£100 | 白嫖福利推送 | https://t.me/baipiaofl/67460 |
 | 64 | DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90 | fwqgo_com | https://x.com/fwqgo_com/status/2120313054583988549 |
 | 64 | 华为云免费小鸡：每天签到做任务攒积分换代金券续费（基本无限续费） | 白嫖福利推送 | https://t.me/baipiaofl/64679 |
 | 64 | Altare 免费云：Minecraft/应用托管 4GB 内存免费（帖子说的 6G 内存+10G 硬盘不属实） | 白嫖福利推送 | https://t.me/baipiaofl/65436 |
