@@ -2,13 +2,17 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-04T13:52:47+08:00　|　条目数：1481　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-04T14:53:38+08:00　|　条目数：1488　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-04 12:40 轮：7 条）
+## 本轮新增（2026-12-04 14:40 轮：7 条）
 
-- 60 | 【自制工具】余值：算小鸡还值多少钱 + 动态交易卡片 | 白嫖福利推送 | https://t.me/baipiaofl/67475
-- 60 | 大马 YouTrip 开卡攻略 | NodeSeek官方频道 | https://t.me/nodeseekc/1055739
-- 60 | 分享一个目前免费的中转站，现在只有国模 | NodeSeek官方频道 | https://t.me/nodeseekc/1055823
+- 76 | TRAE中国版MiniMax新人限时免费体验：活动期间新注册账号每日免费（至12-06） | KOF97AI | https://x.com/KOF97AI/status/2128719935497191773
+- 68 | Cursor官方插件库：156个插件，Gmail/日历/X/Playwright等官方出品（21458星） | Ylj158852 | https://x.com/Ylj158852/status/2128703339731005652
+- 66 | FreeToken：本地跑290B+ MoE大模型推理引擎，游戏显卡可用（Apache-2.0，17891星） | tantanyuli | https://x.com/tantanyuli/status/2128716930177716698
+- 65 | LearnHarness：开源AI学习应用，测基础+规划+讲解+练习+知识图谱（AGPL，15177星） | tantanyuli | https://x.com/tantanyuli/status/2128701579075203264
+- 65 | PhoneBox：旧手机变电脑第二块控制屏，实时看Claude/Codex会话状态（MIT，11545星） | Ylj158852 | https://x.com/Ylj158852/status/2128723475132989794
+- 65 | App Store合规手册：128种被拒原因+修复办法，提交前自查扫描（11051星） | Ylj158852 | https://x.com/Ylj158852/status/2128710889633460412
+- 62 | Magic NTFS for Mac：免费Basic版，Mac读写NTFS硬盘（官网免费） | Javary324 | https://x.com/Javary324/status/2128713682888884323
 
 ## 全部条目（按分数从高到低）
 
@@ -748,6 +752,7 @@
 | 76 | DIA浏览器：14天免费试用高级订阅（免绑卡，Opus 5.5未证实） | yedabinbinah | https://x.com/yedabinbinah/status/2127251019721814147 |
 | 76 | TinyFish免费搜索/抓取API：TinySearch与TinyFetch $0免绑卡（另有$8新人钱包额度） | KOF97AI | https://x.com/KOF97AI/status/2127415245945901093 |
 | 76 | 支付宝“攒黄金”新一期：免费薅30-40消费券红包 | 白嫖福利推送 | https://t.me/baipiaofl/67199 |
+| 76 | TRAE中国版MiniMax新人限时免费体验：活动期间新注册账号每日免费（至12-06） | KOF97AI | https://x.com/KOF97AI/status/2128719935497191773 |
 | 75 | Ondo Perps 每周 500 万积分 + USDC 池：交易量与持仓分奖励 | AllForAirdrop | https://x.com/AllForAirdrop/status/2080828560336679096 |
 | 75 | 腾讯 EdgeOne Makers 免费版：每月白拿 50 万 Token 模型额度（免绑卡） | lovethelife2333 | https://x.com/lovethelife2333/status/2119730548385943778 |
 | 75 | 微软 AI Agents 免费开源课程：18 节课从零学做 AI 智能体（中文翻译全） | tantanyuli | https://x.com/tantanyuli/status/2120203834370707476 |
@@ -1190,6 +1195,7 @@
 | 68 | logo-design-skill：开源Logo设计Skill，1400+真实品牌矢量库（MIT，8466星） | tantanyuli | https://x.com/tantanyuli/status/2128655535692038161 |
 | 68 | 微软开源极简Agent框架Freehand：200词说明+一个bash工具（MIT） | KOF97AI | https://x.com/KOF97AI/status/2128661836673499357 |
 | 68 | Qwen4-35B-A3B开源：Apache-2.0，百万上下文，本地可跑 | Mileson07 | https://x.com/Mileson07/status/2128693084443885663 |
+| 68 | Cursor官方插件库：156个插件，Gmail/日历/X/Playwright等官方出品（21458星） | Ylj158852 | https://x.com/Ylj158852/status/2128703339731005652 |
 | 67 | Muse 注册门槛放宽？邮箱注册，部分用户免绑卡 | Lovislexus | https://x.com/Lovislexus/status/2119475670468415544 |
 | 67 | 京东PLUS 1积分+0.1元兑智谱AI会员周卡（5000积分，约2000万+tokens） | NodeSeek官方频道 | https://t.me/nodeseekc/999068 |
 | 67 | Plasma One 会员调整 11 月 11 日生效：免费 Core 11 月 16 日到期降级（返现口径待官方确认） | mjjwiki | https://x.com/mjjwiki/status/2120142277171667356 |
@@ -1239,6 +1245,7 @@
 | 66 | 免费 gpt-6-luna（esapi.top，单模型免费 API） | 白嫖福利推送 | https://t.me/baipiaofl/66000 |
 | 66 | Supertake 等候名单开放（$20M seed，空投未确认） | AIRDROPS.IO 🚀 | https://t.me/airdrops_io/8078 |
 | 66 | Agno：Apache-2.0开源智能体开发框架（4.3万星） | KOF97AI | https://x.com/KOF97AI/status/2128045589523034154 |
+| 66 | FreeToken：本地跑290B+ MoE大模型推理引擎，游戏显卡可用（Apache-2.0，17891星） | tantanyuli | https://x.com/tantanyuli/status/2128716930177716698 |
 | 65 | Kaggle免费GPU云端部署模型，本地电脑指挥AI | Lovislexus | https://x.com/Lovislexus/status/2119603377524928961 |
 | 65 | VPN Super Premium 送免费第二手机号 + 每周通话积分（美加限定） | Javary324 | https://x.com/Javary324/status/2119956542179197109 |
 | 65 | BiyaPay 虚拟卡解 AI 订阅：身份证可开，平台自动匹配美国地址 | Ylj158852 | https://x.com/Ylj158852/status/2119972643462111698 |
@@ -1338,6 +1345,9 @@
 | 65 | Tide英国商业账户：90天内消费满£500返现£100 | 白嫖福利推送 | https://t.me/baipiaofl/67460 |
 | 65 | 抖音官方CLI上线：AI Agent可操作抖音账号，免爬虫 | Mileson07 | https://x.com/Mileson07/status/2128691122788778287 |
 | 65 | open-net-worth：开源AI理财助手，自部署管预算投资（AGPL，约834星） | Ylj158852 | https://x.com/Ylj158852/status/2128685730725810673 |
+| 65 | App Store合规手册：128种被拒原因+修复办法，提交前自查扫描（11051星） | Ylj158852 | https://x.com/Ylj158852/status/2128710889633460412 |
+| 65 | LearnHarness：开源AI学习应用，测基础+规划+讲解+练习+知识图谱（AGPL，15177星） | tantanyuli | https://x.com/tantanyuli/status/2128701579075203264 |
+| 65 | PhoneBox：旧手机变电脑第二块控制屏，实时看Claude/Codex会话状态（MIT，11545星） | Ylj158852 | https://x.com/Ylj158852/status/2128723475132989794 |
 | 64 | DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90 | fwqgo_com | https://x.com/fwqgo_com/status/2120313054583988549 |
 | 64 | 华为云免费小鸡：每天签到做任务攒积分换代金券续费（基本无限续费） | 白嫖福利推送 | https://t.me/baipiaofl/64679 |
 | 64 | Altare 免费云：Minecraft/应用托管 4GB 内存免费（帖子说的 6G 内存+10G 硬盘不属实） | 白嫖福利推送 | https://t.me/baipiaofl/65436 |
@@ -1449,6 +1459,7 @@
 | 62 | Google DeepMind 开源单细胞预测模型 CellGemma（Apache-2.0） | KOF97AI | https://x.com/KOF97AI/status/2128625485035065486 |
 | 62 | creator-generalist：开源3D角色Skill，250条Blender配方（MIT，约400星） | tantanyuli | https://x.com/tantanyuli/status/2128686228195381339 |
 | 62 | 苹果开源实时视频模型FastFrames：36ms/帧，浏览器可免费用 | BlockInsight214 | https://x.com/BlockInsight214/status/2128692770139508918 |
+| 62 | Magic NTFS for Mac：免费Basic版，Mac读写NTFS硬盘（官网免费） | Javary324 | https://x.com/Javary324/status/2128713682888884323 |
 | 61 | 免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录） | OnlyJettTian | https://x.com/OnlyJettTian/status/2122977708162375817 |
 | 61 | ChatGPT Plus 菲区：App Store 内购 ₱999/月（约 $15.7），官网网页版 $20/月 | Lovislexus | https://x.com/Lovislexus/status/2123604744799432805 |
 | 61 | DotDotNetworks 美西三网精品网 $15.9/月 | fwqgo_com | https://x.com/fwqgo_com/status/2124042629503435166 |
