@@ -2,12 +2,17 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-04T11:46:50+08:00　|　条目数：1471　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-04T12:52:14+08:00　|　条目数：1478　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-04 11:40 轮：2 条）
+## 本轮新增（2026-12-04 12:40 轮：7 条）
 
-- 65 | 小豆免费10T容量：容器存储可openlist挂载 | 白嫖福利推送 | https://t.me/baipiaofl/67466
-- 65 | Tide英国商业账户：90天内消费满£500返现£100 | 白嫖福利推送 | https://t.me/baipiaofl/67460
+- 72 | Obsidian官方Agent Skills：7个技能，Claude/ChatGPT/Cursor通用（MIT，5.4万星） | Ylj158852 | https://x.com/Ylj158852/status/2128695110842130653
+- 68 | Qwen4-35B-A3B开源：Apache-2.0，百万上下文，本地可跑 | Mileson07 | https://x.com/Mileson07/status/2128693084443885663
+- 65 | 抖音官方CLI上线：AI Agent可操作抖音账号，免爬虫 | Mileson07 | https://x.com/Mileson07/status/2128691122788778287
+- 65 | open-net-worth：开源AI理财助手，自部署管预算投资（AGPL，约834星） | Ylj158852 | https://x.com/Ylj158852/status/2128685730725810673
+- 62 | 苹果开源实时视频模型FastFrames：36ms/帧，浏览器可免费用 | BlockInsight214 | https://x.com/BlockInsight214/status/2128692770139508918
+- 62 | creator-generalist：开源3D角色Skill，250条Blender配方（MIT，约400星） | tantanyuli | https://x.com/tantanyuli/status/2128686228195381339
+- 60 | 白熊智算融合模型限时免费：12-03至12-31，无限调用不限速 | 白嫖福利推送 | https://t.me/baipiaofl/67470
 
 ## 全部条目（按分数从高到低）
 
@@ -988,6 +993,7 @@
 | 72 | X Premium 12月特惠：前2个月5折，Grok套餐$30包2个月（含Grok Bot/Chat/Build+蓝标） | yedabinbinah | https://x.com/yedabinbinah/status/2127605179436699716 |
 | 72 | Bright Data MCP：每月免费5000次请求，免绑卡（Agent联网抓取） | BlockInsight214 | https://x.com/BlockInsight214/status/2127982046127731093 |
 | 72 | 免 Key 的公开 X 搜索 API：radar.hashneuron.space，可直接调 | BlockInsight214 | https://x.com/BlockInsight214/status/2128023499994431981 |
+| 72 | Obsidian官方Agent Skills：7个技能，Claude/ChatGPT/Cursor通用（MIT，5.4万星） | Ylj158852 | https://x.com/Ylj158852/status/2128695110842130653 |
 | 71 | 搬瓦工大阪 Equinix Ultra：$49.99/月，2核2G/40G SSD/500G流量（延迟与流媒体说法未证实） | fwqgo_com | https://x.com/fwqgo_com/status/2123634943838564863 |
 | 71 | buzzchain测试网：质押领验证者NFT分$BUZZ（发帖无奖励，BGE待定） | duola_eth | https://x.com/duola_eth/status/2123685840467702247 |
 | 71 | AWS Quick 免费档+30天Plus试用 | fwqgo_com | https://x.com/fwqgo_com/status/2124179865880641740 |
@@ -1187,6 +1193,7 @@
 | 68 | Tether QVAC 开源 VisionPsy2 端侧视觉模型：490M/850M，Apache-2.0，手机可跑 | BlockInsight214 | https://x.com/BlockInsight214/status/2128617273195724913 |
 | 68 | logo-design-skill：开源Logo设计Skill，1400+真实品牌矢量库（MIT，8466星） | tantanyuli | https://x.com/tantanyuli/status/2128655535692038161 |
 | 68 | 微软开源极简Agent框架Freehand：200词说明+一个bash工具（MIT） | KOF97AI | https://x.com/KOF97AI/status/2128661836673499357 |
+| 68 | Qwen4-35B-A3B开源：Apache-2.0，百万上下文，本地可跑 | Mileson07 | https://x.com/Mileson07/status/2128693084443885663 |
 | 67 | Muse 注册门槛放宽？邮箱注册，部分用户免绑卡 | Lovislexus | https://x.com/Lovislexus/status/2119475670468415544 |
 | 67 | 京东PLUS 1积分+0.1元兑智谱AI会员周卡（5000积分，约2000万+tokens） | NodeSeek官方频道 | https://t.me/nodeseekc/999068 |
 | 67 | Plasma One 会员调整 11 月 11 日生效：免费 Core 11 月 16 日到期降级（返现口径待官方确认） | mjjwiki | https://x.com/mjjwiki/status/2120142277171667356 |
@@ -1333,6 +1340,8 @@
 | 65 | 百度开源ERNIE Unlimited SVG：图像重绘为可编辑矢量（MIT） | KOF97AI | https://x.com/KOF97AI/status/2128642161570988531 |
 | 65 | 小豆免费10T容量：容器存储可openlist挂载 | 白嫖福利推送 | https://t.me/baipiaofl/67466 |
 | 65 | Tide英国商业账户：90天内消费满£500返现£100 | 白嫖福利推送 | https://t.me/baipiaofl/67460 |
+| 65 | 抖音官方CLI上线：AI Agent可操作抖音账号，免爬虫 | Mileson07 | https://x.com/Mileson07/status/2128691122788778287 |
+| 65 | open-net-worth：开源AI理财助手，自部署管预算投资（AGPL，约834星） | Ylj158852 | https://x.com/Ylj158852/status/2128685730725810673 |
 | 64 | DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90 | fwqgo_com | https://x.com/fwqgo_com/status/2120313054583988549 |
 | 64 | 华为云免费小鸡：每天签到做任务攒积分换代金券续费（基本无限续费） | 白嫖福利推送 | https://t.me/baipiaofl/64679 |
 | 64 | Altare 免费云：Minecraft/应用托管 4GB 内存免费（帖子说的 6G 内存+10G 硬盘不属实） | 白嫖福利推送 | https://t.me/baipiaofl/65436 |
@@ -1442,6 +1451,8 @@
 | 62 | 墨观 Inkstone：526 种中国传统色开源配色主题（VS Code/Zed/Ghostty 等） | tantanyuli | https://x.com/tantanyuli/status/2128548822468943995 |
 | 62 | Nodaroo免费Docker机上线：伪root、阿姆斯特丹、NAT访问（2核/3.8G/50G） | NodeSeek官方频道 | https://t.me/nodeseekc/1055154 |
 | 62 | Google DeepMind 开源单细胞预测模型 CellGemma（Apache-2.0） | KOF97AI | https://x.com/KOF97AI/status/2128625485035065486 |
+| 62 | creator-generalist：开源3D角色Skill，250条Blender配方（MIT，约400星） | tantanyuli | https://x.com/tantanyuli/status/2128686228195381339 |
+| 62 | 苹果开源实时视频模型FastFrames：36ms/帧，浏览器可免费用 | BlockInsight214 | https://x.com/BlockInsight214/status/2128692770139508918 |
 | 61 | 免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录） | OnlyJettTian | https://x.com/OnlyJettTian/status/2122977708162375817 |
 | 61 | ChatGPT Plus 菲区：App Store 内购 ₱999/月（约 $15.7），官网网页版 $20/月 | Lovislexus | https://x.com/Lovislexus/status/2123604744799432805 |
 | 61 | DotDotNetworks 美西三网精品网 $15.9/月 | fwqgo_com | https://x.com/fwqgo_com/status/2124042629503435166 |
@@ -1479,6 +1490,7 @@
 | 60 | PromptDirector：免费开源提示词采集插件（即梦/Higgsfield/X，330星 Apache-2.0） | tantanyuli | https://x.com/tantanyuli/status/2128395813659562187 |
 | 60 | BlueServers 免费服务器一年：学校/非营利/开源项目可申请（1核1G起，可续） | 404jsh | https://x.com/404jsh/status/2128408803846869229 |
 | 60 | muse4ai：Muse 视频续到约 60 秒的本地桥接（889星，MIT，仅 Windows） | OnlyJettTian | https://x.com/OnlyJettTian/status/2128430794159136801 |
+| 60 | 白熊智算融合模型限时免费：12-03至12-31，无限调用不限速 | 白嫖福利推送 | https://t.me/baipiaofl/67470 |
 | 55 | 蚂蚁百灵 Ling-3.2-flash API 上线前两周免费：560B 多模态、1M 上下文（约 11 月 19–20 日截止） | Lovislexus | https://x.com/Lovislexus/status/2120776562320847046 |
 | 55 | Sixpence 积分活动：Robinhood Chain 上 10,000 USDG 奖池（11月23日结束） | Airdrop Cabin | https://t.me/AirdropCabinOfficial/2902 |
 | 55 | Daisy Desk Challenge：免费回测赢 5,000,000 $DAISY（一人独得），报名至 11-23 | Airdrop Finder | https://t.me/airdropfind/129657 |
