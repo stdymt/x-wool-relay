@@ -1,5 +1,5 @@
 {
-  "count": 1512,
+  "count": 1514,
   "items": [
     {
       "id": 651,
@@ -14852,6 +14852,17 @@
       "notes": "65分（来源20/可验证20/价值12/时效12/风险6）。核实：Ai2于2026-12-03发布Molmo 3，4B/8B双尺寸，Apache-2.0开权重；3D空间感知（深度估计/表面法线/3D框/分割掩码/多视角定位），8B Depth-Eval 83.0；HF可下载，4B需16GB显存、8B需24GB。注意：帖子称“训练数据与代码一并公开”略有夸大——训练代码与11个新数据集截至核实尚未放出（Code coming soon），部分第三方训练数据限学术/非商业使用。"
     },
     {
+      "id": 1619,
+      "title": "anidoodle开源代码视频制作Skill",
+      "url": "https://x.com/tantanyuli/status/2128839739209871664",
+      "author": "tantanyuli",
+      "category": "软件工具",
+      "score": 65,
+      "expiry_date": null,
+      "value": "免费开源Agent Skill，代码生成插画与动画短片，同一份代码任意尺寸渲染结果完全一致",
+      "notes": "65分。GitHub alexgreensh/anidoodle仓库页核实：2684星、Apache-2.0、2026-09-22建库、316提交、27发版；32种画风+21种代码配乐，代码画插画/动画短片/发布视频，Claude Code/Codex/Grok插件通用；77秒宣传片每帧每音均出自该工具。"
+    },
+    {
       "id": 123,
       "title": "DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90",
       "url": "https://x.com/fwqgo_com/status/2120313054583988549",
@@ -16106,6 +16117,17 @@
       "notes": "62分（来源20/可验证22/价值12/时效11/风险8）。核实：clipy-recorder/clipy，Apache-2.0开源；Clipy Local本地录屏录音、无账号，录制转文字+关键时刻截图，写成AREC文件（Markdown）交给Claude Code/Codex/Cursor分析；另有watch插件可让AI看视频链接或本地视频；MCP服务器MIT。"
     },
     {
+      "id": 1618,
+      "title": "Sakutto开源本地翻译扩展",
+      "url": "https://x.com/tantanyuli/status/2128855090463203345",
+      "author": "tantanyuli",
+      "category": "软件工具",
+      "score": 62,
+      "expiry_date": null,
+      "value": "免费开源浏览器翻译扩展，本地跑模型不上传页面文本，适合看重翻译隐私的用户",
+      "notes": "62分。GitHub jammaru/sakutto仓库页核实：324星、MIT、2026-11-05建库、275提交、27发版；PLaMo 0.8B本地模型，53语言互译，Chrome应用商店与Firefox Add-ons均已上架，免费、无账号、无广告、无数据统计；首次须从HF下载约546MB模型。"
+    },
+    {
       "id": 435,
       "title": "免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录）",
       "url": "https://x.com/OnlyJettTian/status/2122977708162375817",
@@ -16637,5 +16659,5 @@
   "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
   "source": "X 羊毛自动化收集 + 人工审计",
   "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
-  "updated_at": "2026-12-04T22:06:53+08:00"
+  "updated_at": "2026-12-04T22:52:12+08:00"
 }
