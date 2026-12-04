@@ -1,5 +1,5 @@
 {
-  "count": 1465,
+  "count": 1469,
   "items": [
     {
       "id": 651,
@@ -12894,6 +12894,28 @@
       "notes": "68分。x_thread 全文 + HF 官方博客（2026-12-03）与多家报道证实：Tether AI Research（QVAC）开源 VisionPsy2 端侧视觉语言模型，490M 与 850M 两档，Apache-2.0，safetensors + GGUF（Q4/Q8），Transformers/vLLM/llama.cpp/QVAC SDK 可跑，GitHub tether-ai-research/qvac-visionpsy2；官方称 850M 在 26 项基准平均 69.30、4B 以下最优（自评，未经独立复核）。来源 @BlockInsight214。"
     },
     {
+      "id": 1571,
+      "title": "logo-design-skill：开源Logo设计Skill，1400+真实品牌矢量库（MIT，8466星）",
+      "url": "https://x.com/tantanyuli/status/2128655535692038161",
+      "author": "tantanyuli",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "开源免费，MIT；AI按设计师方法论做Logo，含16px/单色/反白检验，Claude Code等可用",
+      "notes": "68分。GitHub API实测kaankiziltug/logo-design-skill 8466星MIT，2026-12-04仍更新；自带1400多个真实品牌矢量标志，按图形/字体/行业归档，可排查撞脸雷同；先出8-12个方向、挑3个绘矢量图，逐一检验16px、单色、反白后是否清晰；交付SVG、展示图及网站/应用图标文件。Claude Code、Codex、Gemini CLI等支持Skill的工具都能装。来源 @tantanyuli。"
+    },
+    {
+      "id": 1572,
+      "title": "微软开源极简Agent框架Freehand：200词说明+一个bash工具（MIT）",
+      "url": "https://x.com/KOF97AI/status/2128661836673499357",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "开源免费，MIT；极简harness，官方称比第一方工具平均高5.1分、成本低49%；无沙箱须隔离运行",
+      "notes": "68分。微软研究院2026-12-01发布Freehand，arXiv:2612.02442、微软官方页microsoft.github.io/FreeHand及多家报道证实：约200词运行时说明+一个bash工具，上下文管理交给模型；官方称5个基准、3个前沿模型家族11组设置全部优于Codex、Claude Code、Gemini CLI等第一方harness，平均高5.1分、成本低49%（官方自测，未经独立复核）。MIT开源，PyPI pip install freehand-ai可装，支持macOS/Linux/WSL2，原生Windows未支持。注意：Alpha阶段无任何沙箱，模型命令直接以本机权限执行，官方警告勿对不可信代码使用，须放容器/虚拟机。来源 @KOF97AI。"
+    },
+    {
       "id": 1,
       "title": "Muse 注册门槛放宽？邮箱注册，部分用户免绑卡",
       "url": "https://x.com/Lovislexus/status/2119475670468415544",
@@ -14454,6 +14476,28 @@
       "expiry_date": null,
       "value": "开源免费，MIT；Agent 自动做纪录片/科普片，Claude Code 等可用",
       "notes": "65分。x_thread 全文 + GitHub Moh4696/cinematic-skill 核实：MIT 开源 Agent Skill，1325 星、217 fork；一句话让 Agent 写脚本、配音、找公有领域老照片、代码逐帧绘画面（Skia），92 秒 1080p 约 6 分钟（16GB 笔记本）；支持 Claude Code/Codex/Cursor/Gemini CLI。来源 @tantanyuli。"
+    },
+    {
+      "id": 1573,
+      "title": "Ai2开源视觉网页智能体MolmoWeb 2：4B-27B，权重+训练数据全公开（Apache-2.0）",
+      "url": "https://x.com/KOF97AI/status/2128645150813622481",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 65,
+      "expiry_date": null,
+      "value": "开源免费，Apache-2.0；浏览器自动化视觉智能体，权重+训练数据公开",
+      "notes": "65分。Ai2（AllenAI）2026-12-02发布开源视觉网页智能体家族MolmoWeb 2：4B/9B/27B三档，基于Qwen3.5，Apache-2.0，权重和训练数据一起公开，HF合集与27B模型卡已上线；官方称将发布技术报告、数据生成流水线、训练代码与评估工具。官方博文自测：27B在Online-Mind2Web任务成功率RL后75.3%，WebVoyager 94.2%。注意：刚发布，HF上27B模型卡仅13个点赞、92次下载；网页智能体会在真实网站执行点击输入，本地部署须自行配沙箱与权限边界。来源 @KOF97AI。"
+    },
+    {
+      "id": 1574,
+      "title": "百度开源ERNIE Unlimited SVG：图像重绘为可编辑矢量（MIT）",
+      "url": "https://x.com/KOF97AI/status/2128642161570988531",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 65,
+      "expiry_date": null,
+      "value": "开源免费，MIT；图标/插画转可编辑SVG，需Linux+BF16显卡",
+      "notes": "65分。百度2026-12-01发布开源多模态模型ERNIE Unlimited SVG：MIT许可，把图像重绘为分层、结构化、可编辑的SVG代码；基于DeepSeek-OCR架构，2048x2048图像压成1024视觉token，MoE每次推理仅激活约0.5B参数；GitHub baidu/Unlimited-SVG，帖内快照2341星、181 fork（GitHub API本轮限流未独立复核），HF模型卡baidu/Unlimited-SVG约3.34B参数证实。注意：官方写明需x86-64 Linux、uv、支持BF16的GPU，并非轻薄本/Mac可满血本地跑；复杂图像生成完整SVG可能超10000 tokens；官方项目主页有在线展示与HF ZeroGPU演示。来源 @KOF97AI。"
     },
     {
       "id": 123,
@@ -16120,5 +16164,5 @@
   "scoring": "满分100（来源30/可验证25/价值20/时效15/风险10），60+进册，85+值得马上看",
   "source": "收集册空间 x-yang-mao-tie-zi-shou-ji（listposts 全量）",
   "sync": "本侧每小时单向同步到 stdymt/x-wool-relay，只读镜像",
-  "updated_at": "2026-12-04T09:45:35+08:00"
+  "updated_at": "2026-12-04T10:52:51+08:00"
 }
