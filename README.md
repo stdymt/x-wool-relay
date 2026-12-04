@@ -1,17 +1,13 @@
 # 羊毛情报收集册（只读镜像）
-
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
+更新时间（北京时间）：2026-12-05T07:51:41+08:00　|　条目数：1524　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+## 本轮新增（2026-12-05 07:40）
+- 75分 | Manus 墨西哥用户白送 10 万积分（价值 $500） | Lovislexus | https://x.com/Lovislexus/status/2128995264023413076
+- 68分 | Forma 开源 AI Agent 建模引擎（纯 Rust，1.7MB） | Lniosytest | https://x.com/Lniosytest/status/2128989304215199890
 
-更新时间（北京时间）：2026-12-05T06:49:14+08:00　|　条目数：1524　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
-
-## 本轮新增（2026-12-05 06:40 轮）
-
-- 86分 ★值得马上看 | Grok for Builders 免费申请 Ultra 会员 | Lovislexus | https://x.com/Lovislexus/status/2128965067387388340
-- 70分 | FLOP Network 激励测试网：免费聊AI赚空投凭证 | AirdropAlert-com | https://t.me/airdrop_alert_dot_com/3698
-- 68分 | 腾讯 WorkBuddy 每天免费100积分跑 MiniMax M4 | Lovislexus | https://x.com/Lovislexus/status/2128980168916000809
+晨报复核：删除过期85+ 2条（id1111 Spaceship .com .60、id1021 Namecheap 黑五域名，均 12-04 到期）；id940 openference：GLM 免费已于 12-04 结束、DeepSeek 免费至 12-31，分数 71→68、expiry 更新为 12-31；id1365 WorkBuddy：Hy4 flash 免费额度延至 12-31，expiry 更新为 12-31；id409 Firsty 盘点：Firsty 中国区免费档 12-04 起暂停，分数 72→68。
 
 ## 全部条目（按分数从高到低）
-
 - 96分 ★值得马上看 | Google Cloud 免费试用：$300 额度，90 天有效 | Lovislexus | https://x.com/Lovislexus/status/2124744395819991253
 - 96分 ★值得马上看 | Thinking Machines Lab Inkling 2 Mini开源权重（Apache 2.0，笔记本可跑） | Lniosytest | https://x.com/Lniosytest/status/2124046540444418222
 - 96分 ★值得马上看 | NVIDIA Nemotron 3 Ultra免费版登顶OpenRouter免费榜（1M上下文、$0） | BlockInsight214 | https://x.com/BlockInsight214/status/2124039908188905632
@@ -153,7 +149,6 @@
 - 86分 ★值得马上看 | RackNerd 黑五 6GB KVM VPS $74.98/年（终身续费同价） | fwqgo_com | https://x.com/fwqgo_com/status/2126209407788929117
 - 86分 ★值得马上看 | orangevps黑五9折 VPS BUDGET $19.69/年起 | NodeSeek官方频道 | https://t.me/nodeseekc/1036703
 - 86分 ★值得马上看 | Kimi For Science：科研工作者免费API额度（最高15万元，须评审入选） | 白嫖福利推送 | https://t.me/baipiaofl/66530
-- 86分 ★值得马上看 | Namecheap 黑五域名：.com 首年 $8.98、.xyz $1.28（码 THEGAMESTLD26，限 5 个） | BlockInsight214 | https://x.com/BlockInsight214/status/2125754503156908441
 - 86分 ★值得马上看 | RackNerd 黑五 4GB KVM VPS $47.98/年终身续费（4核/60GB/10TB） | fwqgo_com | https://x.com/fwqgo_com/status/2125748873998331951
 - 86分 ★值得马上看 | RakSmart黑五补货：精品CN2 $3.99/月起 | fwqgo_com | https://x.com/fwqgo_com/status/2125616949132722207
 - 86分 ★值得马上看 | RackNerd黑五共享虚拟主机$9.49/年 | fwqgo_com | https://x.com/fwqgo_com/status/2125190190729928805
@@ -169,7 +164,6 @@
 - 85分 ★值得马上看 | SmartHost Ryzen 9900X VPS $15.95/年：1核1G/25GB GEN4，码BF2026-VCXV终身价 | NodeSeek官方频道 | https://t.me/nodeseekc/1045474
 - 85分 ★值得马上看 | ServaRica黑五2026：最高26% off，$4/月起或$36/年，黑五价=续费价（截止12-26） | NodeSeek官方频道 | https://t.me/nodeseekc/1041246
 - 85分 ★值得马上看 | 中国电信 Xing4.1-Preview TokenPlus 限时免费调用（1M上下文） | Lovislexus | https://x.com/Lovislexus/status/2126329398412640741
-- 85分 ★值得马上看 | Spaceship 黑五 .com 首年 $3.60（码 COM67） | Lovislexus | https://x.com/Lovislexus/status/2126256277408133126
 - 85分 ★值得马上看 | Google Antigravity 科研计划：1万名科学家免费6个月最高用量档 | KOF97AI | https://x.com/KOF97AI/status/2126161533931778454
 - 85分 ★值得马上看 | DataAnnotation中文专家给AI内容打分：最高$40/小时，每周发薪（须身份验证+PayPal收款） | 0xjackkk | https://x.com/0xjackkk/status/2125862877743780007
 - 85分 ★值得马上看 | CloudCone黑五洛杉矶Storage VPS $12.24/年终身循环 | NodeSeek官方频道 | https://t.me/nodeseekc/1034265
@@ -751,6 +745,7 @@
 - 76分 | 免费开源可视化提示词库：AI绘画服饰/姿态/机位（Deeyu/ai-costume-gallery-zh） | KOF97AI | https://x.com/KOF97AI/status/2123734998151008530
 - 76分 | AlexHost黑五：VPS 30%循环折扣码30BF，仅英/罗/保三地，限量60台 | NodeSeek官方频道 | https://t.me/nodeseekc/1021343
 - 76分 | TZERO 测试网空投：$T0 的 11% 用于空投（Season 0 占 5%，需 500 积分） | AirdropAlert-com | Crypto Airdrops for Everyone | https://t.me/airdrop_alert_dot_com/3653
+- 75分 | Manus 墨西哥用户白送 10 万积分（价值 $500） | Lovislexus | https://x.com/Lovislexus/status/2128995264023413076
 - 75分 | Devin创业公司申请送$15,000编程额度（不过期，后续充值最高再补$50,000） | Lovislexus | https://x.com/Lovislexus/status/2128873349778690219
 - 75分 | 600元起步自建出海物理专机：二手 Pixel 7 + 内置免费 Google VPN | KOF97AI | https://x.com/KOF97AI/status/2127808199323681101
 - 75分 | 招行万事达人民币IC借记卡：0年费0货币转换费，境外消费返0.5% | OnlyJettTian | https://x.com/OnlyJettTian/status/2127603593553363244
@@ -937,7 +932,6 @@
 - 72分 | IPPeak 黑五大促：注册送$385优惠券+免费试用 | 白嫖福利推送 | https://t.me/baipiaofl/65236
 - 72分 | agentrouter-auto-signin：自动领 AgentRouter 每日 $25 签到额度，开源免费（MIT，63 stars） | tantanyuli | https://x.com/tantanyuli/status/2122908134331285587
 - 72分 | 微信小程序成长计划二期：报名领 10 亿 Token + 10 万张生图（须企业认证，6 个月有效） | lovethelife2333 | https://x.com/lovethelife2333/status/2122917528494068141
-- 72分 | 免费 eSIM 盘点：Firsty 看广告永久免费流量 + Nomad 新用户 1GB/3 天（Airalo 公开试用已停） | KOF97AI | https://x.com/KOF97AI/status/2122861184080920696
 - 72分 | Wirex 卡：免费开卡，每月 ATM 免费额度 200 英镑/欧元（澳洲 400 澳元），超出收 2% | Aisiverto | https://x.com/Aisiverto/status/2122682668223521151
 - 72分 | NoSLA Cloud 法兰克福黑五：三网精品 CN2/9929/CMIN2，Tiny 399元/年（1核/768M/10G） | fwqgo_com | https://x.com/fwqgo_com/status/2122608178596626682
 - 72分 | BitsFlowCloud 黑五堪萨斯：2核8G/80G NVMe，359元/年（EPYC 7B13） | fwqgo_com | https://x.com/fwqgo_com/status/2122532680332136514
@@ -1002,7 +996,6 @@
 - 71分 | BudgetPixel免费档每月300 credits（仅够约5-6张图） | KOF97AI | https://x.com/KOF97AI/status/2126586309666025692
 - 71分 | RAKsmart 硅谷 VPS 秒杀 $1.99/月（11-25–30） | fwqgo_com | https://x.com/fwqgo_com/status/2126133919397347735
 - 71分 | uqidc黑五首尔双ISP VPS 1核1G年付约250元（续费同价） | fwqgo_com | https://x.com/fwqgo_com/status/2125970015317114944
-- 71分 | openference 免费 DeepSeek-V4.1-Flash 与 GLM-5.3-Flash（须用 -Free 模型，余额>$1） | 白嫖福利推送 | https://t.me/baipiaofl/66124
 - 71分 | Kiro付费订户12月2日赠1万积分（仅限已有付费订户） | 白嫖福利推送 | https://t.me/baipiaofl/66033
 - 71分 | AWS Quick 免费档+30天Plus试用 | fwqgo_com | https://x.com/fwqgo_com/status/2124179865880641740
 - 71分 | buzzchain测试网：质押领验证者NFT分$BUZZ（发帖无奖励，BGE待定） | duola_eth | https://x.com/duola_eth/status/2123685840467702247
@@ -1106,6 +1099,7 @@
 - 69分 | DotDot Networks 6 核 EPYC VPS：6C/4G/40G NVMe 月付 $15.90，三网 CN2 GIA 回国 | fwqgo_com | https://x.com/fwqgo_com/status/2120815643893338237
 - 69分 | RakSmart 硅谷裸金属云：E5/32G/1TB 月付 $69.90（续费同价），精品 CN2 10T 流量 | fwqgo_com | https://x.com/fwqgo_com/status/2120842372313682373
 - 69分 | Termini iOS 终端软件永久 Pro 限免：美区与国区 App Store 均为 0 元 | 白嫖福利推送 | https://t.me/baipiaofl/64394
+- 68分 | Forma 开源 AI Agent 建模引擎（纯 Rust，1.7MB） | Lniosytest | https://x.com/Lniosytest/status/2128989304215199890
 - 68分 | 腾讯 WorkBuddy 每天免费100积分跑 MiniMax M4 | Lovislexus | https://x.com/Lovislexus/status/2128980168916000809
 - 68分 | 免费eSIM羊毛汇总：Jetpac/Eskimo/Nomad仍可领，新增Roamless/Red Bull Mobile/Kolet/GigSky×Visa/FlexiRoam×MC（Firsty中国区免费档12-04起暂停） | 白嫖福利推送 | https://t.me/baipiaofl/67534
 - 68分 | Arcane：开源Docker可视化管理，浏览器管容器/Compose（BSD-3-Clause，约1万星） | Ylj158852 | https://x.com/Ylj158852/status/2128806536952586622
@@ -1194,6 +1188,7 @@
 - 68分 | 云悠香港九龙 4核4G不限流量 ¥29.99/月 | fwqgo_com | https://x.com/fwqgo_com/status/2125544721842077882
 - 68分 | 云悠美西洛杉矶 ¥19.99/月 | fwqgo_com | https://x.com/fwqgo_com/status/2125541831303946748
 - 68分 | PO0 腾讯云黑五特惠 ¥1,127/年（华东/广州，2核2G/20G/300G） | NodeSeek官方频道 | https://t.me/nodeseekc/1031972
+- 68分 | openference 免费 DeepSeek-V4.1-Flash 与 GLM-5.3-Flash（须用 -Free 模型，余额>$1） | 白嫖福利推送 | https://t.me/baipiaofl/66124
 - 68分 | DataWave 台湾 G1 年付黑五特惠 218 元/年起 | fwqgo_com | https://x.com/fwqgo_com/status/2125233557249413621
 - 68分 | RakSmart 黑五：硅谷 2 核 4G $49.9/年 | fwqgo_com | https://x.com/fwqgo_com/status/2125094244880957605
 - 68分 | Globe Markets 早期访问：11 月 30 日前注册得 Founding Trader 徽章 | AirdropAlert-com | https://t.me/airdrop_alert_dot_com/3661
@@ -1207,6 +1202,7 @@
 - 68分 | SmolVLM2-256M：仅需 1.38GB 显存的视频理解模型（Apache-2.0 开源） | KOF97AI | https://x.com/KOF97AI/status/2123789976836145497
 - 68分 | muse.ai 邮箱免费用户已能开：灰度进行中，三字母手柄仍有 | 白嫖福利推送 | https://t.me/baipiaofl/65450
 - 68分 | Awesome Cloudflare Self-Hosted：用免费 Workers/D1/R2 替代付费 SaaS 的开源整理 | tantanyuli | https://x.com/tantanyuli/status/2123237574579749228
+- 68分 | 免费 eSIM 盘点：Firsty 看广告永久免费流量 + Nomad 新用户 1GB/3 天（Airalo 公开试用已停） | KOF97AI | https://x.com/KOF97AI/status/2122861184080920696
 - 68分 | Pionex Card（派网卡）：虚拟卡免开卡费/年费，Visa 返现 1% 抵手续费、卡内 USDT 享 5% 年化（大陆办不了） | Javary324 | https://x.com/Javary324/status/2120387965293617361
 - 67分 | Wise大陆身份证开户：身份证注册拿香港本地收款账号 | OnlyJettTian | https://x.com/OnlyJettTian/status/2127306636494864833
 - 67分 | 免费非限制图片模型 Qwen-Image-2.1-Uncensored-Omni-Quantized（HF Space 免登录试用） | 白嫖福利推送 | https://t.me/baipiaofl/66740
