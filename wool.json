@@ -1,5 +1,5 @@
 {
-  "count": 1511,
+  "count": 1512,
   "items": [
     {
       "id": 651,
@@ -13092,6 +13092,17 @@
       "notes": "68分（来源20/可验证23/价值14/时效12/风险8）。核实：getarcaneapp/arcane，BSD-3-Clause开源，约10700星，v3.2.0（2026-11-27）；Go后端+SvelteKit前端，Docker Compose一行部署，浏览器管理容器/镜像/网络/Compose项目，另有CLI与远程节点Agent；官网称Always free、无付费档。"
     },
     {
+      "id": 1617,
+      "title": "免费eSIM羊毛汇总：Jetpac/Eskimo/Nomad仍可领，新增Roamless/Red Bull Mobile/Kolet/GigSky×Visa/FlexiRoam×MC（Firsty中国区免费档12-04起暂停）",
+      "url": "https://t.me/baipiaofl/67534",
+      "author": "白嫖福利推送",
+      "category": "免费额度",
+      "score": 68,
+      "expiry_date": null,
+      "value": "多家免费eSIM小额流量汇总，免KYC免绑卡；新增5个渠道",
+      "notes": "68分（来源20/可验证17/价值12/时效11/风险8）。核实：已读NodeSeek原帖全文（post-1106693-1），表格完整。Jetpac Eterna 100MB/60天（年领4次）、Eskimo 500MB（最长2年）、Roamless $1.25体验金、Red Bull Mobile码TRAVELDEALZ兑最高1GB、Nomad新客1GB/3天、Kolet码AFKLDATA/FBDEAL兑1GB/2天、GigSky×Visa最高3GB/15天、FlexiRoam×MC每年1-3GB；均免KYC免绑卡（银行卡权益两项须对应卡BIN）。其中Jetpac/Eskimo/Nomad已在册（id1289/id507/id378），新增为Roamless、Red Bull Mobile、Kolet、GigSky×Visa、FlexiRoam×MC。重要变化：Firsty Free自2026-12-04起中国大陆等26个目的地暂停免费看广告档，在册id409（Firsty盘点）对中国区已过时，留待07:40复核轮处理。"
+    },
+    {
       "id": 1,
       "title": "Muse 注册门槛放宽？邮箱注册，部分用户免绑卡",
       "url": "https://x.com/Lovislexus/status/2119475670468415544",
@@ -16626,5 +16637,5 @@
   "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
   "source": "X 羊毛自动化收集 + 人工审计",
   "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
-  "updated_at": "2026-12-04T21:24:32+08:00"
+  "updated_at": "2026-12-04T22:06:53+08:00"
 }
