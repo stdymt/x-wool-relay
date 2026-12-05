@@ -1,5 +1,5 @@
 {
-  "count": 1535,
+  "count": 1540,
   "items": [
     {
       "id": 651,
@@ -7900,6 +7900,17 @@
       "notes": "77分（来源25/可验证24/价值8/时效10/风险10）。Google 官方博客 2026-12-03 发布证实：基于 Gemma 4 的医疗开放模型，26B MoE（每 token 激活约 4B 参数）+ E4B 端侧，支持原生工具调用、FHIR 病历查询、医疗评分代码生成；HF、Ollama、LiteRT-LM、llama.cpp、MLX 均已上线。注意：权重适用 HAI-DEF 条款（非 Apache/MIT），HF 需先接受条款授权；明确不可直接用于临床诊疗；面向健康 AI 开发者，受众偏窄。"
     },
     {
+      "id": 1644,
+      "title": "Hyperbeat U卡：CN护照免费开两张虚拟卡，账单可作地址证明；30天不用会被回收",
+      "url": "https://x.com/SecJack96/status/2129079774421401836",
+      "author": "SecJack96",
+      "category": "金融卡券",
+      "score": 77,
+      "expiry_date": null,
+      "value": "CN护照免费开两张虚拟U卡（普通+可接AI）；账单可作地址证明；30天不用会被回收、每月至少刷一笔保卡",
+      "notes": "77分（来源25/可验证20/价值13/时效12/风险7）。x_thread 核实原帖全文：Hyperbeat 账单（APP 首页头像-账户信息与对账单-导出）含地址和姓名，可作地址证明；作者称 30 天内不消费卡会被回收、后续开卡须 5U。第三方评测（sweepbase/cardtothefuture，2026-12-05）佐证：首张虚拟卡免费、之后每张 5 美元；返现基础 0.20%（帖主称 0.25%，略有出入），日常上限 1%。注意：30 天回收规则为作者说法，Hyperbeat 官方条款中未找到对应条文，以实际为准；开卡建议 CN 护照+英国地址证明+英国 IP，iOS App 须 iOS 26+，低版本走网页开户；须 Sumsub 认证。"
+    },
+    {
       "id": 515,
       "title": "TZERO 测试网空投：$T0 的 11% 用于空投（Season 0 占 5%，需 500 积分）",
       "url": "https://t.me/airdrop_alert_dot_com/3653",
@@ -9229,6 +9240,17 @@
       "expiry_date": "2026-12-15",
       "value": "15条汇总：扣子积分、Colab Antigravity、Mio $50、SubQ $15、eSIM 6.6港币、iOS限免",
       "notes": "74分（来源20/可验证20/价值15/时效13/风险6）。15条汇总：扣子每日免费领120积分（12/4-12/15，免费用户可领）、Google Colab免费Antigravity CLI、Google Pillowfort免费预览、Jabali×Tripo参赛领1000积分+7天MAX、OmniRush免费AI编程Agent、Mio新用户送$50额度、SubQ注册送$15（前1万名）、AlipayHK旅行+eSIM约6.6港币买10GB/30天、iOS限免应用多枚（含兑换码）。注意：美团LongCat实名领千万Tokens作者自标待核实、未找到官方条款；SubQ剩余名额未核实；iOS兑换码先到先得。"
+    },
+    {
+      "id": 1647,
+      "title": "Antigravity：家庭组共享的 Google AI Pro 不再共享 Pro 配额与付费模型",
+      "url": "https://x.com/mjjwiki/status/2129084818633998647",
+      "author": "mjjwiki",
+      "category": "订阅优惠",
+      "score": 74,
+      "expiry_date": null,
+      "value": "家庭组共享 Pro 的用户注意：Pro 配额与付费模型不再共享，仅入门配额可用",
+      "notes": "74分（来源24/可验证20/价值10/时效11/风险9）。mjjwiki 原帖；Google One 帮助页与 Google 开发者论坛多帖佐证：家庭组内 Antigravity 与 Flow 的用量限额全组共享；家庭成员仅得 Gemini 4 Hydrogen 与入门配额，Pro 配额与 Neon/Carbon 等付费模型不共享，须自己付费订阅。注意：该行为与官方页面“各成员独立享受权益”的表述存在出入，以实际为准；家庭组共享 Pro 的用户留意配额变化。"
     },
     {
       "id": 27,
@@ -10892,6 +10914,17 @@
       "notes": "72分。12条汇总：阶跃星辰StepThesis科研助力计划经澎湃新闻证实（12-04启动，高校/科研院所/企业研究机构+高中生可申请，专属模型API额度，3分钟表单、审核1-3工作日）；其余子项以帖面为准、未逐一核实。注意：Bivia为决策模型非聊天模型；ChainReactors开源守护计划与在册id1601同一项目；ChatGPT Plus Dots须Plus订阅；天翼云电脑截止时间未确认；TRAE MiniMax限免12-06 23:59截止。"
     },
     {
+      "id": 1646,
+      "title": "OpenAI 邮件定向送 Pro 2折优惠（80% off，限符合资格用户）",
+      "url": "https://t.me/baipiaofl/67601",
+      "author": "白嫖福利推送",
+      "category": "订阅优惠",
+      "score": 72,
+      "expiry_date": null,
+      "value": "定向邮件：Pro 2折（80% off），仅符合资格用户，查自己邮箱",
+      "notes": "72分（来源22/可验证20/价值13/时效11/风险6）。LINUX DO 原帖（topic/3305541）直读核实：帖主今日收到 OpenAI 邮件，80% 优惠；帖主称仅 $100 档可用、$500 档不可用，具体档位口径以邮件为准。链接为个人专属（帖主注明不能用在其他号），仅符合资格的 Plus 用户可用，须查收自己邮箱。注意：为定向邮件优惠，多数用户未必收到。"
+    },
+    {
       "id": 550,
       "title": "搬瓦工大阪 Equinix Ultra：$49.99/月，2核2G/40G SSD/500G流量（延迟与流媒体说法未证实）",
       "url": "https://x.com/fwqgo_com/status/2123634943838564863",
@@ -12111,6 +12144,28 @@
       "expiry_date": null,
       "value": "注册领 7 天会员，25000 积分用 DeepSeek Flash",
       "notes": "69分（来源20/可验证18/价值12/时效13/风险6）。核实：NodeSeek 原帖直读——百度搭子（dumate.cn）企业版注册免费领 7 天会员，得 25000 积分可用 DeepSeek Flash 模型；注意：仅原帖单一来源，官方活动条款未独立核到；“企业版注册”是否须企业资质未证实，领取以页面实时规则为准。"
+    },
+    {
+      "id": 1643,
+      "title": "ChatGPT Team 额度翻倍，快速模式不额外耗 token",
+      "url": "https://x.com/Aisiverto/status/2129080039434268806",
+      "author": "Aisiverto",
+      "category": "订阅优惠",
+      "score": 69,
+      "expiry_date": null,
+      "value": "Team 订阅者额度翻倍，快速模式不额外耗 token",
+      "notes": "69分（来源24/可验证18/价值12/时效6/风险9）。x_thread 核实原帖；回复证实配额翻倍 11 月底已知，并非今日新出，时效扣分。Team 为付费订阅（约 $25–30/人/月），翻倍仅惠及已有订阅者；快速模式不额外花 token 为帖主说法，未见官方公告原文。"
+    },
+    {
+      "id": 1645,
+      "title": "iPhone-control：AI 远程操作真机 iPhone/iPad，开源免费（Rust 单二进制，免 Xcode/越狱）",
+      "url": "https://t.me/DocOfCard_Channel/2587",
+      "author": "DocOfCard Channel",
+      "category": "软件工具",
+      "score": 69,
+      "expiry_date": null,
+      "value": "开源免费：AI 直接操作真机 iPhone/iPad，MCP 接入 Claude Code/Codex",
+      "notes": "69分（来源20/可验证23/价值10/时效9/风险7）。GitHub 仓库页直读核实：Derrors/iphone-control，公开，MIT 协议，247 星，2026-11-01 创建，298 提交，30 个 release。单 Rust 二进制，USB/Wi-Fi 操控真机，MCP 服务+实时画面；iOS 27+ 原生控制免 Apple ID，iOS 17–26 需免费 Apple ID 签 WebDriverAgent。注意：面向开发者/玩机用户，须自备 iPhone/iPad 与 Mac/Linux；操控真机涉及自动解锁与支付确认，以官方文档为准。"
     },
     {
       "id": 135,
@@ -16890,5 +16945,5 @@
   "scoring": "满分100（来源30/可验证25/价值20/时效15/风险10），60+进册，85+值得马上看",
   "source": "收集册空间 x-yang-mao-tie-zi-shou-ji（listposts 全量）",
   "sync": "本侧每小时单向同步到 stdymt/x-wool-relay，只读镜像",
-  "updated_at": "2026-12-05T12:47:47+08:00"
+  "updated_at": "2026-12-05T13:50:14+08:00"
 }
