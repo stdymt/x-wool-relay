@@ -2,14 +2,12 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-05T10:51:20+08:00　|　条目数：1532　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-05T11:47:01+08:00　|　条目数：1534　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-05 10:40 轮：4 条）
+## 本轮新增（2026-12-05 11:40 轮：2 条）
 
-- 78 | 英国 ASDA eSIM：£5 开卡 + TopCashback £14 返现，净赚 £9、长期保号 | 白嫖福利推送 | https://t.me/baipiaofl/67583
-- 78 | MiniCPM5-15B-A2.5B：OpenBMB 端侧 MoE 开源模型，15B 总参/2.5B 激活，Apache-2.0 | KOF97AI | https://x.com/KOF97AI/status/2129030105066516627
-- 77 | MedGemma 2：Google 医疗开放模型，26B MoE + E4B 端侧免费下载 | KOF97AI | https://x.com/KOF97AI/status/2129042903595180250
-- 70 | OpenEuroLLM Prelude 9B：端到端开源基座模型，权重+训练数据+日志全套 Apache-2.0 | KOF97AI | https://x.com/KOF97AI/status/2129034313698288121
+- 78 | Qwen4-35B-A3B 全量解禁版（OpenUncensored）：免费权重+GGUF+API，拒答 97→2 | BlockInsight214 | https://x.com/BlockInsight214/status/2129049509393223981
+- 65 | 甲骨文永久免费服务器：7 机房三网延迟实测分享（上海/成都） | Aisiverto | https://x.com/Aisiverto/status/2129054187292152284
 
 ## 全部条目（按分数从高到低）
 
@@ -610,6 +608,7 @@
 | 78 | FM1993 怀旧旋钮收音机 Pro 终身内购限时免费 | NodeSeek官方频道 | https://t.me/nodeseekc/1057519 |
 | 78 | 英国 ASDA eSIM：£5 开卡 + TopCashback £14 返现，净赚 £9、长期保号 | 白嫖福利推送 | https://t.me/baipiaofl/67583 |
 | 78 | MiniCPM5-15B-A2.5B：OpenBMB 端侧 MoE 开源模型，15B 总参/2.5B 激活，Apache-2.0 | KOF97AI | https://x.com/KOF97AI/status/2129030105066516627 |
+| 78 | Qwen4-35B-A3B 全量解禁版（OpenUncensored）：免费权重+GGUF+API，拒答 97→2 | BlockInsight214 | https://x.com/BlockInsight214/status/2129049509393223981 |
 | 77 | 腾讯 LightVela 新用户首月免费：4500 AI 积分 | yedabinbinah | https://x.com/yedabinbinah/status/2119462302240121289 |
 | 77 | 开源 Toonflow：两小时做一部 AI 短剧的工具 | tantanyuli | https://x.com/tantanyuli/status/2119493906794529019 |
 | 77 | 华为云小红书活动 200 元券有货了：6 个月国内/7 个月新加坡服务器 | yedabinbinah | https://x.com/yedabinbinah/status/2119575005327679850 |
@@ -1379,6 +1378,7 @@
 | 65 | Jane Street开源socratic-tutor：把大模型变成苏格拉底式私人导师（MIT，约9700星） | tantanyuli | https://x.com/tantanyuli/status/2128809036963262536 |
 | 65 | Ai2开源Molmo 3视觉语言模型：4B/8B，3D空间感知，Apache-2.0 | KOF97AI | https://x.com/KOF97AI/status/2128801110102012376 |
 | 65 | anidoodle开源代码视频制作Skill | tantanyuli | https://x.com/tantanyuli/status/2128839739209871664 |
+| 65 | 甲骨文永久免费服务器：7 机房三网延迟实测分享（上海/成都） | Aisiverto | https://x.com/Aisiverto/status/2129054187292152284 |
 | 64 | DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90 | fwqgo_com | https://x.com/fwqgo_com/status/2120313054583988549 |
 | 64 | 华为云免费小鸡：每天签到做任务攒积分换代金券续费（基本无限续费） | 白嫖福利推送 | https://t.me/baipiaofl/64679 |
 | 64 | Altare 免费云：Minecraft/应用托管 4GB 内存免费（帖子说的 6G 内存+10G 硬盘不属实） | 白嫖福利推送 | https://t.me/baipiaofl/65436 |
