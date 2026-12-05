@@ -2,26 +2,13 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-05T16:53:24+08:00　|　条目数：1562　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-05T17:52:47+08:00　|　条目数：1565　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-05 16:40 轮：16 条）
+## 本轮新增（2026-12-05 17:40 轮：3 条）
 
-- 72 | ChatGPT Business 免费试用：首月免费，最多 5 个 Standard 席位 | fanfankp | https://x.com/fanfankp/status/2128040062944170081
-- 72 | Antigravity CLI（agy）：谷歌官方终端 Agent，个人免费档 $0 | MUMUAI66 | https://x.com/MUMUAI66/status/2129107863826321677
-- 72 | Telegram Serverless：Bot 与 Mini App 后端免费托管 | MUMUAI66 | https://x.com/MUMUAI66/status/2129101766859886664
-- 70 | 招行万事达借记卡：微信立减金 ¥30 | fanfankp | https://x.com/fanfankp/status/2127770708352680143
-- 70 | OpenAI 免费 Plus 1 个月邮件：10 月 30 日邮件链接仍可领 | fanfankp | https://x.com/fanfankp/status/2127047523185332268
-- 70 | Meta Dream Render：每周免费 100 credits 做产品广告视频 | MUMUAI66 | https://x.com/MUMUAI66/status/2129122479587377657
-- 68 | RunAnywhere Wally：新号 $5 免费 credits，免绑卡 | MUMUAI66 | https://x.com/MUMUAI66/status/2129082100460703820
-- 68 | Meta AI Vibes：免费做 AI 短视频，无 credit 计数 | MUMUAI66 | https://x.com/MUMUAI66/status/2129036507080212732
-- 68 | Runway 免费档：注册送 125 credits | MUMUAI66 | https://x.com/MUMUAI66/status/2129015727806201997
-- 68 | ZORO Social AI Autopilot：免费 Beta 送 500 credits | MUMUAI66 | https://x.com/MUMUAI66/status/2128997755586842632
-- 65 | Povnomad 免费试用 eSIM：100MB/7天，52个目的地含中国大陆 | fanfankp | https://x.com/fanfankp/status/2128138496170696912
-- 65 | Recraft 免费档：新账号 60 credits，之后每日 30 credits | MUMUAI66 | https://x.com/MUMUAI66/status/2129092012964221199
-- 65 | Upsolve AI 免费档：1000 credits，约 500 个分析问题 | MUMUAI66 | https://x.com/MUMUAI66/status/2129033431409627568
-- 65 | 三张大厂免费 AI 证书：Anthropic、OpenAI、Higgsfield 官方课 | MUMUAI66 | https://x.com/MUMUAI66/status/2128868129816420715
-- 62 | imageic 公益生图：免登录，最高 4K | fanfankp | https://x.com/fanfankp/status/2127678177988182218
-- 62 | Berget AI Trial：€5 起始 credits，OpenAI 兼容 | MUMUAI66 | https://x.com/MUMUAI66/status/2129033431409627568
+- 84分 | OpenAI 大学生免费领 $100 Codex 编程额度（仅限美加大学生，SheerID 验证） | Lovislexus | https://x.com/Lovislexus/status/2129142918854439017
+- 83分 | 小米 MiMo Claw 云端 Agent 每天免费 4 小时（MiMo Studio，联动金山办公） | MUMUAI66 | https://x.com/MUMUAI66/status/2129147410207391925
+- 68分 | ABCD Office 免费在线办公：PDF/Word/Excel/PPT 互转编辑，免安装免注册 | Ylj158852 | https://x.com/Ylj158852/status/2129139212381511976
 
 ## 全部条目（按分数从高到低）
 
@@ -278,6 +265,7 @@
 | 84 | Framer黑五：年付Pro首年5折码BLACKFRIDAY26，送2000 Agent credits（至12-01） | KOF97AI | https://x.com/KOF97AI/status/2127351502864027725 |
 | 84 | Qoder Developer Pass：开源贡献者免费领1个月Ultra+20000积分（$200） | yedabinbinah | https://x.com/yedabinbinah/status/2127904367047258272 |
 | 84 | 杜高斯贝瑞士持牌银行MCA：14岁可开，中国大陆居民可申请，免费开户（约40欧元初始存款） | Lniosytest | https://x.com/Lniosytest/status/2128807260751282223 |
+| 84 | OpenAI 大学生免费领 $100 Codex 编程额度（仅限美加大学生，SheerID 验证） | Lovislexus | https://x.com/Lovislexus/status/2129142918854439017 |
 | 83 | Pulsar Money 11月返现提到4%：Pro用户前$3000消费全按4%返积分（到11月30日） | SecJack96 | https://x.com/SecJack96/status/2120889366524698761 |
 | 83 | Coarena 每天 $5 免费调 22 个模型：含 Opus 5.5、GPT-6.1 Sol、Gemini 4 Carbon，免绑卡 | lovethelife2333 | https://x.com/lovethelife2333/status/2121106000249827689 |
 | 83 | Oumi 免费送 $50 训练额度 + Vercel 免费 30B/501B 推理模型 | Ylj158852 | https://x.com/Ylj158852/status/2123265011111928188 |
@@ -313,6 +301,7 @@
 | 83 | Rime 语音 API 免费档：每月 $50 用量、免绑卡（TTS/语音对话） | KOF97AI | https://x.com/KOF97AI/status/2127724444689019312 |
 | 83 | book-to-skill：把技术书转成 Agent Skill 的开源工具（GitHub 3.6 万星） | tantanyuli | https://x.com/tantanyuli/status/2127814734942544121 |
 | 83 | TurboFieldfare：8GB Mac 本地跑 Gemma 4 26B，开源免费 | tantanyuli | https://x.com/tantanyuli/status/2128594372090613859 |
+| 83 | 小米 MiMo Claw 云端 Agent 每天免费 4 小时（MiMo Studio，联动金山办公） | MUMUAI66 | https://x.com/MUMUAI66/status/2129147410207391925 |
 | 82 | Google Colab 免费版可用 16GB 显存 T4（另有 TPU） | Lovislexus | https://x.com/Lovislexus/status/2119465791674540075 |
 | 82 | Kaggle 免费 2 张 T4 GPU（每张 16GB），每周约 30 小时 | Lovislexus | https://x.com/Lovislexus/status/2119573181153632464 |
 | 82 | UnoRouter 新增 8 个免费端点（含 GPT 5.6 Luna），免绑卡 | BlockInsight214 | https://x.com/BlockInsight214/status/2119560092454699231 |
@@ -1254,6 +1243,7 @@
 | 68 | Meta AI Vibes：免费做 AI 短视频，无 credit 计数 | MUMUAI66 | https://x.com/MUMUAI66/status/2129036507080212732 |
 | 68 | ZORO Social AI Autopilot：免费 Beta 送 500 credits | MUMUAI66 | https://x.com/MUMUAI66/status/2128997755586842632 |
 | 68 | Runway 免费档：注册送 125 credits | MUMUAI66 | https://x.com/MUMUAI66/status/2129015727806201997 |
+| 68 | ABCD Office 免费在线办公：PDF/Word/Excel/PPT 互转编辑，免安装免注册 | Ylj158852 | https://x.com/Ylj158852/status/2129139212381511976 |
 | 67 | Muse 注册门槛放宽？邮箱注册，部分用户免绑卡 | Lovislexus | https://x.com/Lovislexus/status/2119475670468415544 |
 | 67 | 京东PLUS 1积分+0.1元兑智谱AI会员周卡（5000积分，约2000万+tokens） | NodeSeek官方频道 | https://t.me/nodeseekc/999068 |
 | 67 | Plasma One 会员调整 11 月 11 日生效：免费 Core 11 月 16 日到期降级（返现口径待官方确认） | mjjwiki | https://x.com/mjjwiki/status/2120142277171667356 |
