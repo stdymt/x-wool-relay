@@ -1,5 +1,5 @@
 {
-  "count": 1571,
+  "count": 1575,
   "items": [
     {
       "id": 802,
@@ -1487,6 +1487,17 @@
       "notes": "评分87分（来源25/可验证25/价值12/时效15/风险10）。原帖与官网 articul8.ai/bivia 均已核实：Bivia 决策模型首发优惠，前 10000 名免费领 10 亿 tokens（10亿=1B），免订阅；定价 $0.042/百万输入 tokens、输出 $0；Articul8 为 Intel 背景 AI 公司，Bivia 2026-10-28 发布。注意：①“90天有效”是作者后续帖说法，官网未写截止日与有效期；②链接指向 app.articul8.ai 登录页，需注册领 API Key；③这是决策模型（只做判断、不生成文本），不是通用大模型，适合接 Agent/工作流。"
     },
     {
+      "id": 1675,
+      "title": "Tinsel Alpha 免费编程模型 API：100 万上下文，OpenRouter/Vercel/OpenCode 三入口 $0",
+      "url": "https://x.com/Lovislexus/status/2129162655701320124",
+      "author": "Lovislexus",
+      "category": "免费额度",
+      "score": 86,
+      "expiry_date": null,
+      "value": "100 万上下文免费编程模型 API，$0",
+      "notes": "86分。OpenRouter 官网证实：stealth/tinsel-alpha，100 万上下文，输入/输出 $0/M，12-04 上线，免费收集反馈期；Vercel AI Gateway 同步免费上线。用途：编程小任务、工具调用。注意：隐身模型，OpenRouter 提示 prompt 可能被提供方保留（不用于训练）；OpenCode 称有地区限制，Vercel 注明不支持零数据保留；免费期随时可能结束，属限时福利。"
+    },
+    {
       "id": 1628,
       "title": "Grok for Builders 免费申请 Ultra 会员",
       "url": "https://x.com/Lovislexus/status/2128965067387388340",
@@ -1672,17 +1683,6 @@
       "expiry_date": null,
       "value": "VPS 1GB $15.98/年起，黑五价终身续费同价；共享主机 $9.49/年起",
       "notes": "86分（来源28/可验证22/价值16/时效12/风险8）。官网 2026 黑五页 racknerd.com/BlackFriday 核实属实，但 $7.99/年全站找不到，与 2026 现行价及 2025 年最低档 $10.60/年均对不上，疑似旧档或误传。VPS：1GB $15.98/年（1核、20GB SSD、1GB 内存、3TB 流量）、2.5GB $27.98/年、4GB $47.98/年（主推）、6GB $74.98/年、8GB $94.98/年；共享主机最低 $9.49/年；分销主机 $29.88/年起；独立服务器 $64/月起。FAQ 称黑五价格为终身续费同价。注意：页顶倒计时为滚动式短倒计时（核查时仅约 10 分钟且在走动），官网未给出黑五固定结束日。机房为美国达拉斯，共享面板为 AdminBolt。85+ 二审：浏览器核实已重开原帖与官方来源复核一致，留待晨报头条。"
-    },
-    {
-      "id": 1675,
-      "title": "Tinsel Alpha 免费编程模型 API：100 万上下文，OpenRouter/Vercel/OpenCode 三入口 $0",
-      "url": "https://x.com/Lovislexus/status/2129162655701320124",
-      "author": "Lovislexus",
-      "category": "免费额度",
-      "score": 86,
-      "expiry_date": null,
-      "value": "100 万上下文免费编程模型 API，$0",
-      "notes": "86分。OpenRouter 官网证实：stealth/tinsel-alpha，100 万上下文，输入/输出 $0/M，12-04 上线，免费收集反馈期；Vercel AI Gateway 同步免费上线。用途：编程小任务、工具调用。注意：隐身模型，OpenRouter 提示 prompt 可能被提供方保留（不用于训练）；OpenCode 称有地区限制，Vercel 注明不支持零数据保留；免费期随时可能结束，属限时福利。"
     },
     {
       "id": 1648,
@@ -2246,6 +2246,17 @@
       "notes": "85分（来源25/可验证25/价值10/时效15/风险10）。原帖与 clipseek.ai 官网均已核实：ClipSeek 可用自然语言搜无版权免费素材（视频、照片、插画），Free media 页明确写明 royalty-free；桌面应用 Free 版 $0、本地运行、不用登录不用绑卡，可导入最多 5 GiB。注意：桌面端超过 5 GiB 导入量需 Pro（一次性付费、早鸟价 $15，原价 $29，终身使用、14 天退款）。"
     },
     {
+      "id": 1678,
+      "title": "KRAFTON Raon-1 mini 开源模型：API 限时免费，游客免登录试用，30B 262K 上下文",
+      "url": "https://x.com/MUMUAI66/status/2129155039319208006",
+      "author": "MUMUAI66",
+      "category": "免费额度",
+      "score": 84,
+      "expiry_date": null,
+      "value": "开源 30B 模型 API 限时免费，免登录试用",
+      "notes": "84分。Hugging Face 官方模型卡证实：KRAFTON/Raon-1-mini，30B-A4B MoE，Apache 2.0，262K 上下文，六档思考深度，AIME 2026 96.7（厂商自报）；正式版 11-25 发布。官方控制台 API 限时免费（未公布截止日，限速），游客 Playground 免登录可聊；权重可本地部署，NVFP4 版 24GB 显存可跑满 256K。注意：跑分均为厂商自报未独立复现；游客对话默认用于训练，须在设置里关闭；免费期结束时间未知。"
+    },
+    {
       "id": 1670,
       "title": "OpenAI 大学生免费领 $100 Codex 编程额度（仅限美加大学生，SheerID 验证）",
       "url": "https://x.com/Lovislexus/status/2129142918854439017",
@@ -2785,15 +2796,15 @@
       "notes": "84分（来源22/可验证25/价值12/时效15/风险10）：X 原帖 + GitHub 官方仓库 NousResearch/hermes-agent 浏览器只读核实：公开仓库、MIT 协议、262.4k stars、58.6k forks，最新版 v0.23.1（约 19 小时前发布）；自带学习循环的 AI Agent，可从经验中创建并改进技能，支持多步任务执行、工具调用与记忆。注意：README 另提到可选的 Nous Portal 订阅（一份订阅覆盖多项服务），属可选服务，仓库本身免费；跑起来须自备模型 API 或本地模型。"
     },
     {
-      "id": 1678,
-      "title": "KRAFTON Raon-1 mini 开源模型：API 限时免费，游客免登录试用，30B 262K 上下文",
-      "url": "https://x.com/MUMUAI66/status/2129155039319208006",
-      "author": "MUMUAI66",
-      "category": "免费额度",
-      "score": 84,
-      "expiry_date": null,
-      "value": "开源 30B 模型 API 限时免费，免登录试用",
-      "notes": "84分。Hugging Face 官方模型卡证实：KRAFTON/Raon-1-mini，30B-A4B MoE，Apache 2.0，262K 上下文，六档思考深度，AIME 2026 96.7（厂商自报）；正式版 11-25 发布。官方控制台 API 限时免费（未公布截止日，限速），游客 Playground 免登录可聊；权重可本地部署，NVFP4 版 24GB 显存可跑满 256K。注意：跑分均为厂商自报未独立复现；游客对话默认用于训练，须在设置里关闭；免费期结束时间未知。"
+      "id": 1680,
+      "title": "香港手机卡保号7张对比：ClubSIM年15港币 / hahaSIM年10港币最便宜",
+      "url": "https://x.com/OnlyJettTian/status/2129177715777454112",
+      "author": "OnlyJettTian",
+      "category": "其他",
+      "score": 83,
+      "expiry_date": "2026-12-31",
+      "value": "香港号码保号最低每年10港币起",
+      "notes": "83分。X原帖逐条对照独立文章（web3life.dev，价格截至2026-11-12）核实：ClubSIM首单53港币（38漫游包+15通行证），往后每年15港币通行证保号；hahaSIM卡费50港币自带50话费、每年官网充10港币续365天；csl HK Mobi年卡充20保一年（优惠到2026-12-31）；电信蓝卡接听0.39/分钟但须赴港激活；6港币保号一年已成历史。注意：香港储值卡须实名，护照或港澳通行证，大陆身份证不行。"
     },
     {
       "id": 1671,
@@ -6085,6 +6096,17 @@
       "notes": "79分（来源22/可验证20/价值15/时效15/风险7）。已核实：Kaggle官方文档确认T4 x2（2×16GB）、每周约30小时、单次最长12小时、需手机验证、无需绑卡。注意：Kaggle可接受使用政策把与机器学习无关的跑服务列为滥用，长期挂Ollama对外提供接口有封号风险；30B量化版需自行调显存。"
     },
     {
+      "id": 1679,
+      "title": "Ghost-Downloader-3：免费开源全能下载器（替代IDM，GitHub 2.4万星）",
+      "url": "https://x.com/OnlyJettTian/status/2129166894217543948",
+      "author": "OnlyJettTian",
+      "category": "软件工具",
+      "score": 78,
+      "expiry_date": null,
+      "value": "免费开源，替代付费下载器IDM",
+      "notes": "78分。X原帖+GitHub多源核实：XiaoYouChR/Ghost-Downloader-3，GPL-3.0，约2.4万星（2026-12-05），Win/Mac/Linux/Android四端，HTTP/BT/FTP/M3U8/DASH/eD2k全支持，断点续传。注意：单人维护、更新放缓；m3u8/DRM相关功能注意合规。"
+    },
+    {
       "id": 1641,
       "title": "Qwen4-35B-A3B 全量解禁版（OpenUncensored）：免费权重+GGUF+API，拒答 97→2",
       "url": "https://x.com/BlockInsight214/status/2129049509393223981",
@@ -9000,6 +9022,17 @@
       "notes": "评分75分（来源20/可验证25/价值10/时效15/风险5）。原帖经 st3 CDP wool-fetch.py 核实存在；Ondo Perps 积分计划经多方来源核实：Ondo Foundation 每周固定发 500 万 Ondo Points，按交易量与持仓开仓量加权分配；另有每周 USDC 池（11 月 3–9 日那周 25 万美元，分做市/交易量/持仓三池），奖励 48 小时内直接入账、无需领取。注意：①这不是白拿——要入金 USDC 做永续合约交易（最高 20 倍杠杆），本金有亏损风险；积分本身无代币兑换承诺、未定价。②小额参与者按量分配，分到的 USDC 很少。③美国、加拿大、巴拿马等地区不可用。④推荐奖励至 11 月 11 日，每位合格推荐最高 60 美元 USDC。更新（2026-11-17 AIRDROPS.IO 日报）：Season 1 于 11 月 30 日结束（至 11 月 30 日 1.2 倍积分），12 月初须手动领取，逾期作废；仅限非美国用户。"
     },
     {
+      "id": 1681,
+      "title": "Cmlink英国保号套餐：15英镑一年（需电话客服开通，附1G/年流量）",
+      "url": "https://x.com/Aisiverto/status/2129166653468659719",
+      "author": "Aisiverto",
+      "category": "其他",
+      "score": 74,
+      "expiry_date": null,
+      "value": "英国号码保号15英镑/年",
+      "notes": "74分。X原帖+奶昔论坛印证：Cmlink UK确有15英镑/年保号套餐，但APP/网页里没有，需打10086找客服开通；作者已更正流量为一年1G（非每月1G）。注意：Cmlink须在英国/香港/欧盟激活，长期在内地漫游受公平使用政策限制；365天无套餐、30天后号码可能注销。"
+    },
+    {
       "id": 1647,
       "title": "Antigravity：家庭组共享的 Google AI Pro 不再共享 Pro 配额与付费模型",
       "url": "https://x.com/mjjwiki/status/2129084818633998647",
@@ -9823,6 +9856,28 @@
       "expiry_date": "一次性 $5 额度 90 天有效（每日 1000 credits 免费测试已于 11-12 结束）",
       "value": "一次性 $5 额度（约 5000 credits，90 天有效），之后按量付费；每日免费已结束",
       "notes": "73分（来源25/可验证25/价值8/时效10/风险5）。【2026-11-18 07:40晨报复核改写】原每日 1000 credits 免费已结束：aipromonow 2026-11-13 更新核实，Simular 11 月 12 日发邮件称免费测试当天关闭、每日额度不再刷新；测试用户得一次性 $5 额度（约 5000 credits，90 天有效），之后按量付费或订订阅（simular.ai 官方比价页亦写“$5 of free credit once”）。仍有效的部分：约 4 核 8G/40GB Ubuntu 云电脑，给 AI Agent 用（MCP 接入），免绑卡，Google/GitHub 登录即可；$5 额度约合 2 核 4G 机型 50 小时。注意：无公网入口、闲置休眠，不能当 VPS/节点用；$5 额度用完须付费（约 $0.10/小时）。"
+    },
+    {
+      "id": 1674,
+      "title": "Infinall 免费 AI 站：Fable 5.2、MiniMax H3 号称不限次数",
+      "url": "https://x.com/Lovislexus/status/2129154048452591916",
+      "author": "Lovislexus",
+      "category": "免费额度",
+      "score": 72,
+      "expiry_date": null,
+      "value": "免费聊 Fable 5.2、MiniMax H3（额度未证实不限量）",
+      "notes": "72分。帖称 app.infinall.ai 可免费聊 Fable 5.2、MiniMax H3，号称不限次数；同帖回复提醒：页顶写 Unlimited、0 credits，角落却挂 1000 credits，模型按 cr/s 计费，当试用可以，别当稳定不限量。第三方平台，别上传敏感资料、别用主号。未独立实测额度是否真的不限量。"
+    },
+    {
+      "id": 1673,
+      "title": "AutoClip 免费开源：扔视频链接自动剪成片，纯本地运行",
+      "url": "https://x.com/OnlyJettTian/status/2129150536809087418",
+      "author": "OnlyJettTian",
+      "category": "软件工具",
+      "score": 72,
+      "expiry_date": null,
+      "value": "免费开源自动剪辑，本地运行",
+      "notes": "72分。GitHub zhouxiaoka/autoclip，帖称 2.2 万星；纯本地运行不上传素材，扔 Bilibili/YouTube 链接自动抓高光、切分、加字幕、配封面，支持 20 种语言、36 套模板，Win/Mac 安装包齐全。免费开源工具，非限时福利。"
     },
     {
       "id": 1661,
@@ -11055,28 +11110,6 @@
       "expiry_date": null,
       "value": "6 项免费资源一次收齐，Kaggle GPU 与 Codespaces 最实在。",
       "notes": "72分（来源20/可验证20/价值12/时效15/风险5）。原帖已核实；Simular Box 免费档、Kaggle 每周约 30 小时 GPU、Codespaces 每月 120 核小时、Cloudflare Workers 每天 10 万次请求均已证实；Pxxl 台湾免费节点、Cloady 西雅图免费节点未核实，免费节点安全性不明，谨慎使用。"
-    },
-    {
-      "id": 1674,
-      "title": "Infinall 免费 AI 站：Fable 5.2、MiniMax H3 号称不限次数",
-      "url": "https://x.com/Lovislexus/status/2129154048452591916",
-      "author": "Lovislexus",
-      "category": "免费额度",
-      "score": 72,
-      "expiry_date": null,
-      "value": "免费聊 Fable 5.2、MiniMax H3（额度未证实不限量）",
-      "notes": "72分。帖称 app.infinall.ai 可免费聊 Fable 5.2、MiniMax H3，号称不限次数；同帖回复提醒：页顶写 Unlimited、0 credits，角落却挂 1000 credits，模型按 cr/s 计费，当试用可以，别当稳定不限量。第三方平台，别上传敏感资料、别用主号。未独立实测额度是否真的不限量。"
-    },
-    {
-      "id": 1673,
-      "title": "AutoClip 免费开源：扔视频链接自动剪成片，纯本地运行",
-      "url": "https://x.com/OnlyJettTian/status/2129150536809087418",
-      "author": "OnlyJettTian",
-      "category": "软件工具",
-      "score": 72,
-      "expiry_date": null,
-      "value": "免费开源自动剪辑，本地运行",
-      "notes": "72分。GitHub zhouxiaoka/autoclip，帖称 2.2 万星；纯本地运行不上传素材，扔 Bilibili/YouTube 链接自动抓高光、切分、加字幕、配封面，支持 20 种语言、36 套模板，Win/Mac 安装包齐全。免费开源工具，非限时福利。"
     },
     {
       "id": 1357,
@@ -14126,6 +14159,28 @@
       "notes": "评分 66 分（来源24/可验证15/价值13/时效10/风险4）。配置属实：1核/1GB/50GB HDD/1Gbps/1TB月流量的精品CN2套餐确实存在，2026-08促销价$4.99/月。但帖称“原价$11.29、新人券后$4.52、续费也4折”未证实：官网未见$11.29标价与$4.52结算价；官网黑五口径为续费7折（Renewal Benefit 30% Off），与“续费4折”不符；$11.29×40%=$4.52算术成立且有黑五报道提及VPS 4折券，但是否适用精品CN2、能否叠加未证实。当前黑五精品CN2官网口径$9.10/月起（2核2G），已无1核1G档。结算价以官网收银台为准。"
     },
     {
+      "id": 1682,
+      "title": "Leaflow Fleet兑换码领1个月Pro：FLEET-LDO-W1（首批15份，48小时有效）",
+      "url": "https://x.com/MUMUAI66/status/2129174534196769031",
+      "author": "MUMUAI66",
+      "category": "云服务器",
+      "score": 65,
+      "expiry_date": "2026-12-07",
+      "value": "免费领1个月Pro（Free档已免费不限台数）",
+      "notes": "65分。x_thread读原帖核实全文：注册Leaflow账号，设置→套餐与账单→使用兑换码，输入FLEET-LDO-W1领1个月Pro；Free档本身不限机器台数、无需绑卡。注意：首批兑换码仅15份、48小时内有效，先到先得，未实测；抢光后明午12:05与明晚20:15楼下补仓，单账号最高叠加44天；中继无操作30分钟自动休眠。"
+    },
+    {
+      "id": 1676,
+      "title": "AGY Powertools：Antigravity 免费开源插件，汉化+额度看板+会话分支",
+      "url": "https://x.com/MUMUAI66/status/2129162205425996231",
+      "author": "MUMUAI66",
+      "category": "软件工具",
+      "score": 65,
+      "expiry_date": null,
+      "value": "Antigravity 免费增强插件，开源",
+      "notes": "65分。GitHub WhiteBr1ck/agy-powertools，帖称 4,567 星；Antigravity 2.0 原生界面增强插件，不改客户端安装文件：13 种界面语言、上下文与用量双环、53 周用量热力图、会话分支、紧凑排版；用安装提示词发给 Antigravity 自装，卸载跑 uninstall 脚本不影响设置与聊天记录。注意：只读本地用量数据；客户端大更新后可能失效，macOS 可能破坏应用签名；多账号切换与独立代理默认关闭。"
+    },
+    {
       "id": 1667,
       "title": "三张大厂免费 AI 证书：Anthropic、OpenAI、Higgsfield 官方课",
       "url": "https://x.com/MUMUAI66/status/2128868129816420715",
@@ -15391,15 +15446,15 @@
       "notes": "65分（来源22/可验证10/价值10/时效15/风险8）。与本轮另一条Kaggle帖同源，属于同一玩法的概念版，无具体步骤；核心事实（T4 x2、每周约30小时）已按Kaggle官方文档核实。"
     },
     {
-      "id": 1676,
-      "title": "AGY Powertools：Antigravity 免费开源插件，汉化+额度看板+会话分支",
-      "url": "https://x.com/MUMUAI66/status/2129162205425996231",
-      "author": "MUMUAI66",
-      "category": "软件工具",
-      "score": 65,
+      "id": 1677,
+      "title": "《豆包工作粉皮书》免费：27 课 AI 办公教程，附可复制提示词",
+      "url": "https://x.com/Mileson07/status/2129162433889771994",
+      "author": "Mileson07",
+      "category": "其他",
+      "score": 64,
       "expiry_date": null,
-      "value": "Antigravity 免费增强插件，开源",
-      "notes": "65分。GitHub WhiteBr1ck/agy-powertools，帖称 4,567 星；Antigravity 2.0 原生界面增强插件，不改客户端安装文件：13 种界面语言、上下文与用量双环、53 周用量热力图、会话分支、紧凑排版；用安装提示词发给 Antigravity 自装，卸载跑 uninstall 脚本不影响设置与聊天记录。注意：只读本地用量数据；客户端大更新后可能失效，macOS 可能破坏应用签名；多账号切换与独立代理默认关闭。"
+      "value": "免费 27 课 AI 办公电子书",
+      "notes": "64分。作者自推免费电子书《豆包工作粉皮书》，27 课，带操作截图与可直接复制的提示词，面向想用 AI 干活的职场人（如第 16 课把乱表做成每天自动更新的看板）。注意：领取入口在帖子图片中，正文未给链接，未核实领取方式；作者自推，内容质量未独立验证。"
     },
     {
       "id": 1302,
@@ -15587,17 +15642,6 @@
       "expiry_date": "无明确截止日（以结算页为准）",
       "value": "美国 CN2 GIA 年付 $29.90（约 ¥200/年），2核1G/20G NVMe，适合轻量建站与 API 中转。",
       "notes": "64分（来源20/可验证15/价值12/时效12/风险5）：fwqgo_com 原帖浏览器只读核实全文：DotDotNetworks 美国机房 AMD EPYC 2 核/1GB DDR4/20GB NVMe/50Mbps/500GB 流量，电信双程 CN2 GIA + 移动双程 CMIN2 + 联通去程 4837 回程 CN2 GIA，1 个 IPv4，年付 $29.90。注意：①价格未向官网核实，以结算页为准；②正文未写商家名，链接域名 dotdotnetworks.com，含推广参数 aff=73；③商家小众、新西兰 ASN 属性，不承诺流媒体解锁；④须年付预付。"
-    },
-    {
-      "id": 1677,
-      "title": "《豆包工作粉皮书》免费：27 课 AI 办公教程，附可复制提示词",
-      "url": "https://x.com/Mileson07/status/2129162433889771994",
-      "author": "Mileson07",
-      "category": "其他",
-      "score": 64,
-      "expiry_date": null,
-      "value": "免费 27 课 AI 办公电子书",
-      "notes": "64分。作者自推免费电子书《豆包工作粉皮书》，27 课，带操作截图与可直接复制的提示词，面向想用 AI 干活的职场人（如第 16 课把乱表做成每天自动更新的看板）。注意：领取入口在帖子图片中，正文未给链接，未核实领取方式；作者自推，内容质量未独立验证。"
     },
     {
       "id": 1231,
@@ -17286,5 +17330,5 @@
   "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60+进册，85+值得马上看",
   "source": "X 羊毛自动化收集 + 人工审计",
   "sync": "单向同步：本侧收集册 -> GitHub 公开仓库 stdymt/x-wool-relay（只读镜像），每小时更新",
-  "updated_at": "2026-12-05T18:52:31+08:00"
+  "updated_at": "2026-12-05T19:52:00+08:00"
 }
