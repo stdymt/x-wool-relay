@@ -2,12 +2,14 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-05T14:48:41+08:00　|　条目数：1542　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-05T15:51:12+08:00　|　条目数：1546　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-05 14:40 轮：5 条）
+## 本轮新增（2026-12-05 15:40 轮：4 条）
 
-- 85 | MiniMax M4使用反馈征集，10条优质反馈送M Plan Build月卡（469元/月），截止12-08 12:00 | 白嫖福利推送 | https://t.me/baipiaofl/67612
-- 72 | 恒生优进理财开户推荐奖赏（200港币现金，12月31日截止；帖称400有误） | SecJack96 | https://x.com/SecJack96/status/2129097901792235765
+- 77 | 英国 giffgaff 实体卡：卡免费、首充10镑，0月租+44号、国内漫游收短信免费 | OnlyJettTian | https://x.com/OnlyJettTian/status/2129116060461007285
+- 76 | 库库2期签到：连签30天领百度网盘SVIP月卡（12-05至2027-01-18） | NodeSeek官方频道 | https://t.me/nodeseekc/1058129
+- 72 | Concat：免费开源剪映平替，Win/Mac/Linux/安卓，4K导出无水印 | Ylj158852 | https://x.com/Ylj158852/status/2129107105412153593
+- 70 | 汇丰 Trade25：26–35岁可加入至2026年底，月费25港币、每月首25万交易$0佣 | OnlyJettTian | https://x.com/OnlyJettTian/status/2129109264866091025
 
 ## 全部条目（按分数从高到低）
 
@@ -117,7 +119,7 @@
 | 88 | RackNerd 黑五 2.5GB KVM VPS $27.98/年终身续费 | fwqgo_com | https://x.com/fwqgo_com/status/2125903287987970093 |
 | 88 | 华硕笔记本送Google AI Pro免费3个月（指定型号，兑换截止2027-09-10） | Lovislexus | https://x.com/Lovislexus/status/2126591933711810959 |
 | 87 | Articul8 Bivia 免费领 10 亿 Token：前 10000 名，免绑卡 | yedabinbinah | https://x.com/yedabinbinah/status/2119047941101109491 |
-| 87 | Free-Hosting.org 免费虚拟主机：长期免费，3 个账户/5GB 空间/不限流量（免绑卡） | None | https://t.me/baipiaofl/64261 |
+| 87 | Free-Hosting.org 免费虚拟主机：长期免费，3 个账户/5GB 空间/不限流量（免绑卡） |  | https://t.me/baipiaofl/64261 |
 | 87 | AssemblyAI 新账号送 $50 免费额度：语音转写约 185 小时，不过期、免绑卡 | lovethelife2333 | https://x.com/lovethelife2333/status/2120377899224121773 |
 | 87 | Firefox 内置免费 VPN 限时无限流量：11 月 10 日–2027 年 1 月 31 日（Mozilla 官方博客） | Javary324 | https://x.com/Javary324/status/2120480200823820797 |
 | 87 | URnetwork 免费领每天 30GB 住宅 IP：多国出口、不绑卡 | Lovislexus | https://x.com/Lovislexus/status/2120652793786794405 |
@@ -733,6 +735,7 @@
 | 77 | Pinecone 向量嵌入包含额度翻倍至12月31日（Starter每模型每月1000万tokens） | KOF97AI | https://x.com/KOF97AI/status/2129012400640942148 |
 | 77 | MedGemma 2：Google 医疗开放模型，26B MoE + E4B 端侧免费下载 | KOF97AI | https://x.com/KOF97AI/status/2129042903595180250 |
 | 77 | Hyperbeat U卡：CN护照免费开两张虚拟卡，账单可作地址证明；30天不用会被回收 | SecJack96 | https://x.com/SecJack96/status/2129079774421401836 |
+| 77 | 英国 giffgaff 实体卡：卡免费、首充10镑，0月租+44号、国内漫游收短信免费 | OnlyJettTian | https://x.com/OnlyJettTian/status/2129116060461007285 |
 | 76 | TZERO 测试网空投：$T0 的 11% 用于空投（Season 0 占 5%，需 500 积分） | AirdropAlert-com | Crypto Airdrops for Everyone | https://t.me/airdrop_alert_dot_com/3653 |
 | 76 | AlexHost黑五：VPS 30%循环折扣码30BF，仅英/罗/保三地，限量60台 | NodeSeek官方频道 | https://t.me/nodeseekc/1021343 |
 | 76 | 免费开源可视化提示词库：AI绘画服饰/姿态/机位（Deeyu/ai-costume-gallery-zh） | KOF97AI | https://x.com/KOF97AI/status/2123734998151008530 |
@@ -759,6 +762,7 @@
 | 76 | TinyFish免费搜索/抓取API：TinySearch与TinyFetch $0免绑卡（另有$8新人钱包额度） | KOF97AI | https://x.com/KOF97AI/status/2127415245945901093 |
 | 76 | 支付宝“攒黄金”新一期：免费薅30-40消费券红包 | 白嫖福利推送 | https://t.me/baipiaofl/67199 |
 | 76 | TRAE中国版MiniMax新人限时免费体验：活动期间新注册账号每日免费（至12-06） | KOF97AI | https://x.com/KOF97AI/status/2128719935497191773 |
+| 76 | 库库2期签到：连签30天领百度网盘SVIP月卡（12-05至2027-01-18） | NodeSeek官方频道 | https://t.me/nodeseekc/1058129 |
 | 75 | Ondo Perps 每周 500 万积分 + USDC 池：交易量与持仓分奖励 | AllForAirdrop | https://x.com/AllForAirdrop/status/2080828560336679096 |
 | 75 | 腾讯 EdgeOne Makers 免费版：每月白拿 50 万 Token 模型额度（免绑卡） | lovethelife2333 | https://x.com/lovethelife2333/status/2119730548385943778 |
 | 75 | 微软 AI Agents 免费开源课程：18 节课从零学做 AI 智能体（中文翻译全） | tantanyuli | https://x.com/tantanyuli/status/2120203834370707476 |
@@ -1008,6 +1012,7 @@
 | 72 | 12月4日晚间羊毛速报｜12项免费福利：阶跃星辰科研助力、Evalship、Pitch、eSIM、云电脑 | lovethelife2333 | https://x.com/lovethelife2333/status/2128899061319111017 |
 | 72 | OpenAI 邮件定向送 Pro 2折优惠（80% off，限符合资格用户） | 白嫖福利推送 | https://t.me/baipiaofl/67601 |
 | 72 | 恒生优进理财开户推荐奖赏(200港币现金,12月31日截止) | SecJack96 | https://x.com/SecJack96/status/2129097901792235765 |
+| 72 | Concat：免费开源剪映平替，Win/Mac/Linux/安卓，4K导出无水印 | Ylj158852 | https://x.com/Ylj158852/status/2129107105412153593 |
 | 71 | 搬瓦工大阪 Equinix Ultra：$49.99/月，2核2G/40G SSD/500G流量（延迟与流媒体说法未证实） | fwqgo_com | https://x.com/fwqgo_com/status/2123634943838564863 |
 | 71 | buzzchain测试网：质押领验证者NFT分$BUZZ（发帖无奖励，BGE待定） | duola_eth | https://x.com/duola_eth/status/2123685840467702247 |
 | 71 | AWS Quick 免费档+30天Plus试用 | fwqgo_com | https://x.com/fwqgo_com/status/2124179865880641740 |
@@ -1022,7 +1027,7 @@
 | 70 | 开源 PerkRadar：本地运行的羊毛线索聚合器，每 2 小时自动整理免费领取与限时优惠 | 白嫖福利推送 | https://t.me/baipiaofl/64190 |
 | 70 | 学生认证福利汇总：Azure $100、GlaDOS 每月100G、GitHub学生包3域名、JetBrains全家桶免费 | Lovislexus | https://x.com/Lovislexus/status/2119950665992560767 |
 | 70 | Zero Breach Toolkit：免费开源间谍软件自查工具（查 Pegasus 等痕迹） | lovethelife2333 | https://x.com/lovethelife2333/status/2120000265768337416 |
-| 70 | 腾讯云 11.11 秒杀：11 月 11 日 10 点开抢，每整点 1 场共 13 场（官方活动截图已确认） | None | https://x.com/yedabinbinah/status/2120067652353941696 |
+| 70 | 腾讯云 11.11 秒杀：11 月 11 日 10 点开抢，每整点 1 场共 13 场（官方活动截图已确认） |  | https://x.com/yedabinbinah/status/2120067652353941696 |
 | 70 | vbskycn/iptv：开源免费直播源，每 6 小时自动检测更新（TXT/M3U） | tantanyuli | https://x.com/tantanyuli/status/2120148973138886906 |
 | 70 | Nexo Card 双模式万事达卡：最高 2% 返现（仅欧洲，需 $5000 以上持仓） | Javary324 | https://x.com/Javary324/status/2120409730543915252 |
 | 70 | 韩国 AI 助手 Pickle 免费：注册送 1 张重置卡，邀好友双方各得 1 张（+86 号码不支持） | 白嫖福利推送 | https://t.me/baipiaofl/64562 |
@@ -1094,6 +1099,7 @@
 | 70 | FLOP Network 激励测试网：免费聊AI赚空投凭证 | AirdropAlert-com | https://t.me/airdrop_alert_dot_com/3698 |
 | 70 | OpenEuroLLM Prelude 9B：端到端开源基座模型，权重+训练数据+日志全套 Apache-2.0 | KOF97AI | https://x.com/KOF97AI/status/2129034313698288121 |
 | 70 | 嘉信理财国际账户：大陆资料可开户，$0开户门槛、美股ETF $0佣金 | 0xjackkk | https://x.com/0xjackkk/status/2129062999969440170 |
+| 70 | 汇丰 Trade25：26–35岁可加入至2026年底，月费25港币、每月首25万交易$0佣 | OnlyJettTian | https://x.com/OnlyJettTian/status/2129109264866091025 |
 | 69 | Termini iOS 终端软件永久 Pro 限免：美区与国区 App Store 均为 0 元 | 白嫖福利推送 | https://t.me/baipiaofl/64394 |
 | 69 | RakSmart 硅谷裸金属云：E5/32G/1TB 月付 $69.90（续费同价），精品 CN2 10T 流量 | fwqgo_com | https://x.com/fwqgo_com/status/2120842372313682373 |
 | 69 | DotDot Networks 6 核 EPYC VPS：6C/4G/40G NVMe 月付 $15.90，三网 CN2 GIA 回国 | fwqgo_com | https://x.com/fwqgo_com/status/2120815643893338237 |
