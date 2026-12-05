@@ -2,16 +2,15 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-05T20:53:41+08:00　|　条目数：1581　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-05T22:14:58+08:00　|　条目数：1586　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-05 20:40 轮：6 条）
+## 本轮新增（2026-12-05 21:40 轮：5 条）
 
-- 87 | Grok Build 后量子升级送 $1000 额度：付费 Teams/Enterprise 组织一次性领（2027-01-31 前建项目） | Lniosytest | https://x.com/Lniosytest/status/2129184102175940845
-- 76 | 3HK 年卡 270 港币 120G 用 365 天（100GB 本地+20GB 社交，另有 120 港币 24G 档） | OnlyJettTian | https://x.com/OnlyJettTian/status/2129190550075269371
-- 75 | Colab 免费 T4 跑 Qwen4-35B-A3B：作者称已稳定跑几小时，附现成 notebook | BlockInsight214 | https://x.com/BlockInsight214/status/2129189058723315830
-- 68 | 12月5日晚间 AI 羊毛合集：84 套 UI 技能包、欧盟 9B 开源模型、开源 AI 呼叫中心、Cloudflare 文档模型免费 | MUMUAI66 | https://x.com/MUMUAI66/status/2129191576350142505
-- 67 | Dotdotnetworks 美西高配黑五永续 8 折：12 核起 $55.92/月（码 3LTF2P88AH，12-07 截止） | fwqgo_com | https://x.com/fwqgo_com/status/2129182086301155801
-- 62 | BetterOPC Antigravity 额度重置监控：免费看 Gemini 额度是否全员重置 | Mileson07 | https://x.com/Mileson07/status/2129185627791106294
+- 82 | MLH开源周：X Premium+Cursor Pro+Grok全家桶免费一个月（价值$30） | Lovislexus | https://x.com/Lovislexus/status/2129196686451077150
+- 75 | 扣子每天登录领120积分（免费版可领，至12月15日） | MUMUAI66 | https://x.com/MUMUAI66/status/2129213605732368402
+- 72 | GigaChat 4：708B开源大模型，MIT协议，100万上下文 | MUMUAI66 | https://x.com/MUMUAI66/status/2129206743460966708
+- 72 | 中银香港奥海城分行walk-in开户攻略：半小时办完不用预约 | OnlyJettTian | https://x.com/OnlyJettTian/status/2129210935373869123
+- 64 | V5 NET洛杉矶VPS九折：原生IP三网直连，月付49.5元起 | fwqgo_com | https://x.com/fwqgo_com/status/2129212535798940148
 
 ## 全部条目（按分数从高到低）
 
@@ -429,6 +428,7 @@
 | 82 | PayPal订ChatGPT Plus每月返$10，连返6个月共$60（限美国居民，至12-31） | OnlyJettTian | https://x.com/OnlyJettTian/status/2128049279969501355 |
 | 82 | Fish Audio S3 Pro 免费一个月（s3-pro-free） | 白嫖福利推送 | https://t.me/baipiaofl/67310 |
 | 82 | Anthropic 官方：开源开发者免费领 6 个月 Claude Ultra（价值 $1200） | Lovislexus | https://x.com/Lovislexus/status/2128775062501351797 |
+| 82 | MLH开源周：X Premium+Cursor Pro+Grok全家桶免费一个月（价值$30） | Lovislexus | https://x.com/Lovislexus/status/2129196686451077150 |
 | 81 | OpenFilm开源AI视频剪辑：把编程智能体变成视频智能体（MIT，8.6k Stars） | KOF97AI | https://x.com/KOF97AI/status/2123581474775658977 |
 | 81 | LunaRoute Pro免费试用7天：$99/月档，含GLM 5.3/DeepSeek 4.1 Flash（需绑卡，到期自动扣费） | yedabinbinah | https://x.com/yedabinbinah/status/2123685996328054919 |
 | 81 | figures4papers：给 Codex/Claude Code/Cursor 的论文绘图 Skill（12.3k Star，CC BY-NC 仅限非商业） | tantanyuli | https://x.com/tantanyuli/status/2123791474378551637 |
@@ -840,6 +840,7 @@
 | 75 | Devin创业公司申请送$15,000编程额度（不过期，后续充值最高再补$50,000） | Lovislexus | https://x.com/Lovislexus/status/2128873349778690219 |
 | 75 | Manus 墨西哥用户白送 10 万积分（价值 $500） | Lovislexus | https://x.com/Lovislexus/status/2128995264023413076 |
 | 75 | Colab 免费 T4 跑 Qwen4-35B-A3B：作者称已稳定跑几小时，附现成 notebook | BlockInsight214 | https://x.com/BlockInsight214/status/2129189058723315830 |
+| 75 | 扣子每天登录领120积分（免费版可领，至12月15日） | MUMUAI66 | https://x.com/MUMUAI66/status/2129213605732368402 |
 | 74 | 10个免费工具凑一套AI工作室 | Lovislexus | https://x.com/Lovislexus/status/2119610928572350576 |
 | 74 | RackNerd 年付 $21.99：1核1G/20G SSD/每月3TB 流量 KVM（续费同价） | Lovislexus | https://x.com/Lovislexus/status/2120371448170881199 |
 | 74 | VPS.Taxi 新加坡 ISP VPS：1核1G/4TB 年付$40（续费同价） | fwqgo_com | https://x.com/fwqgo_com/status/2120709533999968354 |
@@ -1030,6 +1031,8 @@
 | 72 | Telegram Serverless：Bot 与 Mini App 后端免费托管 | MUMUAI66 | https://x.com/MUMUAI66/status/2129101766859886664 |
 | 72 | AutoClip 免费开源：扔视频链接自动剪成片，纯本地运行 | OnlyJettTian | https://x.com/OnlyJettTian/status/2129150536809087418 |
 | 72 | Infinall 免费 AI 站：Fable 5.2、MiniMax H3 号称不限次数 | Lovislexus | https://x.com/Lovislexus/status/2129154048452591916 |
+| 72 | GigaChat 4：708B开源大模型，MIT协议，100万上下文 | MUMUAI66 | https://x.com/MUMUAI66/status/2129206743460966708 |
+| 72 | 中银香港奥海城分行walk-in开户攻略：半小时办完不用预约 | OnlyJettTian | https://x.com/OnlyJettTian/status/2129210935373869123 |
 | 71 | 搬瓦工大阪 Equinix Ultra：$49.99/月，2核2G/40G SSD/500G流量（延迟与流媒体说法未证实） | fwqgo_com | https://x.com/fwqgo_com/status/2123634943838564863 |
 | 71 | buzzchain测试网：质押领验证者NFT分$BUZZ（发帖无奖励，BGE待定） | duola_eth | https://x.com/duola_eth/status/2123685840467702247 |
 | 71 | AWS Quick 免费档+30天Plus试用 | fwqgo_com | https://x.com/fwqgo_com/status/2124179865880641740 |
@@ -1444,6 +1447,7 @@
 | 64 | 荫云 yin-net 德国双 ISP VPS：黑五码 5 折后 $5/月（原价 $10/月） | NodeSeek官方频道 | https://t.me/nodeseekc/1042628 |
 | 64 | 支付宝阿宝：搜阿宝发口令领3+2元奶茶券 | yedabinbinah | https://x.com/yedabinbinah/status/2127322506906525967 |
 | 64 | 《豆包工作粉皮书》免费：27 课 AI 办公教程，附可复制提示词 | Mileson07 | https://x.com/Mileson07/status/2129162433889771994 |
+| 64 | V5 NET洛杉矶VPS九折：原生IP三网直连，月付49.5元起 | fwqgo_com | https://x.com/fwqgo_com/status/2129212535798940148 |
 | 63 | Red Bull eSIM 免费 1.1G 流量：下 App 填邀请码 TRAVELDEALZ（奥地利 A1 旗下） | 白嫖福利推送 | https://t.me/baipiaofl/64316 |
 | 63 | 白嫖雷达 PerkRadar：自托管优惠聚合器，64 个源、MIT 开源 | 白嫖福利推送 | https://t.me/baipiaofl/64675 |
 | 63 | AEREDIUM 测试网积分换 $AERX：10 积分=1 枚，池子 2000 万枚（另附 Supermassive 候补） | duola_eth | https://x.com/duola_eth/status/2122881062514856106 |
