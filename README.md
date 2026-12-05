@@ -2,11 +2,14 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-05T09:47:25+08:00　|　条目数：1528　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-05T10:51:20+08:00　|　条目数：1532　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-05 09:40 轮：1 条）
+## 本轮新增（2026-12-05 10:40 轮：4 条）
 
-- 85 | Inferway Qwen3.8 27B Uncensored 免费档：每天 150 万 tokens，免绑卡 | KOF97AI | https://x.com/KOF97AI/status/2129016779649536012
+- 78 | 英国 ASDA eSIM：£5 开卡 + TopCashback £14 返现，净赚 £9、长期保号 | 白嫖福利推送 | https://t.me/baipiaofl/67583
+- 78 | MiniCPM5-15B-A2.5B：OpenBMB 端侧 MoE 开源模型，15B 总参/2.5B 激活，Apache-2.0 | KOF97AI | https://x.com/KOF97AI/status/2129030105066516627
+- 77 | MedGemma 2：Google 医疗开放模型，26B MoE + E4B 端侧免费下载 | KOF97AI | https://x.com/KOF97AI/status/2129042903595180250
+- 70 | OpenEuroLLM Prelude 9B：端到端开源基座模型，权重+训练数据+日志全套 Apache-2.0 | KOF97AI | https://x.com/KOF97AI/status/2129034313698288121
 
 ## 全部条目（按分数从高到低）
 
@@ -605,6 +608,8 @@
 | 78 | Gemini Tasks免费扩至190个国家和地区（18+、个人账号，欧洲/英国/瑞士/尼日利亚除外） | Lniosytest | https://x.com/Lniosytest/status/2128533218718884068 |
 | 78 | Google AI Pro 港区黑五：首 3 个月每月 HK$40（原价 HK$158），年缴首年 HK$1,188 | newmobilelife | https://www.newmobilelife.com/2026/11/28/google-ai-black-friday-new-users/ |
 | 78 | FM1993 怀旧旋钮收音机 Pro 终身内购限时免费 | NodeSeek官方频道 | https://t.me/nodeseekc/1057519 |
+| 78 | 英国 ASDA eSIM：£5 开卡 + TopCashback £14 返现，净赚 £9、长期保号 | 白嫖福利推送 | https://t.me/baipiaofl/67583 |
+| 78 | MiniCPM5-15B-A2.5B：OpenBMB 端侧 MoE 开源模型，15B 总参/2.5B 激活，Apache-2.0 | KOF97AI | https://x.com/KOF97AI/status/2129030105066516627 |
 | 77 | 腾讯 LightVela 新用户首月免费：4500 AI 积分 | yedabinbinah | https://x.com/yedabinbinah/status/2119462302240121289 |
 | 77 | 开源 Toonflow：两小时做一部 AI 短剧的工具 | tantanyuli | https://x.com/tantanyuli/status/2119493906794529019 |
 | 77 | 华为云小红书活动 200 元券有货了：6 个月国内/7 个月新加坡服务器 | yedabinbinah | https://x.com/yedabinbinah/status/2119575005327679850 |
@@ -726,6 +731,7 @@
 | 77 | Ghostdrive 激励测试网：做任务赚积分，主网按 9.63% 社区份额兑换 DRIVE | AirdropAlert-com | https://t.me/airdrop_alert_dot_com/3685 |
 | 77 | Google Gemini 4 Live与Live Translate开发者API免费档：输入输出均$0（TPM 6.5万/2万） | KOF97AI | https://x.com/KOF97AI/status/2128826523906191701 |
 | 77 | Pinecone 向量嵌入包含额度翻倍至12月31日（Starter每模型每月1000万tokens） | KOF97AI | https://x.com/KOF97AI/status/2129012400640942148 |
+| 77 | MedGemma 2：Google 医疗开放模型，26B MoE + E4B 端侧免费下载 | KOF97AI | https://x.com/KOF97AI/status/2129042903595180250 |
 | 76 | TZERO 测试网空投：$T0 的 11% 用于空投（Season 0 占 5%，需 500 积分） | AirdropAlert-com | Crypto Airdrops for Everyone | https://t.me/airdrop_alert_dot_com/3653 |
 | 76 | AlexHost黑五：VPS 30%循环折扣码30BF，仅英/罗/保三地，限量60台 | NodeSeek官方频道 | https://t.me/nodeseekc/1021343 |
 | 76 | 免费开源可视化提示词库：AI绘画服饰/姿态/机位（Deeyu/ai-costume-gallery-zh） | KOF97AI | https://x.com/KOF97AI/status/2123734998151008530 |
@@ -1082,6 +1088,7 @@
 | 70 | $2.89/月开 Google AI Ultra：MuMu模拟器+脚本改订阅组合（多人实测，随时可能被收回） | Lovislexus | https://x.com/Lovislexus/status/2128535006972928489 |
 | 70 | 随身翻译 Pro 兑换码 0 元解锁终身 Pro（原价 $39） | Lovislexus | https://x.com/Lovislexus/status/2128602678200512609 |
 | 70 | FLOP Network 激励测试网：免费聊AI赚空投凭证 | AirdropAlert-com | https://t.me/airdrop_alert_dot_com/3698 |
+| 70 | OpenEuroLLM Prelude 9B：端到端开源基座模型，权重+训练数据+日志全套 Apache-2.0 | KOF97AI | https://x.com/KOF97AI/status/2129034313698288121 |
 | 69 | Termini iOS 终端软件永久 Pro 限免：美区与国区 App Store 均为 0 元 | 白嫖福利推送 | https://t.me/baipiaofl/64394 |
 | 69 | RakSmart 硅谷裸金属云：E5/32G/1TB 月付 $69.90（续费同价），精品 CN2 10T 流量 | fwqgo_com | https://x.com/fwqgo_com/status/2120842372313682373 |
 | 69 | DotDot Networks 6 核 EPYC VPS：6C/4G/40G NVMe 月付 $15.90，三网 CN2 GIA 回国 | fwqgo_com | https://x.com/fwqgo_com/status/2120815643893338237 |
