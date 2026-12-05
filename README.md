@@ -2,13 +2,11 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-05T08:48:15+08:00　|　条目数：1527　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-05T09:47:25+08:00　|　条目数：1528　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-05 08:40 轮：3 条）
+## 本轮新增（2026-12-05 09:40 轮：3 条）
 
-- 78 | FM1993 怀旧旋钮收音机 Pro 终身内购限时免费 | NodeSeek官方频道 | https://t.me/nodeseekc/1057519
-- 77 | Pinecone 向量嵌入包含额度翻倍至12月31日（Starter每模型每月1000万tokens） | KOF97AI | https://x.com/KOF97AI/status/2129012400640942148
-- 73 | AlipayHK 3人组队领80港币券（满50-10/满67-20/满100-50） | NodeSeek官方频道 | https://t.me/nodeseekc/1057550
+- 85 | Inferway Qwen3.8 27B Uncensored 免费档：每天 150 万 tokens，免绑卡 | KOF97AI | https://x.com/KOF97AI/status/2129016779649536012
 
 ## 全部条目（按分数从高到低）
 
@@ -215,6 +213,7 @@
 | 85 | ServaRica黑五2026：最高26% off，$4/月起或$36/年，黑五价=续费价（截止12-26） | NodeSeek官方频道 | https://t.me/nodeseekc/1041246 |
 | 85 | SmartHost Ryzen 9900X VPS $15.95/年：1核1G/25GB GEN4，码BF2026-VCXV终身价 | NodeSeek官方频道 | https://t.me/nodeseekc/1045474 |
 | 85 | Anthropic招募Claude社区大使：每月免费API额度+活动经费（全球、滚动申请） | 0xjackkk | https://x.com/0xjackkk/status/2127390323571834921 |
+| 85 | Inferway Qwen3.8 27B Uncensored 免费档：每天 150 万 tokens，免绑卡 | KOF97AI | https://x.com/KOF97AI/status/2129016779649536012 |
 | 84 | Hermes Agent：会越用越懂你的开源 AI Agent（NousResearch，MIT 免费） | tantanyuli | https://x.com/tantanyuli/status/2120234285034856479 |
 | 84 | Bolt.new 免费档：每天 30 万 token、每月 100 万 token，免绑卡 | Aisiverto | https://x.com/Aisiverto/status/2120958557348847806 |
 | 84 | Cloudflare Workers AI 每天免费 1 万 Neurons | Aisiverto | https://x.com/Aisiverto/status/2122431261239328955 |
