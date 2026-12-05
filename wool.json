@@ -1,5 +1,5 @@
 {
-  "count": 1532,
+  "count": 1534,
   "items": [
     {
       "id": 651,
@@ -6545,6 +6545,17 @@
       "expiry_date": null,
       "value": "免费开源：手机/本地跑原生智能体任务，兼容 Codex、Claude Code、DeepSeek Harness 与 WorkBuddy",
       "notes": "78分（来源25/可验证23/价值10/时效10/风险10）。OpenBMB 官方更新日志 + HF 模型卡 openbmb/MiniCPM5-15B-A2.5B 证实：15B 总参/2.5B 激活的端侧原生 Agent MoE 模型，Apache 2.0，524K 上下文，GGUF/MLX/GPTQ/DSpark 全格式；官方称 iPhone 18 Pro Max 无内存限制 52 tok/s、约 3GB 内存 30 tok/s，AA-Index 11 分（20B 以下第一），IMO/CMO 金牌水平——以上均为官方自述，未独立验证。注意：官方更新日志记 2026-12-04 发布，多家报道称 12 月 3 日官宣；vLLM 需 nightly 版或特定 PR。"
+    },
+    {
+      "id": 1641,
+      "title": "Qwen4-35B-A3B 全量解禁版（OpenUncensored）：免费权重+GGUF+API，拒答 97→2",
+      "url": "https://x.com/BlockInsight214/status/2129049509393223981",
+      "author": "BlockInsight214",
+      "category": "软件工具",
+      "score": 78,
+      "expiry_date": null,
+      "value": "免费下载 114GB 完整权重（Apache 2.0）+ GGUF/LoRA；API $0.12/百万输入 tokens，1M 上下文",
+      "notes": "78分（来源25/可验证23/价值12/时效10/风险8）。HF 模型页 OpenUncensored/Qwen4-35B-A3B-Uncensored 与 Medium 官方文章证实：Qwen 12-02 发布 Qwen4-35B-A3B 后 66 分钟完成全量解禁并回传，114GB 完整权重（Apache 2.0）+ GGUF 各精度 + 138MB LoRA，78 个张量改动（8–33 层残差写入），其余逐字节与官方一致；MMLU 基本不变（300 题 70.0%→71.3%），100 道有害提示拒答从 97/99 降至 2/1；API 已上线：qwen4-35b-a3b-uncensored / -thinking，1M 上下文，$0.12/百万输入、$0.60/百万输出。注意：API 按量付费、无免费额度；权重 114GB 下载量大；解禁模型内容无过滤，使用自担风险。"
     },
     {
       "id": 2,
@@ -15006,6 +15017,17 @@
       "notes": "65分。GitHub alexgreensh/anidoodle仓库页核实：2684星、Apache-2.0、2026-09-22建库、316提交、27发版；32种画风+21种代码配乐，代码画插画/动画短片/发布视频，Claude Code/Codex/Grok插件通用；77秒宣传片每帧每音均出自该工具。"
     },
     {
+      "id": 1640,
+      "title": "甲骨文永久免费服务器：7 机房三网延迟实测分享（上海/成都）",
+      "url": "https://x.com/Aisiverto/status/2129054187292152284",
+      "author": "Aisiverto",
+      "category": "云服务器",
+      "score": 65,
+      "expiry_date": null,
+      "value": "甲骨文永久免费层选区参考：7 机房三网延迟实测",
+      "notes": "65分（来源22/可验证16/价值12/时效10/风险5）。甲骨文永久免费层 ARM 机实测分享：以上海、成都为主的三网延迟，覆盖法兰克福、圣何塞、东京、大阪、新加坡、新加坡西、迪拜 7 机房；结论：热门机房拥挤、线路质量下降，冷门机房表现亮眼，移动推荐新加坡等亚太、电信推荐圣何塞、联通推荐圣何塞/法兰克福。甲骨文永久免费层本身可验证（官网免费套餐），延迟数据为作者自测、未独立复核；标题“7台”与免费层实际配额口径略有出入，以官网为准；开户需绑卡验证。"
+    },
+    {
       "id": 123,
       "title": "DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90",
       "url": "https://x.com/fwqgo_com/status/2120313054583988549",
@@ -16857,5 +16879,5 @@
   "scoring": "满分100（来源30/可验证25/价值20/时效15/风险10），60+进册，85+值得马上看",
   "source": "收集册空间 x-yang-mao-tie-zi-shou-ji（listposts 全量）",
   "sync": "本侧每小时单向同步到 stdymt/x-wool-relay，只读镜像",
-  "updated_at": "2026-12-05T10:51:20+08:00"
+  "updated_at": "2026-12-05T11:47:01+08:00"
 }
