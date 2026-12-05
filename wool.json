@@ -1,5 +1,5 @@
 {
- "count": 1586,
+ "count": 1589,
  "items": [
   {
    "id": 651,
@@ -1149,11 +1149,11 @@
    "id": 96,
    "title": "Free-Hosting.org 免费虚拟主机：长期免费，3 个账户/5GB 空间/不限流量（免绑卡）",
    "url": "https://t.me/baipiaofl/64261",
-   "author": null,
+   "author": "",
    "category": "云服务器",
    "score": 87,
    "expiry_date": null,
-   "value": null,
+   "value": "",
    "notes": "87分（来源25/可验证25/价值12/时效15/风险10）：官网 free-hosting.org 实测核实：终身免费、无试用期、无需信用卡；每账号最多 3 个主机账户、5GB 磁盘空间、不限流量、cPanel、PHP 8.2、最多 400 个 MySQL 数据库、免费 SSL、Softaculous 一键装 WordPress/Joomla 等 400+ 脚本；免费子域名（如 yourname.yzz.me），自有域名可接入；官网称已运营 5 年、20 万+站长。注意：①免费主机非 VPS：无 root、不能当服务器跑任意程序，只能放网站；②账号须保持网站合理活跃并遵守 fair use，否则可能停用；③“不限流量”以官网 fair use 为准，大流量站仍可能被限；④免费子域名为共享后缀，正式项目建议接自有域名；⑤与已在册 id 90（Cloady 免费工作区）不同产品：本条是传统虚拟主机（cPanel/PHP/MySQL），不重复。NodeSeek 论坛同帖（post-1044333-1）为同一条，已去重。补充（NodeSeek 原帖全文核实，2026-11-10 20:39）：帖内另写每日 50,000 Hits 限制、CPU 等服务器资源受限、长期不活跃账户可能被清理，建议只用于学习建站/个人博客/轻量站、重要业务别全押免费主机；评论区有人质疑是 byet 分销（myownfreehost.net），未证实。补充 2026-11-14：Lovislexus X 帖再次推荐同一服务（玩法是交给 Muse 配置域名/数据库/部署网站），官网另列免费 Cloudflare CDN 与免费 DNS；与本条同一服务，不重复入册。"
   },
   {
@@ -4519,7 +4519,7 @@
    "category": "免费额度",
    "score": 82,
    "expiry_date": null,
-   "value": null,
+   "value": "",
    "notes": "82分：Fish Audio 官方博客（2026-12-02）证实 S3 Pro 当天发布，s3-pro-free 与付费版同模型、免费调用（API header 设 s3-pro-free、不带 latency 即可）；发布帖称免费 1 个月，Vercel AI Gateway 侧免费至 12-31；官方文档未印具体截止日，按上线 offer 处理。另有网页免费档每月 8000 积分（个人用）。无 TTFA/DPA/ZDR 保障、非实时场景用。"
   },
   {
@@ -9418,6 +9418,17 @@
    "notes": "74分。X原帖+奶昔论坛印证：Cmlink UK确有15英镑/年保号套餐，但APP/网页里没有，需打10086找客服开通；作者已更正流量为一年1G（非每月1G）。注意：Cmlink须在英国/香港/欧盟激活，长期在内地漫游受公平使用政策限制；365天无套餐、30天后号码可能注销。"
   },
   {
+   "id": 1694,
+   "title": "Qwen4-35B-A3B本地跑：RTX 4070单卡IQ4量化70+tokens/秒，免费开源权重",
+   "url": "https://x.com/MUMUAI66/status/2129223478746440162",
+   "author": "MUMUAI66",
+   "category": "免费额度",
+   "score": 74,
+   "expiry_date": null,
+   "value": "免费开源权重，GGUF量化版单卡可跑，vLLM/SGLang/llama.cpp/Ollama/MLX均支持",
+   "notes": "74分。x_thread核实原帖全文：阿里Qwen4-35B-A3B刚开源两天，社区GGUF量化版已跟上，RTX 4070 12GB单卡跑通IQ4量化版，生成速度70+tokens/秒；总参35B、每token激活约3B，原生1M上下文，Apache 2.0免费商用；HF官方仓库huggingface.co/Qwen/Qwen4-35B-A3B，vLLM/SGLang/llama.cpp/Ollama/MLX均支持。注意：官方跑分未经独立核实，全量权重体积大、量化版才适合单卡。"
+  },
+  {
    "id": 27,
    "title": "Simular Box 免费云电脑：一次性 $5 额度（约 5000 credits，90 天有效），每日免费已结束",
    "url": "https://x.com/Lovislexus/status/2119725396023545953",
@@ -11346,7 +11357,7 @@
    "id": 89,
    "title": "腾讯云 11.11 秒杀：11 月 11 日 10 点开抢，每整点 1 场共 13 场（官方活动截图已确认）",
    "url": "https://x.com/yedabinbinah/status/2120067652353941696",
-   "author": null,
+   "author": "",
    "category": "云服务器",
    "score": 70,
    "expiry_date": null,
@@ -12177,6 +12188,17 @@
    "expiry_date": null,
    "value": "定向邮件领 1 个月 Plus，链接仍有效",
    "notes": "70分。LINUX DO 实测证实：10 月 30 日收到的 OpenAI 免费试用 1 个月 Plus 邮件，11 月 3 日补发 Expiring soon 提醒，12 月 2 日点链接仍可领，U 卡付 $0.00 通过。定向邀请：邮箱搜“free month of ChatGPT Plus”；随时可能失效，尽快领；到期自动续费须留意取消。"
+  },
+  {
+   "id": 1695,
+   "title": "今日羊毛汇总·12月5日晚：小浣熊积分新规、模型比价站、开源工具合集+防坑提醒",
+   "url": "https://x.com/fanfankp/status/2129219748294476090",
+   "author": "fanfankp",
+   "category": "其他",
+   "score": 70,
+   "expiry_date": null,
+   "value": "一晚24条汇总，可直接用的有小浣熊积分领取规则、模型价格聚合站、ChatGPT桌面版一键安装工具",
+   "notes": "70分。fanfankp每日3次汇总之晚间版，共24条：可用项含小浣熊积分领取新规（12月9日起每天手动领取，12月9-13日连做5天对话另得1500积分）、模型价格聚合站（500多家中转站、近1万模型报价）、chatgpt-installer等开源工具；魔搭Qwen4免费算力、AlipayHK组队80HKD、Saily 6.99刀/年均已在册；另附谷歌0元Pro清算、黑五土区AI Pro封号、Claude Pro封号等防坑提醒。"
   },
   {
    "id": 148,
@@ -13695,6 +13717,17 @@
    "expiry_date": null,
    "value": "84 套 UI 技能包等 4 项免费资源合集",
    "notes": "68分（来源22/可验证15/价值12/时效12/风险7）。合集 5 项：第 1 项 Telegram Serverless 免费托管已在册（72分，单条），本条新增其余 4 项：84 套 UI 技能包免费装进 Claude Code（npx uikits-md）、欧盟开源 9B 模型 openeurollm/prelude-base（Apache-2.0，35 语言）、开源 AI 呼叫中心自搭（支持 OpenAI/Gemini Live/Grok/Qwen/豆包实时模型）、Cloudflare 开源文档抽取模型 clairic/clairic-flash（HF 权重或 Workers AI 端点）。注意：4 项均为具名开源项目，未逐一打开核实；附 Antigravity 家庭组收紧与 Gemini 试用叠加失效两则防坑提醒。"
+  },
+  {
+   "id": 1696,
+   "title": "建行亚洲0手续费汇回内地：SWIFT填PCBCCNBJ，内地建行ATM每天取2万港币等值RMB",
+   "url": "https://x.com/SecJack96/status/2129223839825752533",
+   "author": "SecJack96",
+   "category": "金融卡券",
+   "score": 68,
+   "expiry_date": null,
+   "value": "港币/美元汇回内地建行0手续费；内地建行ATM取现每天等值2万港币RMB无手续费",
+   "notes": "68分。来源SecJack96（银行卡源号），群友实测方法：App内转账/缴费→海外账户转账，收款行SWIFT填PCBCCNBJ（建行SWIFT），港币/美元汇回内地建行0手续费；另可用建行亚洲提款卡在内地建行ATM取现，每天最高等值2万港币RMB、无手续费（每年限额约50万，不算结汇额度）。方法具体、可复现，未逐条核对官方费率表。"
   },
   {
    "id": 1,
@@ -17451,5 +17484,5 @@
  "scoring": "满分100（来源30/可验证25/价值20/时效15/风险10），60+进册，85+值得马上看",
  "source": "收集册空间 x-yang-mao-tie-zi-shou-ji（listposts 全量）",
  "sync": "本侧每小时单向同步到 stdymt/x-wool-relay，只读镜像",
- "updated_at": "2026-12-05T22:14:58+08:00"
+ "updated_at": "2026-12-05T23:03:26+08:00"
 }
