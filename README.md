@@ -2,15 +2,12 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-05T13:50:14+08:00　|　条目数：1540　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-05T14:48:41+08:00　|　条目数：1542　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-05 13:40 轮：5 条）
+## 本轮新增（2026-12-05 14:40 轮：5 条）
 
-- 77 | Hyperbeat U卡：CN护照免费开两张虚拟卡，账单可作地址证明；30天不用会被回收 | SecJack96 | https://x.com/SecJack96/status/2129079774421401836
-- 74 | Antigravity：家庭组共享的 Google AI Pro 不再共享 Pro 配额与付费模型 | mjjwiki | https://x.com/mjjwiki/status/2129084818633998647
-- 72 | OpenAI 邮件定向送 Pro 2折优惠（80% off，限符合资格用户） | 白嫖福利推送 | https://t.me/baipiaofl/67601
-- 69 | ChatGPT Team 额度翻倍，快速模式不额外耗 token | Aisiverto | https://x.com/Aisiverto/status/2129080039434268806
-- 69 | iPhone-control：AI 远程操作真机 iPhone/iPad，开源免费（Rust 单二进制，免 Xcode/越狱） | DocOfCard Channel | https://t.me/DocOfCard_Channel/2587
+- 85 | MiniMax M4使用反馈征集，10条优质反馈送M Plan Build月卡（469元/月），截止12-08 12:00 | 白嫖福利推送 | https://t.me/baipiaofl/67612
+- 72 | 恒生优进理财开户推荐奖赏（200港币现金，12月31日截止；帖称400有误） | SecJack96 | https://x.com/SecJack96/status/2129097901792235765
 
 ## 全部条目（按分数从高到低）
 
@@ -218,6 +215,7 @@
 | 85 | SmartHost Ryzen 9900X VPS $15.95/年：1核1G/25GB GEN4，码BF2026-VCXV终身价 | NodeSeek官方频道 | https://t.me/nodeseekc/1045474 |
 | 85 | Anthropic招募Claude社区大使：每月免费API额度+活动经费（全球、滚动申请） | 0xjackkk | https://x.com/0xjackkk/status/2127390323571834921 |
 | 85 | Inferway Qwen3.8 27B Uncensored 免费档：每天 150 万 tokens，免绑卡 | KOF97AI | https://x.com/KOF97AI/status/2129016779649536012 |
+| 85 | MiniMax M4使用反馈征集,10条优质反馈送M Plan Build月卡(469元/月) | 白嫖福利推送 | https://t.me/baipiaofl/67612 |
 | 84 | Hermes Agent：会越用越懂你的开源 AI Agent（NousResearch，MIT 免费） | tantanyuli | https://x.com/tantanyuli/status/2120234285034856479 |
 | 84 | Bolt.new 免费档：每天 30 万 token、每月 100 万 token，免绑卡 | Aisiverto | https://x.com/Aisiverto/status/2120958557348847806 |
 | 84 | Cloudflare Workers AI 每天免费 1 万 Neurons | Aisiverto | https://x.com/Aisiverto/status/2122431261239328955 |
@@ -1009,6 +1007,7 @@
 | 72 | Obsidian官方Agent Skills：7个技能，Claude/ChatGPT/Cursor通用（MIT，5.4万星） | Ylj158852 | https://x.com/Ylj158852/status/2128695110842130653 |
 | 72 | 12月4日晚间羊毛速报｜12项免费福利：阶跃星辰科研助力、Evalship、Pitch、eSIM、云电脑 | lovethelife2333 | https://x.com/lovethelife2333/status/2128899061319111017 |
 | 72 | OpenAI 邮件定向送 Pro 2折优惠（80% off，限符合资格用户） | 白嫖福利推送 | https://t.me/baipiaofl/67601 |
+| 72 | 恒生优进理财开户推荐奖赏(200港币现金,12月31日截止) | SecJack96 | https://x.com/SecJack96/status/2129097901792235765 |
 | 71 | 搬瓦工大阪 Equinix Ultra：$49.99/月，2核2G/40G SSD/500G流量（延迟与流媒体说法未证实） | fwqgo_com | https://x.com/fwqgo_com/status/2123634943838564863 |
 | 71 | buzzchain测试网：质押领验证者NFT分$BUZZ（发帖无奖励，BGE待定） | duola_eth | https://x.com/duola_eth/status/2123685840467702247 |
 | 71 | AWS Quick 免费档+30天Plus试用 | fwqgo_com | https://x.com/fwqgo_com/status/2124179865880641740 |
