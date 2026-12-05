@@ -2,12 +2,11 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-05T11:47:01+08:00　|　条目数：1534　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-05T12:47:47+08:00　|　条目数：1535　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-05 11:40 轮：2 条）
+## 本轮新增（2026-12-05 12:40 轮：1 条）
 
-- 78 | Qwen4-35B-A3B 全量解禁版（OpenUncensored）：免费权重+GGUF+API，拒答 97→2 | BlockInsight214 | https://x.com/BlockInsight214/status/2129049509393223981
-- 65 | 甲骨文永久免费服务器：7 机房三网延迟实测分享（上海/成都） | Aisiverto | https://x.com/Aisiverto/status/2129054187292152284
+- 70 | 嘉信理财国际账户：大陆资料可开户，$0开户门槛、美股ETF $0佣金 | 0xjackkk | https://x.com/0xjackkk/status/2129062999969440170
 
 ## 全部条目（按分数从高到低）
 
@@ -1088,6 +1087,7 @@
 | 70 | 随身翻译 Pro 兑换码 0 元解锁终身 Pro（原价 $39） | Lovislexus | https://x.com/Lovislexus/status/2128602678200512609 |
 | 70 | FLOP Network 激励测试网：免费聊AI赚空投凭证 | AirdropAlert-com | https://t.me/airdrop_alert_dot_com/3698 |
 | 70 | OpenEuroLLM Prelude 9B：端到端开源基座模型，权重+训练数据+日志全套 Apache-2.0 | KOF97AI | https://x.com/KOF97AI/status/2129034313698288121 |
+| 70 | 嘉信理财国际账户：大陆资料可开户，$0开户门槛、美股ETF $0佣金 | 0xjackkk | https://x.com/0xjackkk/status/2129062999969440170 |
 | 69 | Termini iOS 终端软件永久 Pro 限免：美区与国区 App Store 均为 0 元 | 白嫖福利推送 | https://t.me/baipiaofl/64394 |
 | 69 | RakSmart 硅谷裸金属云：E5/32G/1TB 月付 $69.90（续费同价），精品 CN2 10T 流量 | fwqgo_com | https://x.com/fwqgo_com/status/2120842372313682373 |
 | 69 | DotDot Networks 6 核 EPYC VPS：6C/4G/40G NVMe 月付 $15.90，三网 CN2 GIA 回国 | fwqgo_com | https://x.com/fwqgo_com/status/2120815643893338237 |
