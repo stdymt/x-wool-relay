@@ -2,13 +2,18 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-05T23:03:26+08:00　|　条目数：1589　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-06T00:57:16+08:00　|　条目数：1593　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-05 22:40 轮：3 条）
+## 本轮新增（2026-12-06 00:40 轮：4 条）
 
-- 74 | Qwen4-35B-A3B本地跑：RTX 4070单卡IQ4量化70+tokens/秒，免费开源权重 | MUMUAI66 | https://x.com/MUMUAI66/status/2129223478746440162
-- 70 | 今日羊毛汇总·12月5日晚：小浣熊积分新规、模型比价站、开源工具合集+防坑提醒 | fanfankp | https://x.com/fanfankp/status/2129219748294476090
-- 68 | 建行亚洲0手续费汇回内地：SWIFT填PCBCCNBJ，内地建行ATM每天取2万港币等值RMB | SecJack96 | https://x.com/SecJack96/status/2129223839825752533
+- 78 | 中信银行国际 Motion 卡：迎新最高 HK$1000，首年免年费（至12-31） | SecJack96 | https://x.com/SecJack96/status/2117830697142329508
+
+- 78 | 建行亚洲新客：3个月定存 5.88%，1万起存（至12-31） | SecJack96 | https://x.com/SecJack96/status/2114572665478611310
+
+- 85 | Railway 免费档每月 $5 额度（12月起由$1提至$5，免绑卡） | MUMUAI66 | https://x.com/MUMUAI66/status/2129238717579866290
+
+- 85 | Viktor AI 员工：注册送 $100 额度，免绑卡、永不过期 | MUMUAI66 | https://x.com/MUMUAI66/status/2129232400047886432
+
 
 ## 全部条目（按分数从高到低）
 
@@ -219,6 +224,8 @@
 | 85 | Anthropic招募Claude社区大使：每月免费API额度+活动经费（全球、滚动申请） | 0xjackkk | https://x.com/0xjackkk/status/2127390323571834921 |
 | 85 | Inferway Qwen3.8 27B Uncensored 免费档：每天 150 万 tokens，免绑卡 | KOF97AI | https://x.com/KOF97AI/status/2129016779649536012 |
 | 85 | MiniMax M4使用反馈征集,10条优质反馈送M Plan Build月卡(469元/月) | 白嫖福利推送 | https://t.me/baipiaofl/67612 |
+| 85 | Railway 免费档每月 $5 额度（12月起由$1提至$5，免绑卡） | MUMUAI66 | https://x.com/MUMUAI66/status/2129238717579866290 |
+| 85 | Viktor AI 员工：注册送 $100 额度，免绑卡、永不过期 | MUMUAI66 | https://x.com/MUMUAI66/status/2129232400047886432 |
 | 84 | Hermes Agent：会越用越懂你的开源 AI Agent（NousResearch，MIT 免费） | tantanyuli | https://x.com/tantanyuli/status/2120234285034856479 |
 | 84 | Bolt.new 免费档：每天 30 万 token、每月 100 万 token，免绑卡 | Aisiverto | https://x.com/Aisiverto/status/2120958557348847806 |
 | 84 | Cloudflare Workers AI 每天免费 1 万 Neurons | Aisiverto | https://x.com/Aisiverto/status/2122431261239328955 |
@@ -619,6 +626,8 @@
 | 78 | MiniCPM5-15B-A2.5B：OpenBMB 端侧 MoE 开源模型，15B 总参/2.5B 激活，Apache-2.0 | KOF97AI | https://x.com/KOF97AI/status/2129030105066516627 |
 | 78 | Qwen4-35B-A3B 全量解禁版（OpenUncensored）：免费权重+GGUF+API，拒答 97→2 | BlockInsight214 | https://x.com/BlockInsight214/status/2129049509393223981 |
 | 78 | Ghost-Downloader-3：免费开源全能下载器（替代IDM，GitHub 2.4万星） | OnlyJettTian | https://x.com/OnlyJettTian/status/2129166894217543948 |
+| 78 | 中信银行国际 Motion 卡：迎新最高 HK$1000，首年免年费（至12-31） | SecJack96 | https://x.com/SecJack96/status/2117830697142329508 |
+| 78 | 建行亚洲新客：3个月定存 5.88%，1万起存（至12-31） | SecJack96 | https://x.com/SecJack96/status/2114572665478611310 |
 | 77 | 腾讯 LightVela 新用户首月免费：4500 AI 积分 | yedabinbinah | https://x.com/yedabinbinah/status/2119462302240121289 |
 | 77 | 开源 Toonflow：两小时做一部 AI 短剧的工具 | tantanyuli | https://x.com/tantanyuli/status/2119493906794529019 |
 | 77 | 华为云小红书活动 200 元券有货了：6 个月国内/7 个月新加坡服务器 | yedabinbinah | https://x.com/yedabinbinah/status/2119575005327679850 |
