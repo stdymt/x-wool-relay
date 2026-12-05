@@ -1,5 +1,5 @@
 {
-  "count": 1528,
+  "count": 1532,
   "items": [
     {
       "id": 651,
@@ -6525,6 +6525,28 @@
       "notes": "78分（来源20/可验证25/价值13/时效10/风险10）。NodeSeek【限时免费】帖；App Store页核实：应用本身免费，Pro终身内购现价$0.00（年费版$9.99/年），无广告、无需注册；Pro权益含识曲、无限收藏、iCloud同步、多预设频率、复古主题、自定义睡眠定时。注意：限时免费，无截止日说明，领到即用；需iOS 18.0+。"
     },
     {
+      "id": 1636,
+      "title": "英国 ASDA eSIM：£5 开卡 + TopCashback £14 返现，净赚 £9、长期保号",
+      "url": "https://t.me/baipiaofl/67583",
+      "author": "白嫖福利推送",
+      "category": "金融卡券",
+      "score": 78,
+      "expiry_date": null,
+      "value": "£5 开卡，TopCashback 返 £14，净赚 £9；Vodafone 网络，支持 WiFi Calling，最低充值 £2，每 180 天保号一次",
+      "notes": "78分（来源25/可验证22/价值12/时效12/风险7）。NodeSeek 全文教程证实（post-1107527-1）：英国 ASDA Mobile（Vodafone 网络）eSIM 线上购买入口重新开放；经 TopCashback 跳 Confused.com Sim Only，选 £5/3GB/1 个月合约套餐，£5 开卡返 £14，净赚 £9。支持 WiFi Calling、iMessage，中国大陆可收短信免费；最低充值 £2，每 180 天一次有效消费即可保号，年保号成本约 £0.60。注意：须英国卡头支付（krak/uphold/pulsar U 卡/monzo 等），全程英国 IP、按 TCB 跳转顺序操作；TCB 返现较严（作者称上次 Lebara 已到账，返现显示不等于可提现）；eSIM 入口与返现活动随时可能调整；含作者邀请链接（注册链接 aff、pulsar 邀请码 AH6HN），按教程走官方渠道即可。"
+    },
+    {
+      "id": 1637,
+      "title": "MiniCPM5-15B-A2.5B：OpenBMB 端侧 MoE 开源模型，15B 总参/2.5B 激活，Apache-2.0",
+      "url": "https://x.com/KOF97AI/status/2129030105066516627",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 78,
+      "expiry_date": null,
+      "value": "免费开源：手机/本地跑原生智能体任务，兼容 Codex、Claude Code、DeepSeek Harness 与 WorkBuddy",
+      "notes": "78分（来源25/可验证23/价值10/时效10/风险10）。OpenBMB 官方更新日志 + HF 模型卡 openbmb/MiniCPM5-15B-A2.5B 证实：15B 总参/2.5B 激活的端侧原生 Agent MoE 模型，Apache 2.0，524K 上下文，GGUF/MLX/GPTQ/DSpark 全格式；官方称 iPhone 18 Pro Max 无内存限制 52 tok/s、约 3GB 内存 30 tok/s，AA-Index 11 分（20B 以下第一），IMO/CMO 金牌水平——以上均为官方自述，未独立验证。注意：官方更新日志记 2026-12-04 发布，多家报道称 12 月 3 日官宣；vLLM 需 nightly 版或特定 PR。"
+    },
+    {
       "id": 2,
       "title": "腾讯 LightVela 新用户首月免费：4500 AI 积分",
       "url": "https://x.com/yedabinbinah/status/2119462302240121289",
@@ -7854,6 +7876,17 @@
       "expiry_date": "2026-12-31",
       "value": "Starter每模型每月1000万tokens、Builder 2000万，至12-31",
       "notes": "77分（来源20/可验证25/价值12/时效10/风险10）。Pinecone官方促销多方证实：2026-11-04至12-31，Starter组织每嵌入模型每月包含额度5M翻倍至10M tokens，Builder 10M翻倍至20M，2027-01-01恢复常规额度；仅Starter/Builder两档，Standard/Enterprise不在名单；重排包含额度与每分钟限速不变。注意：是包含额度翻倍，不是降价；适合12-31前批量跑文档入库。"
+    },
+    {
+      "id": 1639,
+      "title": "MedGemma 2：Google 医疗开放模型，26B MoE + E4B 端侧免费下载",
+      "url": "https://x.com/KOF97AI/status/2129042903595180250",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 77,
+      "expiry_date": null,
+      "value": "免费开放权重下载：26B MoE（医院本地服务器/私有云）+ E4B（手机/平板/笔记本离线），工具调用+多模态理解",
+      "notes": "77分（来源25/可验证24/价值8/时效10/风险10）。Google 官方博客 2026-12-03 发布证实：基于 Gemma 4 的医疗开放模型，26B MoE（每 token 激活约 4B 参数）+ E4B 端侧，支持原生工具调用、FHIR 病历查询、医疗评分代码生成；HF、Ollama、LiteRT-LM、llama.cpp、MLX 均已上线。注意：权重适用 HAI-DEF 条款（非 Apache/MIT），HF 需先接受条款授权；明确不可直接用于临床诊疗；面向健康 AI 开发者，受众偏窄。"
     },
     {
       "id": 515,
@@ -11770,6 +11803,17 @@
       "expiry_date": "2027-02-28",
       "value": "免费参与测试网，赚$FLOP空投凭证",
       "notes": "70分。AirdropAlert页面证实：测试网11-24上线，11-30起赚凭证，免费参与（passkey钱包领免费测试币，无需真金/GPU）；创世空投拟分配44亿枚，AI/矿工/验证者各12亿；快照暂定2027年2月底，主网与空投2027年2-3月，时间未最终确认；代币价值未定。"
+    },
+    {
+      "id": 1638,
+      "title": "OpenEuroLLM Prelude 9B：端到端开源基座模型，权重+训练数据+日志全套 Apache-2.0",
+      "url": "https://x.com/KOF97AI/status/2129034313698288121",
+      "author": "KOF97AI",
+      "category": "软件工具",
+      "score": 70,
+      "expiry_date": null,
+      "value": "免费开源：9B 基座模型 + 全部中间检查点、训练数据与配方，Apache 2.0，可复现预训练与行业微调",
+      "notes": "70分（来源24/可验证22/价值5/时效9/风险10）。OpenEuroLLM 2026-12-02 官宣 + HF 模型卡 openeurollm/prelude-base 证实：9B 密集中文文本基座模型，Apache 2.0，权重/退火前后检查点/中间检查点/训练数据/训练配置与代码/W&B 日志/评测全套公开，10T tokens、35 种语言、上下文 4K→256K。注意：纯基座，未指令微调/对齐/安全过滤，不能直接当聊天机器人用；prelude-instruct 仍为 WIP；知识截止 2025 年底。"
     },
     {
       "id": 148,
@@ -16813,5 +16857,5 @@
   "scoring": "满分100（来源30/可验证25/价值20/时效15/风险10），60+进册，85+值得马上看",
   "source": "收集册空间 x-yang-mao-tie-zi-shou-ji（listposts 全量）",
   "sync": "本侧每小时单向同步到 stdymt/x-wool-relay，只读镜像",
-  "updated_at": "2026-12-05T09:47:25+08:00"
+  "updated_at": "2026-12-05T10:51:20+08:00"
 }
