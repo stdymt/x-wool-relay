@@ -2,11 +2,15 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-05T12:47:47+08:00　|　条目数：1535　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-05T13:50:14+08:00　|　条目数：1540　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-05 12:40 轮：1 条）
+## 本轮新增（2026-12-05 13:40 轮：5 条）
 
-- 70 | 嘉信理财国际账户：大陆资料可开户，$0开户门槛、美股ETF $0佣金 | 0xjackkk | https://x.com/0xjackkk/status/2129062999969440170
+- 77 | Hyperbeat U卡：CN护照免费开两张虚拟卡，账单可作地址证明；30天不用会被回收 | SecJack96 | https://x.com/SecJack96/status/2129079774421401836
+- 74 | Antigravity：家庭组共享的 Google AI Pro 不再共享 Pro 配额与付费模型 | mjjwiki | https://x.com/mjjwiki/status/2129084818633998647
+- 72 | OpenAI 邮件定向送 Pro 2折优惠（80% off，限符合资格用户） | 白嫖福利推送 | https://t.me/baipiaofl/67601
+- 69 | ChatGPT Team 额度翻倍，快速模式不额外耗 token | Aisiverto | https://x.com/Aisiverto/status/2129080039434268806
+- 69 | iPhone-control：AI 远程操作真机 iPhone/iPad，开源免费（Rust 单二进制，免 Xcode/越狱） | DocOfCard Channel | https://t.me/DocOfCard_Channel/2587
 
 ## 全部条目（按分数从高到低）
 
@@ -730,6 +734,7 @@
 | 77 | Google Gemini 4 Live与Live Translate开发者API免费档：输入输出均$0（TPM 6.5万/2万） | KOF97AI | https://x.com/KOF97AI/status/2128826523906191701 |
 | 77 | Pinecone 向量嵌入包含额度翻倍至12月31日（Starter每模型每月1000万tokens） | KOF97AI | https://x.com/KOF97AI/status/2129012400640942148 |
 | 77 | MedGemma 2：Google 医疗开放模型，26B MoE + E4B 端侧免费下载 | KOF97AI | https://x.com/KOF97AI/status/2129042903595180250 |
+| 77 | Hyperbeat U卡：CN护照免费开两张虚拟卡，账单可作地址证明；30天不用会被回收 | SecJack96 | https://x.com/SecJack96/status/2129079774421401836 |
 | 76 | TZERO 测试网空投：$T0 的 11% 用于空投（Season 0 占 5%，需 500 积分） | AirdropAlert-com | Crypto Airdrops for Everyone | https://t.me/airdrop_alert_dot_com/3653 |
 | 76 | AlexHost黑五：VPS 30%循环折扣码30BF，仅英/罗/保三地，限量60台 | NodeSeek官方频道 | https://t.me/nodeseekc/1021343 |
 | 76 | 免费开源可视化提示词库：AI绘画服饰/姿态/机位（Deeyu/ai-costume-gallery-zh） | KOF97AI | https://x.com/KOF97AI/status/2123734998151008530 |
@@ -851,6 +856,7 @@
 | 74 | OpenUncensored GLM-5.3 Flash无审查API：$0.11/$0.45每百万Token，1M上下文 | BlockInsight214 | https://x.com/BlockInsight214/status/2127367789774291126 |
 | 74 | 汇立银行冬日赏：寰球钱包借记卡消费2%回赠（12-01至02-28，月上限150港元） | SecJack96 | https://x.com/SecJack96/status/2127400525029355581 |
 | 74 | 12.4羊毛速报15条：扣子每日120积分、Colab免费Antigravity CLI、Mio送$50、eSIM 6.6港币、iOS限免码 | lovethelife2333 | https://x.com/lovethelife2333/status/2128811050699026525 |
+| 74 | Antigravity：家庭组共享的 Google AI Pro 不再共享 Pro 配额与付费模型 | mjjwiki | https://x.com/mjjwiki/status/2129084818633998647 |
 | 73 | Simular Box 免费云电脑：一次性 $5 额度（约 5000 credits，90 天有效），每日免费已结束 | Lovislexus | https://x.com/Lovislexus/status/2119725396023545953 |
 | 73 | Claude Duet 研究预览入选送一次完整额度重置：5小时+周额度全满，11月30日前可用 | 白嫖福利推送 | https://t.me/baipiaofl/64552 |
 | 73 | Polyester 测试网：每天领测试币练单，竞赛奖品是真加密货币（空投未官宣） | Ciciyingying | https://x.com/Ciciyingying/status/2121165745115857401 |
@@ -1002,6 +1008,7 @@
 | 72 | 免 Key 的公开 X 搜索 API：radar.hashneuron.space，可直接调 | BlockInsight214 | https://x.com/BlockInsight214/status/2128023499994431981 |
 | 72 | Obsidian官方Agent Skills：7个技能，Claude/ChatGPT/Cursor通用（MIT，5.4万星） | Ylj158852 | https://x.com/Ylj158852/status/2128695110842130653 |
 | 72 | 12月4日晚间羊毛速报｜12项免费福利：阶跃星辰科研助力、Evalship、Pitch、eSIM、云电脑 | lovethelife2333 | https://x.com/lovethelife2333/status/2128899061319111017 |
+| 72 | OpenAI 邮件定向送 Pro 2折优惠（80% off，限符合资格用户） | 白嫖福利推送 | https://t.me/baipiaofl/67601 |
 | 71 | 搬瓦工大阪 Equinix Ultra：$49.99/月，2核2G/40G SSD/500G流量（延迟与流媒体说法未证实） | fwqgo_com | https://x.com/fwqgo_com/status/2123634943838564863 |
 | 71 | buzzchain测试网：质押领验证者NFT分$BUZZ（发帖无奖励，BGE待定） | duola_eth | https://x.com/duola_eth/status/2123685840467702247 |
 | 71 | AWS Quick 免费档+30天Plus试用 | fwqgo_com | https://x.com/fwqgo_com/status/2124179865880641740 |
@@ -1113,6 +1120,8 @@
 | 69 | Google人工解封申诉入口：Antigravity停用申诉表（官方表单） | 0xjackkk | https://x.com/0xjackkk/status/2127255282267066747 |
 | 69 | 西班牙Simyo eSIM保号卡：开卡€3.5起，月租可调0€，每3个月充€1保号（护照实名） | DocOfCard Channel | https://t.me/DocOfCard_Channel/2582 |
 | 69 | 百度搭子企业版注册领 7 天会员，得 25000 积分用 DeepSeek Flash | 白嫖福利推送 | https://t.me/baipiaofl/67046 |
+| 69 | ChatGPT Team 额度翻倍，快速模式不额外耗 token | Aisiverto | https://x.com/Aisiverto/status/2129080039434268806 |
+| 69 | iPhone-control：AI 远程操作真机 iPhone/iPad，开源免费（Rust 单二进制，免 Xcode/越狱） | DocOfCard Channel | https://t.me/DocOfCard_Channel/2587 |
 | 68 | Pionex Card（派网卡）：虚拟卡免开卡费/年费，Visa 返现 1% 抵手续费、卡内 USDT 享 5% 年化（大陆办不了） | Javary324 | https://x.com/Javary324/status/2120387965293617361 |
 | 68 | 免费 eSIM 盘点：Firsty 看广告永久免费流量 + Nomad 新用户 1GB/3 天（Airalo 公开试用已停） | KOF97AI | https://x.com/KOF97AI/status/2122861184080920696 |
 | 68 | Awesome Cloudflare Self-Hosted：用免费 Workers/D1/R2 替代付费 SaaS 的开源整理 | tantanyuli | https://x.com/tantanyuli/status/2123237574579749228 |
