@@ -1,5 +1,5 @@
 {
-  "count": 1546,
+  "count": 1562,
   "items": [
     {
       "id": 651,
@@ -10980,6 +10980,39 @@
       "notes": "72分（来源22/可验证20/价值13/时效9/风险8）。x_thread 读原帖全文 + browser.open 核实 GitHub 仓库 jub0t/Concat 真实存在：24,722 stars，AGPL-3.0，2026-08-25 创建，v0.2.13；免费开源跨平台视频剪辑，多轨道、字幕与文字转语音、背景移除、视频稳定、4K 导出，无水印、无账号、无订阅、素材不上传云端；Windows/Mac/Linux/Android 均有版本，另带 MCP 服务器可供 AI Agent 调用。尚处 beta，个别功能有毛边。"
     },
     {
+      "id": 1655,
+      "title": "ChatGPT Business 免费试用：首月免费，最多 5 个 Standard 席位",
+      "url": "https://x.com/fanfankp/status/2128040062944170081",
+      "author": "fanfankp",
+      "category": "订阅优惠",
+      "score": 72,
+      "expiry_date": "2026-12-07",
+      "value": "首月免费 5 席位 Business，12-07 前创建享用量翻倍",
+      "notes": "72分。OpenAI 官方定价页横幅与帮助文章证实：符合条件的账号登录后见试用 offer 可开新工作区，最多 5 个 Standard 席位首月免费，须绑卡、到期自动续费；2026-11-23 至 12-07 创建的工作区另享用量翻倍 + fast mode 至 12-31。注意：仅部分账号可见 offer；有用户报告权益在兑换环节消失。"
+    },
+    {
+      "id": 1658,
+      "title": "Antigravity CLI（agy）：谷歌官方终端 Agent，个人免费档 $0",
+      "url": "https://x.com/MUMUAI66/status/2129107863826321677",
+      "author": "MUMUAI66",
+      "category": "软件工具",
+      "score": 72,
+      "expiry_date": null,
+      "value": "免费终端 Agent，免绑卡",
+      "notes": "72分。谷歌官方终端编程 Agent：免费个人档 $0、每周额度，免费档仅 Gemini 4 Hydrogen；安装 curl -fsSL https://antigravity.google/cli/install.sh | bash。注意：免费档具体额度数值官方未公布；与在册 id1551 Colab 路径不同，本条为独立 CLI 安装。"
+    },
+    {
+      "id": 1661,
+      "title": "Telegram Serverless：Bot 与 Mini App 后端免费托管",
+      "url": "https://x.com/MUMUAI66/status/2129101766859886664",
+      "author": "MUMUAI66",
+      "category": "云服务器",
+      "score": 72,
+      "expiry_date": null,
+      "value": "Bot/Mini App 后端免费托管",
+      "notes": "72分。杜罗夫 2026-12-02 在迪拜 Blockchain Life 发布：Bot 与 Mini App 后端免费托管在 Telegram 服务器（JS 后端、内置 SQLite、Mini App 前端 tgcloud.ai 域名），约 5 万人内测。注意：长期配额未公布，正式开放时间未定。"
+    },
+    {
       "id": 550,
       "title": "搬瓦工大阪 Equinix Ultra：$49.99/月，2核2G/40G SSD/500G流量（延迟与流媒体说法未证实）",
       "url": "https://x.com/fwqgo_com/status/2123634943838564863",
@@ -11935,6 +11968,39 @@
       "expiry_date": "2026-12-31",
       "value": "月费25港币换每月首25万交易额0佣金；$800奖赏钱已赶不上8周要求",
       "notes": "70分（来源23/可验证20/价值12/时效8/风险7）。汇丰官网核实：Trade25 原为 18–25 岁，26–35 岁放宽至 2026-12-31；月费 25 港币（仅交易或持仓的月份收），港股/美股/中国A股每月首 25 万港币交易额 $0 佣金+$0 平台费；26 岁以上每年须完成 25 笔交易维持会籍。注意：帖中未提的 $800「奖赏钱」须 2026-12-31 前在 8 个不同历周完成 8 笔合资格买入交易——距年底不足 8 周，现已赶不上最高档。众安+汇丰线上开户部分与在册 id1236 汇丰线上开户攻略重复，本条只记 Trade25。原帖另称众安线上 20 分钟可开、汇丰/恒生也稳，未单独核实。"
+    },
+    {
+      "id": 1657,
+      "title": "招行万事达借记卡：微信立减金 ¥30",
+      "url": "https://x.com/fanfankp/status/2127770708352680143",
+      "author": "fanfankp",
+      "category": "金融卡券",
+      "score": 70,
+      "expiry_date": "2026-12-31",
+      "value": "万事达借记卡持卡人领 ¥30 微信立减金",
+      "notes": "70分。LINUX DO 多名用户 2026-12-01 实测：持招行万事达借记卡，在招行 APP 搜“微信立减金”，点万事达活动领取，多数领到 ¥30（也有领 ¥10+¥20 的），领后需到微信兑换。注意：须持招行万事达借记卡；活动至 12-31。"
+    },
+    {
+      "id": 1659,
+      "title": "Meta Dream Render：每周免费 100 credits 做产品广告视频",
+      "url": "https://x.com/MUMUAI66/status/2129122479587377657",
+      "author": "MUMUAI66",
+      "category": "软件工具",
+      "score": 70,
+      "expiry_date": null,
+      "value": "每周免费 100 credits 做 AI 广告视频",
+      "notes": "70分。Meta 官方 Beta 产品视频工具：每周免费 100 credits（约 2–3 条视频），上传产品图或一句话简介生成广告片，可逐镜头改分镜、配音和音乐；dreamrender.com，FB 个人号或 IG 专业账号登录；2026-11-12 起先在泰国、韩国、菲律宾、新加坡上线。注意：额度每周过期不累积，一条最长广告约 65 credits；AI 生成可能出现产品细节失真。"
+    },
+    {
+      "id": 1660,
+      "title": "OpenAI 免费 Plus 1 个月邮件：10 月 30 日邮件链接仍可领",
+      "url": "https://x.com/fanfankp/status/2127047523185332268",
+      "author": "fanfankp",
+      "category": "订阅优惠",
+      "score": 70,
+      "expiry_date": null,
+      "value": "定向邮件领 1 个月 Plus，链接仍有效",
+      "notes": "70分。LINUX DO 实测证实：10 月 30 日收到的 OpenAI 免费试用 1 个月 Plus 邮件，11 月 3 日补发 Expiring soon 提醒，12 月 2 日点链接仍可领，U 卡付 $0.00 通过。定向邀请：邮箱搜“free month of ChatGPT Plus”；随时可能失效，尽快领；到期自动续费须留意取消。"
     },
     {
       "id": 148,
@@ -13387,6 +13453,50 @@
       "expiry_date": null,
       "value": "开源 3D 建模引擎，Agent 可直接调用",
       "notes": "68分。GitHub API 实测 wrong-nebula/forma：7684 星、GPL-3.0，2026-12-02 创建；纯 Rust 重写无头 Blender 建模/布尔/预览，1.7MB，自带 SKILL.md，MCP/CLI 可接，丢给 Claude Code 或 Codex 就能装。"
+    },
+    {
+      "id": 1664,
+      "title": "RunAnywhere Wally：新号 $5 免费 credits，免绑卡",
+      "url": "https://x.com/MUMUAI66/status/2129082100460703820",
+      "author": "MUMUAI66",
+      "category": "免费额度",
+      "score": 68,
+      "expiry_date": null,
+      "value": "新号 $5 免费 API credits",
+      "notes": "68分。YC 官方发帖与条款证实：注册送 $5 免费 credits，免绑卡；OpenAI 兼容端点 inference.runanywhere.ai/v1，一键调 GLM、DeepSeek、Kimi、MiniMax 等 10 个开源前沿模型；另有 wally CLI 可接 Claude Code/OpenCode。注意：$5 用完后按量计费。"
+    },
+    {
+      "id": 1665,
+      "title": "Meta AI Vibes：免费做 AI 短视频，无 credit 计数",
+      "url": "https://x.com/MUMUAI66/status/2129036507080212732",
+      "author": "MUMUAI66",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "免费 AI 短视频，每日软上限",
+      "notes": "68分。Meta AI 应用/meta.ai 内免费短视频：写一句话或传一张图生成短片，无 credit 计数、无水印（仅文件元数据带 AI 标记）；每日软上限约 10–20 条（用户实测口径，官方未公布数字）。注意：Meta AI 与 Vibes 应用部分地区未上线；Meta 计划日后售卖额外视频额度，免费非永久承诺。"
+    },
+    {
+      "id": 1666,
+      "title": "ZORO Social AI Autopilot：免费 Beta 送 500 credits",
+      "url": "https://x.com/MUMUAI66/status/2128997755586842632",
+      "author": "MUMUAI66",
+      "category": "免费额度",
+      "score": 68,
+      "expiry_date": "2026-12-08",
+      "value": "免费 Beta 送 500 credits，至 12-08",
+      "notes": "68分。官方博客与 GlobeNewswire 通稿证实：AI Autopilot 免费 Beta 至 12-08 23:59 UTC，加入送 500 credits（每账号一次），自动排一周社媒帖子、写文案设计图片、起草收件箱回复；7 天试用免绑卡。注意：未用完的 Beta credits 到期清零，之后转为付费 Premium AI 档。"
+    },
+    {
+      "id": 1668,
+      "title": "Runway 免费档：注册送 125 credits",
+      "url": "https://x.com/MUMUAI66/status/2129015727806201997",
+      "author": "MUMUAI66",
+      "category": "软件工具",
+      "score": 68,
+      "expiry_date": null,
+      "value": "注册送 125 credits 做 AI 视频",
+      "notes": "68分。官网免费档证实：注册送 125 credits 一次性，约 25 秒 Gen-4 Turbo（每秒 5 credits），带水印，免绑卡。注意：一次性不续期。"
     },
     {
       "id": 1,
@@ -15160,6 +15270,50 @@
       "notes": "65分（来源22/可验证16/价值12/时效10/风险5）。甲骨文永久免费层 ARM 机实测分享：以上海、成都为主的三网延迟，覆盖法兰克福、圣何塞、东京、大阪、新加坡、新加坡西、迪拜 7 机房；结论：热门机房拥挤、线路质量下降，冷门机房表现亮眼，移动推荐新加坡等亚太、电信推荐圣何塞、联通推荐圣何塞/法兰克福。甲骨文永久免费层本身可验证（官网免费套餐），延迟数据为作者自测、未独立复核；标题“7台”与免费层实际配额口径略有出入，以官网为准；开户需绑卡验证。"
     },
     {
+      "id": 1656,
+      "title": "Povnomad 免费试用 eSIM：100MB/7天，52个目的地含中国大陆",
+      "url": "https://x.com/fanfankp/status/2128138496170696912",
+      "author": "fanfankp",
+      "category": "其他",
+      "score": 65,
+      "expiry_date": "2026-12-31",
+      "value": "免费 100MB/7 天 eSIM，含中国大陆",
+      "notes": "65分。POVNOMAD 官方试用页证实：€0 免费试用 eSIM，100MB/7 天，52 个单国套餐含中国大陆和香港（不含美国与欧盟主要国家），仅需邮箱、免绑卡、无 KYC，每人一次；2027-01-01 起试用价 €1.49。注意：从中国大陆下单可能不显示中国目的地，需用支持地区 IP；7 天自境外首次联网起算。"
+    },
+    {
+      "id": 1662,
+      "title": "Recraft 免费档：新账号 60 credits，之后每日 30 credits",
+      "url": "https://x.com/MUMUAI66/status/2129092012964221199",
+      "author": "MUMUAI66",
+      "category": "软件工具",
+      "score": 65,
+      "expiry_date": null,
+      "value": "新号 60 credits，每日续 30 credits",
+      "notes": "65分。官网价目证实：免费档 $0，新账号 60 credits，之后每日 30 credits（官网价目；个别测评称 50/天），免绑卡；可做海报与矢量图、真 SVG 导出。注意：免费图片归 Recraft 所有、公开在社区画廊、无商用授权；与在册 id269 OpenRouter $0 路线不同（该路线 11-28 已下线）。"
+    },
+    {
+      "id": 1663,
+      "title": "Upsolve AI 免费档：1000 credits，约 500 个分析问题",
+      "url": "https://x.com/MUMUAI66/status/2129033431409627568",
+      "author": "MUMUAI66",
+      "category": "免费额度",
+      "score": 65,
+      "expiry_date": null,
+      "value": "免费 1000 credits 数据分析 Agent",
+      "notes": "65分。官网价目证实：免费档 $0，1000 个一次性 credits（约 500 个分析问题），免绑卡；数据分析 Agent，自然语言问数、SQL 与图表，可接 MCP。注意：一次性额度，用完后 $0.10/credit 或升级 Team。"
+    },
+    {
+      "id": 1667,
+      "title": "三张大厂免费 AI 证书：Anthropic、OpenAI、Higgsfield 官方课",
+      "url": "https://x.com/MUMUAI66/status/2128868129816420715",
+      "author": "MUMUAI66",
+      "category": "其他",
+      "score": 65,
+      "expiry_date": null,
+      "value": "三门免费官方课，学完拿徽章/证书",
+      "notes": "65分。三门官方免费课，学完拿徽章/证书可挂 LinkedIn：Anthropic Claude Academy《AI Fluency》14 课约 4 小时；OpenAI Academy《AI Foundations》约 70 分钟，测验 80 分以上拿徽章（须 ChatGPT 账号）；Higgsfield Academy 入门课《AI Creation: First Steps》7 课 102 分钟拿结业证书。注意：OpenAI 徽章非正式认证；Higgsfield 后续课程须付费订阅。"
+    },
+    {
       "id": 123,
       "title": "DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90",
       "url": "https://x.com/fwqgo_com/status/2120313054583988549",
@@ -16469,6 +16623,28 @@
       "notes": "62分（来源15/可验证20/价值12/时效10/风险5）。官网 freemodel.in 价目表+FAQ 证实：免费档每月 100 万 token，可用 GPT-6.2 Astra、GPT-6 Luna、Grok 4.7、Claude Haiku 5.5、GLM-5.3 Flash、DeepSeek V4.1 Flash 共 6 个模型，TG 验证一次，无需绑卡，OpenAI/Anthropic 兼容。注意：原帖称“每月 1 亿 token”有误，官网为 100 万/月，已按官网纠正。风险：第三方中转网关，提示词经其服务器。"
     },
     {
+      "id": 1654,
+      "title": "imageic 公益生图：免登录，最高 4K",
+      "url": "https://x.com/fanfankp/status/2127678177988182218",
+      "author": "fanfankp",
+      "category": "软件工具",
+      "score": 62,
+      "expiry_date": null,
+      "value": "免登录免费生图，最高 4K",
+      "notes": "62分。LINUX DO 原帖证实：免费公益生图站，免登录、无需签到，最高 4K，支持 API 调用；免费节点部署，偶有宕机、不保证随时可用。"
+    },
+    {
+      "id": 1669,
+      "title": "Berget AI Trial：€5 起始 credits，OpenAI 兼容",
+      "url": "https://x.com/MUMUAI66/status/2129033431409627568",
+      "author": "MUMUAI66",
+      "category": "免费额度",
+      "score": 62,
+      "expiry_date": null,
+      "value": "免费 €5 API credits，欧洲推理",
+      "notes": "62分。官网文档与价目证实：Trial €0，送 €5 起始 credits，OpenAI 兼容端点 api.berget.ai/v1，开源模型（Gemma/Mistral/GLM/Kimi 等），75 RPM。注意：建账号须绑卡防滥用（Trial 不扣费）；€5 用完后须订 €25/月起的套餐才能继续用。"
+    },
+    {
       "id": 435,
       "title": "免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录）",
       "url": "https://x.com/OnlyJettTian/status/2122977708162375817",
@@ -17011,5 +17187,5 @@
   "scoring": "满分100（来源30/可验证25/价值20/时效15/风险10），60+进册，85+值得马上看",
   "source": "收集册空间 x-yang-mao-tie-zi-shou-ji（listposts 全量）",
   "sync": "本侧每小时单向同步到 stdymt/x-wool-relay，只读镜像",
-  "updated_at": "2026-12-05T15:51:12+08:00"
+  "updated_at": "2026-12-05T16:53:24+08:00"
 }
