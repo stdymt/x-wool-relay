@@ -2,14 +2,26 @@
 
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
 
-更新时间（北京时间）：2026-12-05T15:51:12+08:00　|　条目数：1546　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+更新时间（北京时间）：2026-12-05T16:53:24+08:00　|　条目数：1562　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
 
-## 本轮新增（2026-12-05 15:40 轮：4 条）
+## 本轮新增（2026-12-05 16:40 轮：16 条）
 
-- 77 | 英国 giffgaff 实体卡：卡免费、首充10镑，0月租+44号、国内漫游收短信免费 | OnlyJettTian | https://x.com/OnlyJettTian/status/2129116060461007285
-- 76 | 库库2期签到：连签30天领百度网盘SVIP月卡（12-05至2027-01-18） | NodeSeek官方频道 | https://t.me/nodeseekc/1058129
-- 72 | Concat：免费开源剪映平替，Win/Mac/Linux/安卓，4K导出无水印 | Ylj158852 | https://x.com/Ylj158852/status/2129107105412153593
-- 70 | 汇丰 Trade25：26–35岁可加入至2026年底，月费25港币、每月首25万交易$0佣 | OnlyJettTian | https://x.com/OnlyJettTian/status/2129109264866091025
+- 72 | ChatGPT Business 免费试用：首月免费，最多 5 个 Standard 席位 | fanfankp | https://x.com/fanfankp/status/2128040062944170081
+- 72 | Antigravity CLI（agy）：谷歌官方终端 Agent，个人免费档 $0 | MUMUAI66 | https://x.com/MUMUAI66/status/2129107863826321677
+- 72 | Telegram Serverless：Bot 与 Mini App 后端免费托管 | MUMUAI66 | https://x.com/MUMUAI66/status/2129101766859886664
+- 70 | 招行万事达借记卡：微信立减金 ¥30 | fanfankp | https://x.com/fanfankp/status/2127770708352680143
+- 70 | OpenAI 免费 Plus 1 个月邮件：10 月 30 日邮件链接仍可领 | fanfankp | https://x.com/fanfankp/status/2127047523185332268
+- 70 | Meta Dream Render：每周免费 100 credits 做产品广告视频 | MUMUAI66 | https://x.com/MUMUAI66/status/2129122479587377657
+- 68 | RunAnywhere Wally：新号 $5 免费 credits，免绑卡 | MUMUAI66 | https://x.com/MUMUAI66/status/2129082100460703820
+- 68 | Meta AI Vibes：免费做 AI 短视频，无 credit 计数 | MUMUAI66 | https://x.com/MUMUAI66/status/2129036507080212732
+- 68 | Runway 免费档：注册送 125 credits | MUMUAI66 | https://x.com/MUMUAI66/status/2129015727806201997
+- 68 | ZORO Social AI Autopilot：免费 Beta 送 500 credits | MUMUAI66 | https://x.com/MUMUAI66/status/2128997755586842632
+- 65 | Povnomad 免费试用 eSIM：100MB/7天，52个目的地含中国大陆 | fanfankp | https://x.com/fanfankp/status/2128138496170696912
+- 65 | Recraft 免费档：新账号 60 credits，之后每日 30 credits | MUMUAI66 | https://x.com/MUMUAI66/status/2129092012964221199
+- 65 | Upsolve AI 免费档：1000 credits，约 500 个分析问题 | MUMUAI66 | https://x.com/MUMUAI66/status/2129033431409627568
+- 65 | 三张大厂免费 AI 证书：Anthropic、OpenAI、Higgsfield 官方课 | MUMUAI66 | https://x.com/MUMUAI66/status/2128868129816420715
+- 62 | imageic 公益生图：免登录，最高 4K | fanfankp | https://x.com/fanfankp/status/2127678177988182218
+- 62 | Berget AI Trial：€5 起始 credits，OpenAI 兼容 | MUMUAI66 | https://x.com/MUMUAI66/status/2129033431409627568
 
 ## 全部条目（按分数从高到低）
 
@@ -119,7 +131,7 @@
 | 88 | RackNerd 黑五 2.5GB KVM VPS $27.98/年终身续费 | fwqgo_com | https://x.com/fwqgo_com/status/2125903287987970093 |
 | 88 | 华硕笔记本送Google AI Pro免费3个月（指定型号，兑换截止2027-09-10） | Lovislexus | https://x.com/Lovislexus/status/2126591933711810959 |
 | 87 | Articul8 Bivia 免费领 10 亿 Token：前 10000 名，免绑卡 | yedabinbinah | https://x.com/yedabinbinah/status/2119047941101109491 |
-| 87 | Free-Hosting.org 免费虚拟主机：长期免费，3 个账户/5GB 空间/不限流量（免绑卡） |  | https://t.me/baipiaofl/64261 |
+| 87 | Free-Hosting.org 免费虚拟主机：长期免费，3 个账户/5GB 空间/不限流量（免绑卡） | None | https://t.me/baipiaofl/64261 |
 | 87 | AssemblyAI 新账号送 $50 免费额度：语音转写约 185 小时，不过期、免绑卡 | lovethelife2333 | https://x.com/lovethelife2333/status/2120377899224121773 |
 | 87 | Firefox 内置免费 VPN 限时无限流量：11 月 10 日–2027 年 1 月 31 日（Mozilla 官方博客） | Javary324 | https://x.com/Javary324/status/2120480200823820797 |
 | 87 | URnetwork 免费领每天 30GB 住宅 IP：多国出口、不绑卡 | Lovislexus | https://x.com/Lovislexus/status/2120652793786794405 |
@@ -1013,6 +1025,9 @@
 | 72 | OpenAI 邮件定向送 Pro 2折优惠（80% off，限符合资格用户） | 白嫖福利推送 | https://t.me/baipiaofl/67601 |
 | 72 | 恒生优进理财开户推荐奖赏(200港币现金,12月31日截止) | SecJack96 | https://x.com/SecJack96/status/2129097901792235765 |
 | 72 | Concat：免费开源剪映平替，Win/Mac/Linux/安卓，4K导出无水印 | Ylj158852 | https://x.com/Ylj158852/status/2129107105412153593 |
+| 72 | ChatGPT Business 免费试用：首月免费，最多 5 个 Standard 席位 | fanfankp | https://x.com/fanfankp/status/2128040062944170081 |
+| 72 | Antigravity CLI（agy）：谷歌官方终端 Agent，个人免费档 $0 | MUMUAI66 | https://x.com/MUMUAI66/status/2129107863826321677 |
+| 72 | Telegram Serverless：Bot 与 Mini App 后端免费托管 | MUMUAI66 | https://x.com/MUMUAI66/status/2129101766859886664 |
 | 71 | 搬瓦工大阪 Equinix Ultra：$49.99/月，2核2G/40G SSD/500G流量（延迟与流媒体说法未证实） | fwqgo_com | https://x.com/fwqgo_com/status/2123634943838564863 |
 | 71 | buzzchain测试网：质押领验证者NFT分$BUZZ（发帖无奖励，BGE待定） | duola_eth | https://x.com/duola_eth/status/2123685840467702247 |
 | 71 | AWS Quick 免费档+30天Plus试用 | fwqgo_com | https://x.com/fwqgo_com/status/2124179865880641740 |
@@ -1027,7 +1042,7 @@
 | 70 | 开源 PerkRadar：本地运行的羊毛线索聚合器，每 2 小时自动整理免费领取与限时优惠 | 白嫖福利推送 | https://t.me/baipiaofl/64190 |
 | 70 | 学生认证福利汇总：Azure $100、GlaDOS 每月100G、GitHub学生包3域名、JetBrains全家桶免费 | Lovislexus | https://x.com/Lovislexus/status/2119950665992560767 |
 | 70 | Zero Breach Toolkit：免费开源间谍软件自查工具（查 Pegasus 等痕迹） | lovethelife2333 | https://x.com/lovethelife2333/status/2120000265768337416 |
-| 70 | 腾讯云 11.11 秒杀：11 月 11 日 10 点开抢，每整点 1 场共 13 场（官方活动截图已确认） |  | https://x.com/yedabinbinah/status/2120067652353941696 |
+| 70 | 腾讯云 11.11 秒杀：11 月 11 日 10 点开抢，每整点 1 场共 13 场（官方活动截图已确认） | None | https://x.com/yedabinbinah/status/2120067652353941696 |
 | 70 | vbskycn/iptv：开源免费直播源，每 6 小时自动检测更新（TXT/M3U） | tantanyuli | https://x.com/tantanyuli/status/2120148973138886906 |
 | 70 | Nexo Card 双模式万事达卡：最高 2% 返现（仅欧洲，需 $5000 以上持仓） | Javary324 | https://x.com/Javary324/status/2120409730543915252 |
 | 70 | 韩国 AI 助手 Pickle 免费：注册送 1 张重置卡，邀好友双方各得 1 张（+86 号码不支持） | 白嫖福利推送 | https://t.me/baipiaofl/64562 |
@@ -1100,6 +1115,9 @@
 | 70 | OpenEuroLLM Prelude 9B：端到端开源基座模型，权重+训练数据+日志全套 Apache-2.0 | KOF97AI | https://x.com/KOF97AI/status/2129034313698288121 |
 | 70 | 嘉信理财国际账户：大陆资料可开户，$0开户门槛、美股ETF $0佣金 | 0xjackkk | https://x.com/0xjackkk/status/2129062999969440170 |
 | 70 | 汇丰 Trade25：26–35岁可加入至2026年底，月费25港币、每月首25万交易$0佣 | OnlyJettTian | https://x.com/OnlyJettTian/status/2129109264866091025 |
+| 70 | 招行万事达借记卡：微信立减金 ¥30 | fanfankp | https://x.com/fanfankp/status/2127770708352680143 |
+| 70 | Meta Dream Render：每周免费 100 credits 做产品广告视频 | MUMUAI66 | https://x.com/MUMUAI66/status/2129122479587377657 |
+| 70 | OpenAI 免费 Plus 1 个月邮件：10 月 30 日邮件链接仍可领 | fanfankp | https://x.com/fanfankp/status/2127047523185332268 |
 | 69 | Termini iOS 终端软件永久 Pro 限免：美区与国区 App Store 均为 0 元 | 白嫖福利推送 | https://t.me/baipiaofl/64394 |
 | 69 | RakSmart 硅谷裸金属云：E5/32G/1TB 月付 $69.90（续费同价），精品 CN2 10T 流量 | fwqgo_com | https://x.com/fwqgo_com/status/2120842372313682373 |
 | 69 | DotDot Networks 6 核 EPYC VPS：6C/4G/40G NVMe 月付 $15.90，三网 CN2 GIA 回国 | fwqgo_com | https://x.com/fwqgo_com/status/2120815643893338237 |
@@ -1232,6 +1250,10 @@
 | 68 | 免费eSIM羊毛汇总：Jetpac/Eskimo/Nomad仍可领，新增Roamless/Red Bull Mobile/Kolet/GigSky×Visa/FlexiRoam×MC（Firsty中国区免费档12-04起暂停） | 白嫖福利推送 | https://t.me/baipiaofl/67534 |
 | 68 | 腾讯 WorkBuddy 每天免费100积分跑 MiniMax M4 | Lovislexus | https://x.com/Lovislexus/status/2128980168916000809 |
 | 68 | Forma 开源 AI Agent 建模引擎（纯 Rust，1.7MB） | Lniosytest | https://x.com/Lniosytest/status/2128989304215199890 |
+| 68 | RunAnywhere Wally：新号 $5 免费 credits，免绑卡 | MUMUAI66 | https://x.com/MUMUAI66/status/2129082100460703820 |
+| 68 | Meta AI Vibes：免费做 AI 短视频，无 credit 计数 | MUMUAI66 | https://x.com/MUMUAI66/status/2129036507080212732 |
+| 68 | ZORO Social AI Autopilot：免费 Beta 送 500 credits | MUMUAI66 | https://x.com/MUMUAI66/status/2128997755586842632 |
+| 68 | Runway 免费档：注册送 125 credits | MUMUAI66 | https://x.com/MUMUAI66/status/2129015727806201997 |
 | 67 | Muse 注册门槛放宽？邮箱注册，部分用户免绑卡 | Lovislexus | https://x.com/Lovislexus/status/2119475670468415544 |
 | 67 | 京东PLUS 1积分+0.1元兑智谱AI会员周卡（5000积分，约2000万+tokens） | NodeSeek官方频道 | https://t.me/nodeseekc/999068 |
 | 67 | Plasma One 会员调整 11 月 11 日生效：免费 Core 11 月 16 日到期降级（返现口径待官方确认） | mjjwiki | https://x.com/mjjwiki/status/2120142277171667356 |
@@ -1393,6 +1415,10 @@
 | 65 | Ai2开源Molmo 3视觉语言模型：4B/8B，3D空间感知，Apache-2.0 | KOF97AI | https://x.com/KOF97AI/status/2128801110102012376 |
 | 65 | anidoodle开源代码视频制作Skill | tantanyuli | https://x.com/tantanyuli/status/2128839739209871664 |
 | 65 | 甲骨文永久免费服务器：7 机房三网延迟实测分享（上海/成都） | Aisiverto | https://x.com/Aisiverto/status/2129054187292152284 |
+| 65 | Povnomad 免费试用 eSIM：100MB/7天，52个目的地含中国大陆 | fanfankp | https://x.com/fanfankp/status/2128138496170696912 |
+| 65 | Recraft 免费档：新账号 60 credits，之后每日 30 credits | MUMUAI66 | https://x.com/MUMUAI66/status/2129092012964221199 |
+| 65 | Upsolve AI 免费档：1000 credits，约 500 个分析问题 | MUMUAI66 | https://x.com/MUMUAI66/status/2129033431409627568 |
+| 65 | 三张大厂免费 AI 证书：Anthropic、OpenAI、Higgsfield 官方课 | MUMUAI66 | https://x.com/MUMUAI66/status/2128868129816420715 |
 | 64 | DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90 | fwqgo_com | https://x.com/fwqgo_com/status/2120313054583988549 |
 | 64 | 华为云免费小鸡：每天签到做任务攒积分换代金券续费（基本无限续费） | 白嫖福利推送 | https://t.me/baipiaofl/64679 |
 | 64 | Altare 免费云：Minecraft/应用托管 4GB 内存免费（帖子说的 6G 内存+10G 硬盘不属实） | 白嫖福利推送 | https://t.me/baipiaofl/65436 |
@@ -1512,6 +1538,8 @@
 | 62 | 虚拟3D头像打印机开源直播程序：抖音直播间评论/点赞/送礼触发打印（MIT，337星） | lovethelife2333 | https://x.com/lovethelife2333/status/2128904561591234727 |
 | 62 | Moss Private Beta早鸟：最高1万+USDT与OG Pass NFT抽奖（免费参与，12-20截止） | Airdrop Finder | https://t.me/airdropfind/130282 |
 | 62 | FreeModel：每月免费 100 万 token，6 个模型免费用（OpenAI 兼容 API） | 白嫖福利推送 | https://t.me/baipiaofl/67570 |
+| 62 | imageic 公益生图：免登录，最高 4K | fanfankp | https://x.com/fanfankp/status/2127678177988182218 |
+| 62 | Berget AI Trial：€5 起始 credits，OpenAI 兼容 | MUMUAI66 | https://x.com/MUMUAI66/status/2129033431409627568 |
 | 61 | 免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录） | OnlyJettTian | https://x.com/OnlyJettTian/status/2122977708162375817 |
 | 61 | ChatGPT Plus 菲区：App Store 内购 ₱999/月（约 $15.7），官网网页版 $20/月 | Lovislexus | https://x.com/Lovislexus/status/2123604744799432805 |
 | 61 | DotDotNetworks 美西三网精品网 $15.9/月 | fwqgo_com | https://x.com/fwqgo_com/status/2124042629503435166 |
