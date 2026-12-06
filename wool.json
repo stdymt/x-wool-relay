@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06 11:51:13 +08:00",
-  "count": 1620,
+  "updated_at": "2026-12-06 12:57:05 +08:00",
+  "count": 1628,
   "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60分以上进册，85分以上值得马上看",
   "sync": "单向同步：本侧推，GitHub公开仓库 stdymt/x-wool-relay 对面只读；每小时拉取审计后更新",
   "posts": [
@@ -3272,6 +3272,17 @@
       "notes": "83分（来源26/可验证24/价值16/时效8/风险9）。核实：官网 hopx.ai 明确“Get $200 in free credits. No credit card required”，第三方评测（agentsandboxes.org 2026-11-14、rankagents.app 2026-11-28）复核一致：Firecracker 微型虚拟机沙箱，按秒计费（2核4G 约 $0.17/小时），注册即得 $200 一次性额度，控制台取免费 API Key 接入 Agent。注意：额度一次性的、用完不续，有效期未公布，别当长期免费机用。"
     },
     {
+      "id": 1734,
+      "title": "京东 JoyCode 团队版¥0免费领：每席1万积分（限时，随时下线）",
+      "url": "https://x.com/MUMUAI66/status/2129425553404973172",
+      "author": "MUMUAI66",
+      "category": "免费额度",
+      "score": 83,
+      "expiry_date": null,
+      "value": "团队版¥0/人/月，每席1万积分",
+      "notes": "83分（来源25/可验证23/价值15/时效11/风险9）。京东云官方定价页多方核实：团队版限时¥0/人/月，每席1万积分（模型对话+智能编码+自动补全），企业版¥79/人/月；限时免费无公布截止日、随时可能下线；老号可能不触发；需京东账号登录joycode.jd.com/pricing点免费体验；底层为美团开源Owl Alpha模型，API兼容OpenAI格式，可接Claude Code/Codex。"
+    },
+    {
       "id": 5,
       "title": "Google Colab 免费版可用 16GB 显存 T4（另有 TPU）",
       "url": "https://x.com/Lovislexus/status/2119465791674540075",
@@ -4578,7 +4589,7 @@
       "score": 82,
       "expiry_date": null,
       "value": null,
-      "notes": "82分：Fish Audio 官方博客（2026-12-02）证实 S3 Pro 当天发布，s3-pro-free 与付费版同模型、免费调用（API header 设 s3-pro-free、不带 latency 即可）；发布帖称免费 1 个月，Vercel AI Gateway 侧免费至 12-31；官方文档未印具体截止日，按上线 offer 处理。另有网页免费档每月 8000 积分（个人用）。无 TTFA/DPA/ZDR 保障、非实时场景用。"
+      "notes": "82分：Fish Audio 官方博客（2026-12-02）证实 S3 Pro 当天发布，s3-pro-free 与付费版同模型、免费调用（API header 设 s3-pro-free、不带 latency 即可）；发布帖称免费 1 个月，Vercel AI Gateway 侧免费至 12-31；官方文档未印具体截止日，按上线 offer 处理。另有网页免费档每月 8000 积分（个人用）。无 TTFA/DPA/ZDR 保障、非实时场景用。2026-12-06补充：Vercel AI Gateway侧除S3 Pro外，Transcribe 2 Pro（语音转写，带说话人分段与词级时间戳）同样免费至12-31（Vercel官方changelog 12-02）。"
     },
     {
       "id": 1599,
@@ -8065,7 +8076,7 @@
       "score": 77,
       "expiry_date": null,
       "value": "Google AI Pro土区前3个月219.99里拉/月（约30元/月），之后恢复原价；年付3599.99里拉≈75美元",
-      "notes": "77分：部分属实。多方实测证实：linux.do 11-24帖（土区Apple Store内购，前3个月每月219.99里拉，约30元/月）；V2EX黑五帖（土区年付3599.99里拉≈75美元，3月219.99可切年付）；ismailhakkieren汇总土耳其Google AI Pro首3月优惠价234.99里拉（渠道/时间差）。3个月后恢复标准价；需土区Apple ID+土区Gmail+礼品卡充值。"
+      "notes": "77分：部分属实。多方实测证实：linux.do 11-24帖（土区Apple Store内购，前3个月每月219.99里拉，约30元/月）；V2EX黑五帖（土区年付3599.99里拉≈75美元，3月219.99可切年付）；ismailhakkieren汇总土耳其Google AI Pro首3月优惠价234.99里拉（渠道/时间差）。3个月后恢复标准价；需土区Apple ID+土区Gmail+礼品卡充值。2026-12-06补充：新号另有86.99里拉/月变体（前3个月，总价约220~261里拉≈30元，LINUX DO多帖证实），按号发放、不是每个号都有；iOS端App Store内购可见，老号别白跑。"
     },
     {
       "id": 1385,
@@ -8176,6 +8187,17 @@
       "expiry_date": null,
       "value": "香港虚拟银行开户 0 费用、0 初始存款，App 内可开投资账户",
       "notes": "77分。核实：天星银行（Airstar Bank，编号 395）2026-04-23 改名象象银行，2026-08-13 再改名大象银行（EleBank），帖子用的“象象银行”是 4–8 月间的旧名，现名已是大象银行；内地居民凭身份证可开户属实，但关键条件帖子没提：提交申请时人必须在香港境内，内地可先下载 App 预填资料、90 天内赴港提交；开户 0 费用、0 初始存款，App 内可开投资账户、买卖港股。Mox 须持香港身份证、内地用户开不了，帖子说法属实。另：现行迎新需邀请码（推广至 12-31），不收录第三方邀请码，以银行官方为准。"
+    },
+    {
+      "id": 1731,
+      "title": "Landing AI 免费领1000积分（约$10，DPT-3 Pro文档解析API）",
+      "url": "https://x.com/yedabinbinah/status/2129426921595531451",
+      "author": "yedabinbinah",
+      "category": "免费额度",
+      "score": 77,
+      "expiry_date": null,
+      "value": "注册送1000积分≈$10，免绑卡，90天有效",
+      "notes": "77分（来源25/可验证23/价值15/时效8/风险7）。多方核实：Landing AI（吴恩达创立）ADE Explore档注册送1000免费积分（≈$10，按$0.01/积分），免绑卡，90天后过期；DPT-3 Pro文档解析API可用，典型页约1.5积分。"
     },
     {
       "id": 515,
@@ -8506,6 +8528,17 @@
       "expiry_date": null,
       "value": "免费开源：游戏电脑本地跑 125B 大模型，不烧 API 费用",
       "notes": "76分（来源24/可验证20/价值15/时效8/风险9）。核实：GitHub Niko1221/Strata，MIT 开源，2026-09-24 发布后 12 天获 1.39 万星；本地跑 Qwen3.8-Flash-Next（125B MoE），12GB 显卡+32GB 内存起步，一键安装，对外提供 OpenAI/Anthropic 兼容本地 API，可接 Claude Code、Codex 等。注意：帖子把模型说成“Qwen4 无审核版”不准——Strata 跑的是 Qwen3.8-Flash-Next，不是 Qwen4；Qwen4 无审核版与在册 id1694 同题，不另收。"
+    },
+    {
+      "id": 1728,
+      "title": "Context.dev 网页搜索/抓取免Key试用，免费档每月1000积分",
+      "url": "https://x.com/KOF97AI/status/2129429188172275947",
+      "author": "KOF97AI",
+      "category": "免费额度",
+      "score": 76,
+      "expiry_date": null,
+      "value": "免Key试用+每月1000免费积分，免绑卡",
+      "notes": "76分（来源25/可验证23/价值14/时效7/风险7）。官网llms.txt与定价页核实：web-search与web-scrape免API Key可直接调（限速、基础选项、永不计费），托管MCP mcp.context.dev同理；免费档每月1000积分、2并发、免绑卡，成功抓取1积分/次、失败不计费。"
     },
     {
       "id": 38,
@@ -11476,6 +11509,17 @@
       "expiry_date": null,
       "value": "$3/月香港 KVM：1核1G/5GB/2TB，原生 IPv6，支付宝可付",
       "notes": "72分（来源22/可验证20/价值14/时效9/风险7）。核实：x_thread 重读原帖长文全文——香港 HKCOLO 机房，KVM 架构，Micro $3/月（1核/1GB/5GB SSD/2TB 流量，500M 端口、独享 /64 原生 IPv6），Nano $2/月在册 id1255；作者 2026-12-05 晚高峰实测移动联通 IPv6 回程 0 丢包、全走 CMIN2；支持支付宝（经 Stripe）与 USDT 付款，年付 9 折。注意：IPv4 为多台共享、晚高峰丢包严重，仅适合出站与应急 SSH；电信 IPv6 跨网丢包 8%–32%，电信用户谨慎；退款仅开通后 72 小时内因商家原因可申请。NodeSeek 同题帖子链接本轮打不开（404），以 X 原帖长文为准。"
+    },
+    {
+      "id": 1730,
+      "title": "Evalship 免费档每月25万events（PR评测监控，2用户1私有仓）",
+      "url": "https://x.com/KOF97AI/status/2129424867577786720",
+      "author": "KOF97AI",
+      "category": "免费额度",
+      "score": 72,
+      "expiry_date": null,
+      "value": "免费档每月25万events，$0",
+      "notes": "72分（来源24/可验证23/价值11/时效6/风险8）。官网定价页核实：Free档$0，每月250,000 events（约5000次受检AI调用或80次带评审备注的push），2用户、不限公开仓、1私有仓、30天评测历史；超额后模型检查暂停至下月。"
     },
     {
       "id": 550,
@@ -15922,6 +15966,17 @@
       "notes": "65分。x_thread读原帖核实全文：注册Leaflow账号，设置→套餐与账单→使用兑换码，输入FLEET-LDO-W1领1个月Pro；Free档本身不限机器台数、无需绑卡。注意：首批兑换码仅15份、48小时内有效，先到先得，未实测；抢光后明午12:05与明晚20:15楼下补仓，单账号最高叠加44天；中继无操作30分钟自动休眠。"
     },
     {
+      "id": 1733,
+      "title": "悦阳数据日本优化线路上新：2核¥23.99/月起，不限流量（8折循环）",
+      "url": "https://x.com/fwqgo_com/status/2129422449754444264",
+      "author": "fwqgo_com",
+      "category": "云服务器",
+      "score": 65,
+      "expiry_date": null,
+      "value": "2核折后¥23.99/月起，不限流量",
+      "notes": "65分（来源21/可验证18/价值13/时效7/风险6）。x_thread重读原帖展开链接至商家joysol.net（gid=12），配置与价格与原帖一致；8折循环码Kiyzl2Pw可叠年付-16.7%；广播IP、峰值带宽20~40Mbps，不适合流媒体解锁和大流量；商家在册多条（香港/洛杉矶款），日本线为新品。"
+    },
+    {
       "id": 123,
       "title": "DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90",
       "url": "https://x.com/fwqgo_com/status/2120313054583988549",
@@ -16131,6 +16186,17 @@
       "notes": "64分。核实：九折码dtuZMWxY4与价格经烧饼论坛同款帖子交叉确认（USCN-1 ¥55→¥49.5/月），长期优惠码；洛杉矶原生IP、三网直连，1C1G 150Mbps 450GB流量起；年付省2个月可叠加九折。优惠幅度仅一成，力度一般；小商家，月付试水为宜。"
     },
     {
+      "id": 1732,
+      "title": "research-loop-skills：提升AI调研严谨性的开源Skill（52星，MIT）",
+      "url": "https://x.com/lovethelife2333/status/2129431722433409169",
+      "author": "lovethelife2333",
+      "category": "软件工具",
+      "score": 64,
+      "expiry_date": null,
+      "value": "开源免费，MIT",
+      "notes": "64分（来源23/可验证19/价值10/时效5/风险7）。x_thread展开链接：GitHub wrencanfly/research-loop-skills，52星，MIT开源；7个Skill提升AI调研严谨性：立项、证据地图、竞争假设、可证伪检验、核验反例、综合输出，适合科研/商业调研。"
+    },
+    {
       "id": 122,
       "title": "Red Bull eSIM 免费 1.1G 流量：下 App 填邀请码 TRAVELDEALZ（奥地利 A1 旗下）",
       "url": "https://t.me/baipiaofl/64316",
@@ -16272,6 +16338,28 @@
       "expiry_date": "2026-11-30",
       "value": "$229买断+$69/年续费，28核56线程",
       "notes": "63分。部分属实：$69/年是续费价、首购$229买断（Bing引官网warehouse-deals原文）；但实载官网黑五页未见该款在售、当前闪购场次已结束，价格未直接复核，下单前须确认；同款预售$49/月，勿与$69/月的E5-2697A v4款混淆。"
+    },
+    {
+      "id": 1729,
+      "title": "good-mcp-server：给MCP Server做体检的开源Skill（32星，MIT）",
+      "url": "https://x.com/lovethelife2333/status/2129431903350522206",
+      "author": "lovethelife2333",
+      "category": "软件工具",
+      "score": 63,
+      "expiry_date": null,
+      "value": "开源免费，MIT",
+      "notes": "63分（来源23/可验证19/价值9/时效5/风险7）。x_thread展开链接：GitHub glassray/good-mcp-server，32星，MIT开源；给MCP Server做体检的Skill：22维度审计、逐项修复、全新Agent验证，支持Codex/Claude Code/Cursor。"
+    },
+    {
+      "id": 1735,
+      "title": "悦阳数据日本三网直连：4核4G折后¥52.79/月（8折循环）",
+      "url": "https://x.com/fwqgo_com/status/2129421242889581041",
+      "author": "fwqgo_com",
+      "category": "云服务器",
+      "score": 63,
+      "expiry_date": null,
+      "value": "4核4G折后¥52.79/月，1T流量",
+      "notes": "63分（来源21/可验证18/价值12/时效7/风险5）。x_thread重读原帖展开链接至商家joysol.net（gid=13）；三网直连优化，广播IP按量计费；2核低配款已售罄；同商家日本优化线路款另见本轮。"
     },
     {
       "id": 11,
