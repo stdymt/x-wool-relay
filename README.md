@@ -1,11 +1,10 @@
 # 羊毛情报收集册（只读镜像）
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
-更新时间（北京时间）：2026-12-06T19:47:23+08:00　|　条目数：1665　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
-## 本轮新增（2026-12-06 19:40）
-- 72分 | 8个免绑卡免费工具合集：Dew浏览器/9Router网关/视频剪辑等 | MUMUAI66 | https://x.com/MUMUAI66/status/2129536599012901243
-- 68分 | BananaSIM旅行卡：10GB/365天/52地区，78港币 | OnlyJettTian | https://x.com/OnlyJettTian/status/2129540355142152575
-- 65分 | 建行新用户2.99元买10元微信立减金（长期有效，每月可领） | 白嫖福利推送 | https://t.me/baipiaofl/67760
-- 63分 | 艾欧棠送5台免费机：1核1G/15G IPv6-only循环免费（抽奖） | 白嫖福利推送 | https://t.me/baipiaofl/67763
+更新时间（北京时间）：2026-12-06T21:01:19+08:00　|　条目数：1668　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+## 本轮新增（2026-12-06 20:40）
+- 85分 ★值得马上看 | Recursive Flint 1.1 开源编码模型 OpenRouter 免费调用（262K上下文） | MUMUAI66 | https://x.com/MUMUAI66/status/2129549702882525191
+- 84分 | Verizon 免费领 6 个月 Google AI Pro（原价 $19.99/月，之后 $10/月） | yedabinbinah | https://x.com/yedabinbinah/status/2129554325819273525
+- 72分 | NoSLA Cloud 洛杉矶冬日特惠 $26.82/年起（三网优化+原生IP） | fwqgo_com | https://x.com/fwqgo_com/status/2129550539562364970
 
 ## 全部条目（按分数从高到低）
 - 96分 ★值得马上看 | Google Cloud 免费试用：$300 额度，90 天有效 | Lovislexus | https://x.com/Lovislexus/status/2124744395819991253
@@ -163,6 +162,7 @@
 - 86分 ★值得马上看 | eSIM-san 日本 eSIM 1GB/1天 0日元免费试用（LINE取码，每人一次） | 白嫖福利推送 | https://t.me/baipiaofl/65592
 - 86分 ★值得马上看 | 币安Agent ID黑客松：奖池6万USDC，20个项目+20名社区作者获奖，截止12-09 | OnlyJettTian | https://x.com/OnlyJettTian/status/2123712201823600724
 - 86分 ★值得马上看 | RackNerd 2026 黑五：VPS 最低 $15.98/年、终身续费同价（帖子说的 $7.99/年不属实） | NodeSeek官方频道 | https://t.me/nodeseekc/1019919
+- 85分 ★值得马上看 | Recursive Flint 1.1 开源编码模型 OpenRouter 免费调用（262K上下文） | MUMUAI66 | https://x.com/MUMUAI66/status/2129549702882525191
 - 85分 ★值得马上看 | Viktor AI 员工：注册送 $100 额度，免绑卡、永不过期 | MUMUAI66 | https://x.com/MUMUAI66/status/2129232400047886432
 - 85分 ★值得马上看 | Railway 免费档每月 $5 额度（12月起由$1提至$5，免绑卡） | MUMUAI66 | https://x.com/MUMUAI66/status/2129238717579866290
 - 85分 ★值得马上看 | MiniMax M4使用反馈征集,10条优质反馈送M Plan Build月卡(469元/月) | 白嫖福利推送 | https://t.me/baipiaofl/67612
@@ -216,6 +216,7 @@
 - 85分 ★值得马上看 | 阿里云ESA+腾讯EdgeOne免费CDN：永久免费套餐，1个免费站点 | Lovislexus | https://x.com/Lovislexus/status/2119745142727074087
 - 85分 ★值得马上看 | 开源 ccteam：把 Claude Code、Codex、Grok、Kimi 编成一队派活 | tantanyuli | https://x.com/tantanyuli/status/2119662014465532370
 - 85分 ★值得马上看 | ClipSeek：一句话搜无版权免费视频、照片、插画素材 | tantanyuli | https://x.com/tantanyuli/status/2119646663044157466
+- 84分 | Verizon 免费领 6 个月 Google AI Pro（原价 $19.99/月，之后 $10/月） | yedabinbinah | https://x.com/yedabinbinah/status/2129554325819273525
 - 84分 | Donut Browser 免费开源指纹浏览器：不限环境、无需注册 | Lovislexus | https://x.com/Lovislexus/status/2129402771325812973
 - 84分 | KRAFTON Raon-1 mini 开源模型：API 限时免费，游客免登录试用，30B 262K 上下文 | MUMUAI66 | https://x.com/MUMUAI66/status/2129155039319208006
 - 84分 | OpenAI 大学生免费领 $100 Codex 编程额度（仅限美加大学生，SheerID 验证） | Lovislexus | https://x.com/Lovislexus/status/2129142918854439017
@@ -951,6 +952,7 @@
 - 73分 | Polyester 测试网：每天领测试币练单，竞赛奖品是真加密货币（空投未官宣） | Ciciyingying | https://x.com/Ciciyingying/status/2121165745115857401
 - 73分 | Claude Duet 研究预览入选送一次完整额度重置：5小时+周额度全满，11月30日前可用 | 白嫖福利推送 | https://t.me/baipiaofl/64552
 - 73分 | Simular Box 免费云电脑：一次性 $5 额度（约 5000 credits，90 天有效），每日免费已结束 | Lovislexus | https://x.com/Lovislexus/status/2119725396023545953
+- 72分 | NoSLA Cloud 洛杉矶冬日特惠 $26.82/年起（三网优化+原生IP） | fwqgo_com | https://x.com/fwqgo_com/status/2129550539562364970
 - 72分 | 8个免绑卡免费工具合集：Dew浏览器/9Router网关/视频剪辑等 | MUMUAI66 | https://x.com/MUMUAI66/status/2129536599012901243
 - 72分 | vphone-windows：Windows 上免费跑完整 iOS 27（开源，0.1.1） | Lniosytest | https://x.com/Lniosytest/status/2129503263137615903
 - 72分 | 风鸟查询：免费企业信息查询（天眼查平替，注册送5年SVIP） | 白嫖福利推送 | https://t.me/baipiaofl/67734
