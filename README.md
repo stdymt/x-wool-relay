@@ -2,7 +2,7 @@
 
 每小时拉取审计后同步。评分满分100：来源30/可验证25/价值20/时效15/风险10；60分以上进册，85分以上值得马上看。
 
-更新时间：2026-12-06 07:48:10 +08:00（北京时间）｜条目数：1597
+更新时间：2026-12-06 08:50:45 +08:00（北京时间）｜条目数：1599
 
 | 分数 | 标题 | 作者 | 分类 | 价值 |
 |---|---|---|---|---|
@@ -142,6 +142,7 @@
 | 87 | [智谱Coding Plan：GLM-5.3-Flash消耗按50%结算（11-24至12-24，额度翻倍）](https://x.com/Lniosytest/status/2125558474411221340) | Lniosytest | 免费额度 | Coding Plan额度翻倍一个月，Lite/Pro/Max全覆盖 |
 | 87 | [Hetzner推理API实验期免费至12-08（Qwen3.6-35B/Qwen3.8-27B）](https://x.com/BlockInsight214/status/2126547383496401163) | BlockInsight214 | 免费额度 | 免费推理API实验，两个开源模型，OpenAI兼容，至12-08 |
 | 87 | [Grok Build 后量子升级送 $1000 额度：付费 Teams/Enterprise 组织一次性领（2027-01-31 前建项目）](https://x.com/Lniosytest/status/2129184102175940845) | Lniosytest | 免费额度 | $1000 Grok 额度一次性，限后量子升级项目内使用，30 天有效 |
+| 87 | [Antigravity全员重置Gemini额度（12月6日，5M周活里程碑）](https://x.com/KOF97AI/status/2129367629706195272) | KOF97AI | 免费额度 | 免费：跑光Gemini配额的Antigravity用户去usage页查看是否已恢复 |
 | 86 | [RackNerd 2026 黑五：VPS 最低 $15.98/年、终身续费同价（帖子说的 $7.99/年不属实）](https://t.me/nodeseekc/1019919) | NodeSeek官方频道 | 云服务器 | VPS 1GB $15.98/年起，黑五价终身续费同价；共享主机 $9.49/年起 |
 | 86 | [币安Agent ID黑客松：奖池6万USDC，20个项目+20名社区作者获奖，截止12-09](https://x.com/OnlyJettTian/status/2123712201823600724) | OnlyJettTian | 其他 | 币安Agent ID黑客松奖池6万USDC，20项目+20社区作者获奖，截止12-09 |
 | 86 | [eSIM-san 日本 eSIM 1GB/1天 0日元免费试用（LINE取码，每人一次）](https://t.me/baipiaofl/65592) | 白嫖福利推送 | 免费额度 | 日本eSIM 1GB/1天 0日元（原价260日元），加官方LINE取码，每人一次；活动至2026-12-31 |
@@ -869,6 +870,7 @@
 | 74 | [Cmlink英国保号套餐：15英镑一年（需电话客服开通，附1G/年流量）](https://x.com/Aisiverto/status/2129166653468659719) | Aisiverto | 其他 | 英国号码保号15英镑/年 |
 | 74 | [Qwen4-35B-A3B本地跑：RTX 4070单卡IQ4量化70+tokens/秒，免费开源权重](https://x.com/MUMUAI66/status/2129223478746440162) | MUMUAI66 | 免费额度 | 免费开源权重，GGUF量化版单卡可跑，vLLM/SGLang/llama.cpp/Ollama/MLX均支持 |
 | 74 | [agy-family：Antigravity家庭组用量透明看板，开源免费（Cloudflare免费层可部署）](https://x.com/MUMUAI66/status/2129260844085305446) | MUMUAI66 | 软件工具 | 免费开源工具，家庭组拼车看清每人用了多少额度，不用买服务器 |
+| 74 | [RackNerd 2GB KVM VPS $35.99/年：2核/35GB/5TB，续费同价（黑五价已结束，现行价）](https://x.com/fwqgo_com/status/2129365452858278258) | fwqgo_com | 云服务器 | $35.99/年（约$3/月），2核2G/35GB/5TB，终身续费同价 |
 | 73 | [Simular Box 免费云电脑：一次性 $5 额度（约 5000 credits，90 天有效），每日免费已结束](https://x.com/Lovislexus/status/2119725396023545953) | Lovislexus | 云服务器 | 一次性 $5 额度（约 5000 credits，90 天有效），之后按量付费；每日免费已结束 |
 | 73 | [Claude Duet 研究预览入选送一次完整额度重置：5小时+周额度全满，11月30日前可用](https://t.me/baipiaofl/64552) | 白嫖福利推送 | 免费额度 | 入选 Duet 预览得一次完整额度重置（5小时+周额度全满），11月30日前可用；研究预览期不额外收费 |
 | 73 | [Polyester 测试网：每天领测试币练单，竞赛奖品是真加密货币（空投未官宣）](https://x.com/Ciciyingying/status/2121165745115857401) | Ciciyingying | 免费额度 | 每天领测试币练单，竞赛与社区活动奖品是真加密货币（11月13日当天有$10,000 LTC活动） |
