@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-06T13:48:45+08:00",
- "count": 1633,
+ "updated_at": "2026-12-06T14:47:52+08:00",
+ "count": 1639,
  "scoring": "满分100（来源30/可验证25/价值20/时效15/风险10），60+进册，85+值得马上看",
  "sync": "本仓库是收集册的公开只读镜像，由本侧每小时单向同步；只含标题、链接、分数与核实备注，不含任何凭据",
  "source": "收集册 x-yang-mao-tie-zi-shou-ji",
@@ -3284,6 +3284,17 @@
    "notes": "83分（来源25/可验证23/价值15/时效13/风险7）：Pulsar官方帮助中心“Pulsar Points Explained”（2026-11-12更新）原文核实：11月剩余时间Pro用户前$3000合规消费按4%返Pulsar Points（$0–$1000/$1000–$2000/$2000–$3000三档均为4%，$3000以上回落至0.5%），新老Pro用户同享，返现按月计算、次月10日前到账；另有Beyond Friday活动11月3–30日指定商户（Amazon/eBay/SHEIN/TEMU/Steam等）双倍返现。注意：①须Pro订阅$9.99/月（年付$99.99），返的是积分（100积分=$1，可抵扣消费），不是现金；②与在册id104（首开Pro返$10积分）是同一产品的不同活动：本条是11月限时返现档位提升；③“首月会员费返还”只见于10月活动（限前100名、已于2026-11-01截止），11月官方页未见此口径，不要按11月权益算；④积分Pro有效期6个月；⑤Pulsar为罗马尼亚公司、Wirex提供Visa发卡，属小牌照预付产品，别大额充值；⑥另有11月推荐返现（推荐人对被推荐人合计前$3000享3%、上限$90）与本人消费4%是两回事，别混淆。补充（2026-11-16 10:40轮，Javary324帖 + 官网帮助中心复核）：Free前$3000分档为$0–$1000 0.5%、$1000–$2000 1%、$2000–$3000 2%，Pro前$3000统一4%，超$3000后Free 0.25%、Pro 0.5%；但《Pulsar Pro》同页对照表写Free首$500为0.5%、之后一律0.25%，与前表Free 1%/2%分档互相矛盾，两篇均标“Updated this week”，以哪篇为准未定；Pro的4%是11月活动价、非标准费率；特定商户翻倍仅ChatGPT、Claude、X、Uber、Bolt五家，翻倍后Free 2%→4%（仅$2000–$3000档）、Pro 4%→8%；积分抵扣：25%/50%档100积分=$1、75%档112积分=$1、全额100%档125积分=$1（全额抵只值8折），单笔抵扣至少$0.5，退款以USDC到账。补充（2026-11-17 00:40轮，SecJack96帖 + Pulsar官网博客/活动条款复核）：Beyond Friday 11-16–22 为 Tech and gaming 周，参与品牌 PlayStation Store、Steam、MediaMarkt、Worten，Pro 会员在这些品牌消费享双倍返现（以 Pulsar Points 发放），每个商家最多 2 笔合规消费享双倍；“8%”为按 Pro 标准 4% 双倍推算，官方条款只写“双倍于适用标准返现率”，未直接写 8%。帖内首月返 10U、白色 Pro 卡、每月返现上限 100U 本次未在 Beyond Friday 公告/条款中逐条核查。"
   },
   {
+   "id": 1744,
+   "title": "AWS Quick免费版$0用Claude：新号送30天Plus试用",
+   "url": "https://x.com/MUMUAI66/status/2129456244847235521",
+   "author": "MUMUAI66",
+   "category": "免费额度",
+   "score": 82,
+   "expiry_date": null,
+   "value": "免费版$0永久，30天Plus试用，Plus $25/月",
+   "notes": "82分。官方定价页与FAQ核实：Free档$0永久有效，新号送30天Plus试用，Plus $25/月（年付$20/月），邮箱或Google/Apple/GitHub/亚马逊账号注册，不用AWS账号、不绑卡。发版说明确认三档对应Haiku 5.5 / Sonnet 5.5 / Opus 5.5，但免费档能否用Smart模式官方未说明，且为动态路由（下拉框写Opus、GPT Sol或类似模型），不保证每次命中Opus；官方未公布免费档用量数字。试用到期记得降回免费版防扣费。"
+  },
+  {
    "id": 1689,
    "title": "MLH开源周：X Premium+Cursor Pro+Grok全家桶免费一个月（价值$30）",
    "url": "https://x.com/Lovislexus/status/2129196686451077150",
@@ -6208,6 +6219,17 @@
    "expiry_date": null,
    "value": "每周约30小时免费GPU，双T4合计32GB显存，不用绑卡；可跑Qwen3-Coder 30B量化版",
    "notes": "79分（来源22/可验证20/价值15/时效15/风险7）。已核实：Kaggle官方文档确认T4 x2（2×16GB）、每周约30小时、单次最长12小时、需手机验证、无需绑卡。注意：Kaggle可接受使用政策把与机器学习无关的跑服务列为滥用，长期挂Ollama对外提供接口有封号风险；30B量化版需自行调显存。"
+  },
+  {
+   "id": 1742,
+   "title": "Parallel AI搜索API：注册送最高$80额度",
+   "url": "https://x.com/MUMUAI66/status/2129466509105778902",
+   "author": "MUMUAI66",
+   "category": "免费额度",
+   "score": 78,
+   "expiry_date": null,
+   "value": "注册送最高$80额度，每月再领$5，搜索$1/1000次",
+   "notes": "78分。Parallel官网定价页核实：新账号注册送最高$80额度，每月再领$5；搜索$1/1000次（Fast/Turbo档），$5/1000次（Basic/Advanced档）。帖子称免费版不用绑卡可先拿注册额度；每月$5免费额度据第三方实测需绑卡后解锁。注册额度约60天有效期。给AI Agent调的搜索/抓取/研究API，非开箱即用的聊天产品。"
   },
   {
    "id": 1723,
@@ -11677,6 +11699,17 @@
    "notes": "71分（来源20/可验证20/价值8/时效15/风险8）。官网Ultra大阪页（bandwagonhost.com/order/ultra/Osaka）核实：机房JPOS_6 Equinix OS1，入门款$49.99/月、年付$499.99/年，2核CPU/2GB内存/40GB RAID-10 SSD/500GB月流量/1.5Gbps；CN2 GIA专页确认香港、日本提供CN2 GIA/CTGNet。$49.99为常规价、无促销截止。未证实：帖子说的“上海电信36ms、联通38ms”、“三网回程100%走CTGNet”、“日本广播IP可用日区TikTok/Netflix/Disney+/ChatGPT”，官网未给具体延迟数字与流媒体说明，需实测。注意：$49.99对应Ultra系列，大阪E-Commerce系列月付最低$56.99，不要混淆。原帖X 403未读到。"
   },
   {
+   "id": 1743,
+   "title": "silike：浏览器/安卓直接跑iOS应用",
+   "url": "https://x.com/Lniosytest/status/2129460567710822614",
+   "author": "Lniosytest",
+   "category": "软件工具",
+   "score": 70,
+   "expiry_date": null,
+   "value": "免费开源，Chrome打开即试",
+   "notes": "70分。x_thread重读原帖全文核实：项目silike.app，开发者weishu（两仪），原帖2546赞；不塞iOS固件、不走虚拟机，重写用户态、手机上原生跑，演示里游戏已跑起来；新版Chrome打开就能试，首次约57MB。只吃未加密IPA，不是所有应用都能跑；安卓版标0.1、Android 10+、64位ARM，下载按钮暂未放开，先玩网页版。"
+  },
+  {
    "id": 1739,
    "title": "12月6日午间AI羊毛合集｜AI21 $10免绑卡试用+3个开源视频工具",
    "url": "https://x.com/MUMUAI66/status/2129446319718866975",
@@ -12907,6 +12940,28 @@
    "expiry_date": null,
    "value": "iOS SSH 终端永久 Pro 免费领，美区/国区均为 0 元",
    "notes": "69分（来源20/可验证20/价值12/时效12/风险5）：LINUX DO 福利羊毛帖核实：打开 App Store 搜「Termini」，本体双区免费、永久 Pro 美区与国区均为 0 元；多名网友回帖确认已领到。注意：①个人开发的小众 SSH 终端 app，有网友反馈评价一般；②终端软件要填服务器账号密码，介意者慎用；③限免无明确截止时间，随时可能恢复收费。"
+  },
+  {
+   "id": 1745,
+   "title": "TT语音电脑版：加速器免费领60天",
+   "url": "https://t.me/baipiaofl/67731",
+   "author": "白嫖福利推送",
+   "category": "订阅优惠",
+   "score": 68,
+   "expiry_date": null,
+   "value": "登录送30天+口令yybb666再领30天",
+   "notes": "68分。NodeLoc原帖（2026-12-06发布）已读核实：下载TT语音电脑版登录直接送30天加速时长，客户端内【口令码兑换】输入口令yybb666再领30天，合计60天；官网52tt.com。帖子称不用充值、不看广告，后续参加平台活动还能免费续期。口令公开在帖内。"
+  },
+  {
+   "id": 1741,
+   "title": "unslop-anything：专治AI味UI的开源Skill",
+   "url": "https://x.com/lovethelife2333/status/2129460878588129790",
+   "author": "lovethelife2333",
+   "category": "软件工具",
+   "score": 68,
+   "expiry_date": null,
+   "value": "GitHub 3.1K星，MIT开源，npx即装",
+   "notes": "68分。仓库github.com/erkamyaman/unslop-anything核实存在，GitHub约3.1K星，MIT开源，npx unslop-anything即装；37条检测规则、24分制页面评分，支持Codex、Claude Code、Cursor、OpenCode、Gemini CLI、GitHub Copilot。作者称分析7786款应用超500万条评论得出体验结论，案例QuizHub评分10→18（满分24）。面向Vibe Coding做产品的用户。"
   },
   {
    "id": 1725,
@@ -16405,6 +16460,17 @@
    "expiry_date": "兑换后有效期约 1 年（论坛口径，以 App 内为准）",
    "value": "免费 1.1GB 境外漫游 eSIM 流量（App 注册 + 填码 TRAVELDEALZ），适合出境备用。",
    "notes": "63分（来源15/可验证20/价值5/时效15/风险8）：白嫖福利推送转发 NodeSeek 帖 + 搜索交叉证实：Red Bull MOBILE Data（奥地利 A1 旗下旅行 eSIM）App 注册后在 ReferralCode 填 TRAVELDEALZ，再领 TRAVELDEALZ1GB，共得 1.1GB 免费流量（首 100MB 官方免费 + 邀请码 1GB）。注意：①1GB 邀请码奖励为论坛长期流传口径，官方未公布奖励，以 App 内显示为准；②流量有效期据论坛说法为 1 年；③须装 App 注册、设备须支持 eSIM；④奥地利/漫游数据包，覆盖 100+ 国家地区，网速无 5G。"
+  },
+  {
+   "id": 1746,
+   "title": "contributor-magnet：帮开源项目招贡献者的Skill",
+   "url": "https://x.com/lovethelife2333/status/2129453736720273651",
+   "author": "lovethelife2333",
+   "category": "软件工具",
+   "score": 62,
+   "expiry_date": null,
+   "value": "GitHub 57星，MIT开源",
+   "notes": "62分。仓库github.com/Priyanshu-byte-coder/contributor-magnet核实存在，GitHub约57星，MIT开源；内置10个Agent Skills、11套GitHub Actions工作流，仓库7维度评分、自动生成贡献指南与Good First Issues。星数低、面向手上有开源项目的开发者，npx contributor-magnet owner/repo可直接打分。"
   },
   {
    "id": 1737,
