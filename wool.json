@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-06T14:47:52+08:00",
- "count": 1639,
+ "updated_at": "2026-12-06T15:49:35+08:00",
+ "count": 1647,
  "scoring": "满分100（来源30/可验证25/价值20/时效15/风险10），60+进册，85+值得马上看",
  "sync": "本仓库是收集册的公开只读镜像，由本侧每小时单向同步；只含标题、链接、分数与核实备注，不含任何凭据",
  "source": "收集册 x-yang-mao-tie-zi-shou-ji",
@@ -4956,6 +4956,17 @@
    "notes": "81分（来源20/可验证25/价值13/时效15/风险8）。GitHub仓库 openfilm/openfilm 核实：MIT协议开源，最新版0.4.1，8.6k Stars、848 Forks（帖称“约4.4K Stars”已过时、实际更高）；中文README称“开源的 AI 视频智能体”，把Claude Code、Codex等任意编程智能体变成视频智能体，配放映/剪辑/画布/调色四个编辑器，可导出视频或把时间线带到Final Cut Pro、Premiere Pro、DaVinci Resolve。注意：①“国产”一说仓库未明示公司国籍，中文README与中文社区入口可作旁证、未证实；②用编程智能体做视频可能另需模型API费用。原帖全文未读到（X 403）。"
   },
   {
+   "id": 1750,
+   "title": "CoArena免费调亚马逊Ergo 1.0 API（每天$1额度，100万上下文，免绑卡）",
+   "url": "https://x.com/Lovislexus/status/2129473008070791174",
+   "author": "Lovislexus",
+   "category": "免费额度",
+   "score": 80,
+   "expiry_date": null,
+   "value": "免费调用亚马逊新出1.1T开源模型Ergo 1.0，100万上下文",
+   "notes": "80分；CoArena官方文档证实ergo-1-0、100万上下文、免费日额度、免绑卡，多家12月2-3日实测视频佐证；帖子称每天$1免费额度（该数值为帖子说法，文档只写免费日额度）；同串另列Particle-1、Pinecone已在册（id225、id1634），Tavily每月1000免费额度为长期免费档，本条只记CoArena Ergo新项；提醒：CoArena会保存请求回复，别处理敏感数据，免费额度可能限时。"
+  },
+  {
    "id": 1417,
    "title": "英国 iFAST 银行：中国护照远程开户，0 年费多币种账户",
    "url": "https://x.com/0xjackkk/status/2128024202490057010",
@@ -8586,6 +8597,17 @@
    "notes": "76分（来源25/可验证23/价值12/时效9/风险7）。AirdropAlert 页（已重定向至 /airdrops/tzero-testnet/）与项目官方 testnet.tzer0.fun/docs/points 核实：$T0 的 11% 用于空投，测试网 Season 0 占 5%、未来主网季占 6%；需 500 积分才有资格，单钱包上限为供应量的 0.1%，按积分比例分配，Base Sepolia 测试网，测试 ETH 可领，90 天内未领取滚入下一季。积分规则：Fuel 每买 1 ETH 得 1,000 分（需持有 60 分钟、每日每钱包最多计 1 ETH、低于 0.0005 ETH 不计），Crew +150（每日最多 5 次）、Liftoff 创建者 +500、质押每日共 5,000 分（单钱包每日上限 1,000 分）、Signal 回复/引用 +200、关注 @T0dotfun +100；快照提前 7 天公告，快照前公开女巫审查。无需押金、无邀请要求，只需钱包 + X 账号关联；主网上线时间、代币价格均未公布，分配为未来空投、非即时到账。"
   },
   {
+   "id": 1751,
+   "title": "Visualize开源Agent Skill：一句话生成3D交互原理解释（MIT，700+星）",
+   "url": "https://x.com/lovethelife2333/status/2129468086734442949",
+   "author": "lovethelife2333",
+   "category": "软件工具",
+   "score": 75,
+   "expiry_date": null,
+   "value": "免费把原理做成可交互3D/2D讲解页",
+   "notes": "75分；GitHub Aaryan1524/Visualize、MIT、11月11日创建、11月26日发布，hotskills/devsly证实约700星、近7天涨500+星；3D物理引擎+2D概念引擎、仿真模型校验+双Agent审查、导出离线HTML；支持Codex/Claude Code/Antigravity；需Node 24+、Chrome。"
+  },
+  {
    "id": 1721,
    "title": "Cloady AI 网关：每账号每小时 60 次免费，免绑卡",
    "url": "https://t.me/baipiaofl/67714",
@@ -9378,6 +9400,17 @@
    "notes": "评分75分（来源20/可验证25/价值10/时效15/风险5）。原帖经 st3 CDP wool-fetch.py 核实存在；Ondo Perps 积分计划经多方来源核实：Ondo Foundation 每周固定发 500 万 Ondo Points，按交易量与持仓开仓量加权分配；另有每周 USDC 池（11 月 3–9 日那周 25 万美元，分做市/交易量/持仓三池），奖励 48 小时内直接入账、无需领取。注意：①这不是白拿——要入金 USDC 做永续合约交易（最高 20 倍杠杆），本金有亏损风险；积分本身无代币兑换承诺、未定价。②小额参与者按量分配，分到的 USDC 很少。③美国、加拿大、巴拿马等地区不可用。④推荐奖励至 11 月 11 日，每位合格推荐最高 60 美元 USDC。更新（2026-11-17 AIRDROPS.IO 日报）：Season 1 于 11 月 30 日结束（至 11 月 30 日 1.2 倍积分），12 月初须手动领取，逾期作废；仅限非美国用户。"
   },
   {
+   "id": 1748,
+   "title": "html-explainer开源Agent Skill：本地批量生成4K解说视频（MIT，338星）",
+   "url": "https://x.com/lovethelife2333/status/2129472218174238729",
+   "author": "lovethelife2333",
+   "category": "软件工具",
+   "score": 74,
+   "expiry_date": null,
+   "value": "免费本地视频生成，不用买视频生成模型",
+   "notes": "74分；GitHub OneMoh/html-explainer、MIT、10月27日发布，多家技能目录证实：HTML逐帧渲染出MP4，最高4K60、23种风格、40+动效，edge-tts免费配音，无需API Key、无按次收费；需Python 3.9+/Node 18+/Chrome/ffmpeg；AI编程工具本身可能产生费用。"
+  },
+  {
    "id": 1738,
    "title": "NiiHost台湾HiNet VPS $0.99/月秒杀（今晚23:55，限10台）",
    "url": "https://t.me/nodeseekc/1060034",
@@ -9772,6 +9805,17 @@
    "expiry_date": null,
    "value": "Kaggle、Colab免费GPU + GitHub Actions、Supabase、OpenRouter、Cloudflare Workers/R2等免费额度合集",
    "notes": "74分（来源22/可验证12/价值15/时效15/风险10）。清单里的Kaggle、Colab免费GPU已按官方口径核实；Simular Box、Cloady、Sakupa等其余免费额度未逐项核实，以各家官网为准。"
+  },
+  {
+   "id": 1749,
+   "title": "Sendwave邀新首笔汇款薅约9英镑（汇£10到Maya，邀请码K1P06）",
+   "url": "https://x.com/SecJack96/status/2129475785048350762",
+   "author": "SecJack96",
+   "category": "金融卡券",
+   "score": 73,
+   "expiry_date": null,
+   "value": "新用户首笔汇款返£10，净薅约£9",
+   "notes": "73分；Sendwave官网referral条款证实首笔转账返现机制，英国区约£10；帖中算法：汇£10+手续费£0.99，得£10返现，到账约1700+比索，净薅约£9；须英国手机号注册+护照KYC+英国地址、Maya菲律宾钱包、英区银行卡/U卡或Apple Pay付款；返现为转账抵扣额度、非现金；邀请码K1P06须首笔转账前输入；原帖为引用旧帖。"
   },
   {
    "id": 1633,
@@ -10267,6 +10311,28 @@
    "expiry_date": "一次性 $5 额度 90 天有效（每日 1000 credits 免费测试已于 11-12 结束）",
    "value": "一次性 $5 额度（约 5000 credits，90 天有效），之后按量付费；每日免费已结束",
    "notes": "73分（来源25/可验证25/价值8/时效10/风险5）。【2026-11-18 07:40晨报复核改写】原每日 1000 credits 免费已结束：aipromonow 2026-11-13 更新核实，Simular 11 月 12 日发邮件称免费测试当天关闭、每日额度不再刷新；测试用户得一次性 $5 额度（约 5000 credits，90 天有效），之后按量付费或订订阅（simular.ai 官方比价页亦写“$5 of free credit once”）。仍有效的部分：约 4 核 8G/40GB Ubuntu 云电脑，给 AI Agent 用（MCP 接入），免绑卡，Google/GitHub 登录即可；$5 额度约合 2 核 4G 机型 50 小时。注意：无公网入口、闲置休眠，不能当 VPS/节点用；$5 额度用完须付费（约 $0.10/小时）。"
+  },
+  {
+   "id": 1754,
+   "title": "风鸟查询：免费企业信息查询（天眼查平替，注册送5年SVIP）",
+   "url": "https://t.me/baipiaofl/67734",
+   "author": "白嫖福利推送",
+   "category": "软件工具",
+   "score": 72,
+   "expiry_date": null,
+   "value": "免费查企业工商/股东/风险，省天眼查会员费",
+   "notes": "72分；riskbird.com、小米应用商店证实：注册送5年SVIP，免费查工商/股东/司法/经营/知识产权，数据300+维度；LINUX DO 12月5日帖多人推荐；免费版每日50次详情页额度（SkillMD说法）；开发方上海立信长江企业信用征信有限公司；TG正文截断，细则以官网/应用商店为准。"
+  },
+  {
+   "id": 1747,
+   "title": "OpenUU免费开源远控（手机浏览器直控Mac/VPS，60帧，无付费档）",
+   "url": "https://x.com/Lovislexus/status/2129469523954983360",
+   "author": "Lovislexus",
+   "category": "软件工具",
+   "score": 72,
+   "expiry_date": null,
+   "value": "免费开源远控，替代收费远控软件",
+   "notes": "72分；Nicheloom证实12月4日上线、MIT开源免费；手机免装App用浏览器远控、自带公网连接、可Cloudflare免费自建或VPS部署、最高60帧、无付费档；Mac原生客户端仅M系列芯片；项目仅上线2天，星数未核实，中转服务可信度待观察。"
   },
   {
    "id": 1730,
@@ -12940,6 +13006,17 @@
    "expiry_date": null,
    "value": "iOS SSH 终端永久 Pro 免费领，美区/国区均为 0 元",
    "notes": "69分（来源20/可验证20/价值12/时效12/风险5）：LINUX DO 福利羊毛帖核实：打开 App Store 搜「Termini」，本体双区免费、永久 Pro 美区与国区均为 0 元；多名网友回帖确认已领到。注意：①个人开发的小众 SSH 终端 app，有网友反馈评价一般；②终端软件要填服务器账号密码，介意者慎用；③限免无明确截止时间，随时可能恢复收费。"
+  },
+  {
+   "id": 1753,
+   "title": "汇丰One开户：免高门槛，配Everyday Global卡（须90天内赴港激活）",
+   "url": "https://x.com/OnlyJettTian/status/2129479957072039999",
+   "author": "OnlyJettTian",
+   "category": "金融卡券",
+   "score": 68,
+   "expiry_date": null,
+   "value": "香港汇丰One账户，无100万门槛要求",
+   "notes": "68分；帖子两处说法需纠正：①“全程线上、不用跑香港分行”不准——内地App预申请后须90天内本人赴港在App内激活（Wise/dfsim 2026-10口径）；②“0门槛”不准——2026年1月1日起非香港身份证持有人需1万港币全面理财总值，否则月费100港币（Wise收费表）；核实属实的部分：One无卓越理财100万门槛、港澳通行证+内地身份证可申请、Everyday Global卡支持12种货币；全球取现免手续费未完全核实，以官网为准。"
   },
   {
    "id": 1745,
@@ -16460,6 +16537,17 @@
    "expiry_date": "兑换后有效期约 1 年（论坛口径，以 App 内为准）",
    "value": "免费 1.1GB 境外漫游 eSIM 流量（App 注册 + 填码 TRAVELDEALZ），适合出境备用。",
    "notes": "63分（来源15/可验证20/价值5/时效15/风险8）：白嫖福利推送转发 NodeSeek 帖 + 搜索交叉证实：Red Bull MOBILE Data（奥地利 A1 旗下旅行 eSIM）App 注册后在 ReferralCode 填 TRAVELDEALZ，再领 TRAVELDEALZ1GB，共得 1.1GB 免费流量（首 100MB 官方免费 + 邀请码 1GB）。注意：①1GB 邀请码奖励为论坛长期流传口径，官方未公布奖励，以 App 内显示为准；②流量有效期据论坛说法为 1 年；③须装 App 注册、设备须支持 eSIM；④奥地利/漫游数据包，覆盖 100+ 国家地区，网速无 5G。"
+  },
+  {
+   "id": 1752,
+   "title": "8个免费网络安全与隐私工具合集（Have I Been Pwned、VirusTotal等）",
+   "url": "https://x.com/Ylj158852/status/2129475977797324877",
+   "author": "Ylj158852",
+   "category": "软件工具",
+   "score": 62,
+   "expiry_date": null,
+   "value": "免费隐私安全工具合集",
+   "notes": "62分；其中6个为知名免费工具（Have I Been Pwned查泄露邮箱、VirusTotal查毒、Privnote阅后即焚、Temp Mail/10 Minute Mail临时邮箱、AccountKiller注销指南）属实免费；另2个为短链未核实（自动过期文件分享、网页快照服务）；合集类、无截止日、工具本身不代替安全意识。"
   },
   {
    "id": 1746,
