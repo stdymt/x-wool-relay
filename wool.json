@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06 08:50:45 +08:00",
-  "count": 1599,
+  "updated_at": "2026-12-06 09:51:51 +08:00",
+  "count": 1603,
   "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60分以上进册，85分以上值得马上看",
   "sync": "单向同步：本侧推，GitHub公开仓库 stdymt/x-wool-relay 对面只读；每小时拉取审计后更新",
   "posts": [
@@ -4889,6 +4889,17 @@
       "notes": "81分（来源24/可验证23/价值14/时效13/风险7）。核实：三井住友官方页证实 ANA Pay 新规注册 12月1日起平日 9:00-17:00 限时重开（11月5日 23时起暂停）；ANA 官网证实虚拟预付卡可绑 Apple Pay、网购可用；申込期至 12月15日。注意：须日本手机号 SMS 验证+ANA 里程会员注册；境外 NFC 支付已关，未实名境外线下支付受限；“能订 ChatGPT/Claude/Gemini”是帖主用法、非官方说法。独立浏览器被 X 拦截（bot wall），未重开原帖。"
     },
     {
+      "id": 1710,
+      "title": "ImageToolbox：免费开源修图App，GitHub 1.6万星，无广告（安卓）",
+      "url": "https://x.com/Ylj158852/status/2129387852060623158",
+      "author": "Ylj158852",
+      "category": "软件工具",
+      "score": 81,
+      "expiry_date": null,
+      "value": "免费开源：裁剪/滤镜/抠图/拼图/OCR/改EXIF、滤镜可批量，Google Play与F-Droid可下",
+      "notes": "81分（来源26/可验证22/价值13/时效11/风险9）。核实：GitHub T8RIN/ImageToolbox，约1.5-1.6万星，Apache-2.0开源，免费无广告、无付费档；Google Play、F-Droid、GitHub APK均可下。功能与帖子一致：裁剪/滤镜/抠图/拼图/OCR/改EXIF、批量处理。注意：帖称“600多种滤镜”，评测称310+种滤镜可串联，数字略有出入；安卓7.0以上、需64位ARM机型。"
+    },
+    {
       "id": 30,
       "title": "讯飞Loomy免费领积分：每日登录送5000，邀请码再领10000",
       "url": "https://x.com/yedabinbinah/status/2119807386294817083",
@@ -8079,6 +8090,28 @@
       "notes": "77分（来源24/可验证20/价值14/时效11/风险8）。原帖为保号攻略：giffgaff 英国 O2 系 MVNO，卡本身免费、官网申领，激活选 Pay as you go（别点包月），首充 10 镑（Visa/Mastercard），0 月租，国内漫游收短信全免费；180 天内有一次余额变动即可保号（发一条短信约 0.3 镑）。多篇独立指南交叉核实一致。注意：①卡不直邮国内，得走转运；②激活时账单地址填英国地址；③有商家提示官方不建议境外长期漫游使用，保号用途为主。"
     },
     {
+      "id": 1707,
+      "title": "美国 Tello 号码 $5/月保号：300分钟+无限短信，银行2FA可用（须在美国激活）",
+      "url": "https://x.com/OnlyJettTian/status/2129380804027625483",
+      "author": "OnlyJettTian",
+      "category": "其他",
+      "score": 77,
+      "expiry_date": "2027-01-31",
+      "value": "$5/月（税费后约$7.1-7.3），真实美国号码，Chase/Fidelity等银行认作2FA；须在美国境内激活eSIM，境外靠Wi-Fi Calling收短信",
+      "notes": "77分（来源26/可验证22/价值12/时效11/风险6）。核实：Tello官网300分钟套餐$5/月（300分钟+无限短信、无流量），Wi-Fi Calling免费、E911地址须先登记，与帖子一致。注意：帖称“年成本60美元”，实测含税费后每月约$7.1-7.3、年约$85；关键限制——eSIM须在美国境内激活，境外只能靠Wi-Fi Calling收短信；无流量套餐下含链接/图片的短信（MMS）收不到，$8档（2GB+300分钟）才是稳妥保号线。Chase/Fidelity/Schwab等银行接受其做2FA（真实美国号码，非Google Voice类虚拟号）。首次开通另收$3手续费。"
+    },
+    {
+      "id": 1708,
+      "title": "今日羊毛汇总·12月6日早：Crowllm送$10额度、BERO圣诞加时长、MiniMax签到送重置卡+防坑提醒",
+      "url": "https://x.com/fanfankp/status/2129376567415517329",
+      "author": "fanfankp",
+      "category": "其他",
+      "score": 77,
+      "expiry_date": "2027-01-01",
+      "value": "汇总21条：Crowllm注册送$10额度（付费模型需Crow Pass，免费通道拥挤）、BERO老用户圣诞免费加时长1-30天、MiniMax M4周末签到送重置卡（仅限已订阅）",
+      "notes": "77分（来源26/可验证17/价值14/时效13/风险7）。fanfankp每日汇总之12月6日早间版，共21条。核实：Crowllm注册送$10额度属实（第三方boltbook实测：注册后后台显示$10余额、免绑卡），但付费模型被Crow Pass锁住、$10额度买不到付费模型，免费通道曾因过载503；GLM-5.3-Flash免费能量到1月1日（Neuralwatt页）。BERO圣诞免费加时长与TG NodeSeek帖“免费领取了25天”互证，bero-host圣诞日历已在册id1342。电信年底领话费已在册id1703。MiniMax M4周末签到送重置卡仅限已订阅用户。另含多条防坑提醒（Antigravity重置潮、Gemini免费版Pro被砍、日区学生认证掉线等）。"
+    },
+    {
       "id": 515,
       "title": "TZERO 测试网空投：$T0 的 11% 用于空投（Season 0 占 5%，需 500 积分）",
       "url": "https://t.me/airdrop_alert_dot_com/3653",
@@ -9144,6 +9177,17 @@
       "expiry_date": null,
       "value": "免费开源，无需付费；默认无需 API key",
       "notes": "75分。已核实：官网 aimemory.sh，GitHub akitaonrails/ai-memory，开源 MIT 协议，v3.7.0 已出；单一二进制、默认无需模型 API key，Git 管理的纯 Markdown 记忆，可在 Claude Code、Codex、Cursor、Gemini CLI 等 20+ 编程工具之间跨会话交接进度与失败点。来源为 Weir 关键词命中帖（X @Tyr_Nippon），正文完整，项目本身经官网与第三方评测核实。"
+    },
+    {
+      "id": 1709,
+      "title": "链式反应「开源守护计划」：开源基础设施项目可申每月3万元安全额度×3个月",
+      "url": "https://x.com/KOF97AI/status/2129379938600124782",
+      "author": "KOF97AI",
+      "category": "免费额度",
+      "score": 75,
+      "expiry_date": null,
+      "value": "免费：CYBER平台每月3万元额度连送3个月+安全团队协助修复，面向开源基础设施项目，邮件/扫码申请、须审核",
+      "notes": "75分（来源24/可验证21/价值12/时效11/风险7）。核实：官方页（chainreactors.ai开源守护计划）已读，确认每月价值3万元CYBER平台额度、连送3个月、专业安全团队提供修复方案及协助修复，申请对象为开源项目及维护团队，邮件/扫码申请。注意：帖子已说明“3万元/月、连送3个月”为官网宣传参考值，具体额度以官方对接审核为准；只面向开源基础设施项目，个人小项目未必获批。"
     },
     {
       "id": 15,
