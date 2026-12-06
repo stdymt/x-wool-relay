@@ -2,7 +2,7 @@
 
 每小时拉取审计后同步。评分满分100：来源30/可验证25/价值20/时效15/风险10；60分以上进册，85分以上值得马上看。
 
-更新时间：2026-12-06 08:50:45 +08:00（北京时间）｜条目数：1599
+更新时间：2026-12-06 09:51:51 +08:00（北京时间）｜条目数：1603
 
 | 分数 | 标题 | 作者 | 分类 | 价值 |
 |---|---|---|---|---|
@@ -450,6 +450,7 @@
 | 81 | [RakSmart精品CN2 VPS $3.99/月：2核2G/50G/1T流量](https://x.com/fwqgo_com/status/2127301346726744189) | fwqgo_com | 云服务器 | 月付$3.99续费同价，精品CN2 |
 | 81 | [豆包工作入职礼：发口令领1000额度（至12-13），邀新用户双方各得瑞幸券](https://x.com/Lniosytest/status/2127360353193607384) | Lniosytest | 免费额度 | 口令「瑞幸豆包工作入职礼」；1000豆包工作额度；瑞幸券15万杯先到先得 |
 | 81 | [ANA Pay 新规注册恢复：平日 9:00-17:00 可申，日本 Visa 虚拟卡可订 AI 订阅](https://x.com/Lniosytest/status/2127711650316996708) | Lniosytest | 金融卡券 | 日本 Visa 虚拟预付卡恢复申请，可绑 Apple Pay、用于 AI 订阅付款 |
+| 81 | [ImageToolbox：免费开源修图App，GitHub 1.6万星，无广告（安卓）](https://x.com/Ylj158852/status/2129387852060623158) | Ylj158852 | 软件工具 | 免费开源：裁剪/滤镜/抠图/拼图/OCR/改EXIF、滤镜可批量，Google Play与F-Droid可下 |
 | 80 | [讯飞Loomy免费领积分：每日登录送5000，邀请码再领10000](https://x.com/yedabinbinah/status/2119807386294817083) | yedabinbinah | 免费额度 | 每天免费5000积分用AI模型（GLM-5.3-Flash等），另可领10000邀请积分 |
 | 80 | [开源 Seedance 2.0 Skill OS：把视频生成拉到影视工作流](https://x.com/tantanyuli/status/2119819301171417233) | tantanyuli | 软件工具 | 开源免费技能包；模型调用费另计 |
 | 80 | [开源 Short-Video-Factory：AI 批量自动混剪短视频](https://x.com/tantanyuli/status/2119825340574949759) | tantanyuli | 软件工具 | 开源免费批量剪辑工具；模型调用费另计 |
@@ -740,6 +741,8 @@
 | 77 | [MedGemma 2：Google 医疗开放模型，26B MoE + E4B 端侧免费下载](https://x.com/KOF97AI/status/2129042903595180250) | KOF97AI | 软件工具 | 免费开放权重下载：26B MoE（医院本地服务器/私有云）+ E4B（手机/平板/笔记本离线），工具调用+多模态理解 |
 | 77 | [Hyperbeat U卡：CN护照免费开两张虚拟卡，账单可作地址证明；30天不用会被回收](https://x.com/SecJack96/status/2129079774421401836) | SecJack96 | 金融卡券 | CN护照免费开两张虚拟U卡（普通+可接AI）；账单可作地址证明；30天不用会被回收、每月至少刷一笔保卡 |
 | 77 | [英国 giffgaff 实体卡：卡免费、首充10镑，0月租+44号、国内漫游收短信免费](https://x.com/OnlyJettTian/status/2129116060461007285) | OnlyJettTian | 其他 | 10镑首充拿长期+44号，收验证码免费，保号成本约每年0.6镑 |
+| 77 | [美国 Tello 号码 $5/月保号：300分钟+无限短信，银行2FA可用（须在美国激活）](https://x.com/OnlyJettTian/status/2129380804027625483) | OnlyJettTian | 其他 | $5/月（税费后约$7.1-7.3），真实美国号码，Chase/Fidelity等银行认作2FA；须在美国境内激活eSIM，境外靠Wi-Fi Calling收短信 |
+| 77 | [今日羊毛汇总·12月6日早：Crowllm送$10额度、BERO圣诞加时长、MiniMax签到送重置卡+防坑提醒](https://x.com/fanfankp/status/2129376567415517329) | fanfankp | 其他 | 汇总21条：Crowllm注册送$10额度（付费模型需Crow Pass，免费通道拥挤）、BERO老用户圣诞免费加时长1-30天、MiniMax M4周末签到送重置卡（仅限已订阅） |
 | 76 | [TZERO 测试网空投：$T0 的 11% 用于空投（Season 0 占 5%，需 500 积分）](https://t.me/airdrop_alert_dot_com/3653) | AirdropAlert-com | Crypto Airdrops for Everyone | 其他 | 测试网做任务攒积分，$T0 11% 空投（Season 0 5% + 未来主网季 6%）；需 500 积分才有资格，单钱包上限 0.1% |
 | 76 | [AlexHost黑五：VPS 30%循环折扣码30BF，仅英/罗/保三地，限量60台](https://t.me/nodeseekc/1021343) | NodeSeek官方频道 | 云服务器 | 黑五VPS 7折循环优惠码30BF，仅英/罗/保三地，限量60台 |
 | 76 | [免费开源可视化提示词库：AI绘画服饰/姿态/机位（Deeyu/ai-costume-gallery-zh）](https://x.com/KOF97AI/status/2123734998151008530) | KOF97AI | 软件工具 | 免费开源AI绘画提示词库：服饰/姿态/机位可视化选图 |
@@ -837,6 +840,7 @@
 | 75 | [Colab 免费 T4 跑 Qwen4-35B-A3B：作者称已稳定跑几小时，附现成 notebook](https://x.com/BlockInsight214/status/2129189058723315830) | BlockInsight214 | 免费额度 | 免费 Colab T4 跑 Qwen4-35B-A3B，附 notebook |
 | 75 | [扣子每天登录领120积分（免费版可领，至12月15日）](https://x.com/MUMUAI66/status/2129213605732368402) | MUMUAI66 | 免费额度 | 每天120积分，活动期内最多约1300积分 |
 | 75 | [ai-memory：跨 Claude Code/Codex 等 20+ 编程 CLI 的共享记忆开源工具](https://x.com/Tyr_Nippon/status/2129345722504094143) | Tyr_Nippon | 软件工具 | 免费开源，无需付费；默认无需 API key |
+| 75 | [链式反应「开源守护计划」：开源基础设施项目可申每月3万元安全额度×3个月](https://x.com/KOF97AI/status/2129379938600124782) | KOF97AI | 免费额度 | 免费：CYBER平台每月3万元额度连送3个月+安全团队协助修复，面向开源基础设施项目，邮件/扫码申请、须审核 |
 | 74 | [10个免费工具凑一套AI工作室](https://x.com/Lovislexus/status/2119610928572350576) | Lovislexus | 免费额度 | Kaggle、Colab免费GPU + GitHub Actions、Supabase、OpenRouter、Cloudflare Workers/R2等免费额度合集 |
 | 74 | [RackNerd 年付 $21.99：1核1G/20G SSD/每月3TB 流量 KVM（续费同价）](https://x.com/Lovislexus/status/2120371448170881199) | Lovislexus | 云服务器 | RackNerd 1核1G KVM 年付 $21.99（约 ¥155/年，续费同价），适合轻量建站、API 与自动化脚本。 |
 | 74 | [VPS.Taxi 新加坡 ISP VPS：1核1G/4TB 年付$40（续费同价）](https://x.com/fwqgo_com/status/2120709533999968354) | fwqgo_com | 云服务器 | 新加坡 ISP 年付$40，续费同价 |
