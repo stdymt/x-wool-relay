@@ -1,11 +1,11 @@
 # 羊毛情报收集册（只读镜像）
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
-更新时间（北京时间）：2026-12-06T18:47:02+08:00　|　条目数：1661　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
-## 本轮新增（2026-12-06 18:40）
-- 80分 | ProxyPin免费开源抓包工具：平替Reqable订阅 | Lniosytest | https://x.com/Lniosytest/status/2129522454603432242
-- 78分 | OpenDesign免费开源设计工作台：桌面端免费下 | MUMUAI66 | https://x.com/MUMUAI66/status/2129520036394258822
-- 62分 | 7个真正免费的名片设计网站：无需注册无水印 | Ylj158852 | https://x.com/Ylj158852/status/2129525061195575445
-- 62分 | v6vps香港原生IPv6容器$1.2/月起 | fwqgo_com | https://x.com/fwqgo_com/status/2129518950056898658
+更新时间（北京时间）：2026-12-06T19:47:23+08:00　|　条目数：1665　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+## 本轮新增（2026-12-06 19:40）
+- 72分 | 8个免绑卡免费工具合集：Dew浏览器/9Router网关/视频剪辑等 | MUMUAI66 | https://x.com/MUMUAI66/status/2129536599012901243
+- 68分 | BananaSIM旅行卡：10GB/365天/52地区，78港币 | OnlyJettTian | https://x.com/OnlyJettTian/status/2129540355142152575
+- 65分 | 建行新用户2.99元买10元微信立减金（长期有效，每月可领） | 白嫖福利推送 | https://t.me/baipiaofl/67760
+- 63分 | 艾欧棠送5台免费机：1核1G/15G IPv6-only循环免费（抽奖） | 白嫖福利推送 | https://t.me/baipiaofl/67763
 
 ## 全部条目（按分数从高到低）
 - 96分 ★值得马上看 | Google Cloud 免费试用：$300 额度，90 天有效 | Lovislexus | https://x.com/Lovislexus/status/2124744395819991253
@@ -951,6 +951,7 @@
 - 73分 | Polyester 测试网：每天领测试币练单，竞赛奖品是真加密货币（空投未官宣） | Ciciyingying | https://x.com/Ciciyingying/status/2121165745115857401
 - 73分 | Claude Duet 研究预览入选送一次完整额度重置：5小时+周额度全满，11月30日前可用 | 白嫖福利推送 | https://t.me/baipiaofl/64552
 - 73分 | Simular Box 免费云电脑：一次性 $5 额度（约 5000 credits，90 天有效），每日免费已结束 | Lovislexus | https://x.com/Lovislexus/status/2119725396023545953
+- 72分 | 8个免绑卡免费工具合集：Dew浏览器/9Router网关/视频剪辑等 | MUMUAI66 | https://x.com/MUMUAI66/status/2129536599012901243
 - 72分 | vphone-windows：Windows 上免费跑完整 iOS 27（开源，0.1.1） | Lniosytest | https://x.com/Lniosytest/status/2129503263137615903
 - 72分 | 风鸟查询：免费企业信息查询（天眼查平替，注册送5年SVIP） | 白嫖福利推送 | https://t.me/baipiaofl/67734
 - 72分 | OpenUU免费开源远控（手机浏览器直控Mac/VPS，60帧，无付费档） | Lovislexus | https://x.com/Lovislexus/status/2129469523954983360
@@ -1199,6 +1200,7 @@
 - 69分 | DotDot Networks 6 核 EPYC VPS：6C/4G/40G NVMe 月付 $15.90，三网 CN2 GIA 回国 | fwqgo_com | https://x.com/fwqgo_com/status/2120815643893338237
 - 69分 | RakSmart 硅谷裸金属云：E5/32G/1TB 月付 $69.90（续费同价），精品 CN2 10T 流量 | fwqgo_com | https://x.com/fwqgo_com/status/2120842372313682373
 - 69分 | Termini iOS 终端软件永久 Pro 限免：美区与国区 App Store 均为 0 元 | 白嫖福利推送 | https://t.me/baipiaofl/64394
+- 68分 | BananaSIM旅行卡：10GB/365天/52地区，78港币 | OnlyJettTian | https://x.com/OnlyJettTian/status/2129540355142152575
 - 68分 | 悦阳数据香港优化C区：8折循环后¥16/月（1核/1G/10G/1T） | fwqgo_com | https://x.com/fwqgo_com/status/2129502376155283861
 - 68分 | 汇丰One开户：免高门槛，配Everyday Global卡（须90天内赴港激活） | OnlyJettTian | https://x.com/OnlyJettTian/status/2129479957072039999
 - 68分 | TT语音电脑版：加速器免费领60天 | 白嫖福利推送 | https://t.me/baipiaofl/67731
@@ -1369,6 +1371,7 @@
 - 66分 | Elios limUSD 持仓加成返现（12 月刷卡） | SecJack96 | https://x.com/SecJack96/status/2124464956494262361
 - 66分 | Open Artifact 免费开源 artifact 生成工具 | OnlyJettTian | https://x.com/OnlyJettTian/status/2124404513595380088
 - 66分 | RakSmart 精品 CN2 VPS：帖称新人券后 $4.52/月未证实（配置属实，官网黑五续费 7 折） | Lovislexus | https://x.com/Lovislexus/status/2123799323465154713
+- 65分 | 建行新用户2.99元买10元微信立减金（长期有效，每月可领） | 白嫖福利推送 | https://t.me/baipiaofl/67760
 - 65分 | 悦阳数据日本优化线路上新：2核¥23.99/月起，不限流量（8折循环） | fwqgo_com | https://x.com/fwqgo_com/status/2129422449754444264
 - 65分 | Leaflow Fleet兑换码领1个月Pro：FLEET-LDO-W1（首批15份，48小时有效） | MUMUAI66 | https://x.com/MUMUAI66/status/2129174534196769031
 - 65分 | AGY Powertools：Antigravity 免费开源插件，汉化+额度看板+会话分支 | MUMUAI66 | https://x.com/MUMUAI66/status/2129162205425996231
@@ -1507,6 +1510,7 @@
 - 64分 | Altare 免费云：Minecraft/应用托管 4GB 内存免费（帖子说的 6G 内存+10G 硬盘不属实） | 白嫖福利推送 | https://t.me/baipiaofl/65436
 - 64分 | 华为云免费小鸡：每天签到做任务攒积分换代金券续费（基本无限续费） | 白嫖福利推送 | https://t.me/baipiaofl/64679
 - 64分 | DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90 | fwqgo_com | https://x.com/fwqgo_com/status/2120313054583988549
+- 63分 | 艾欧棠送5台免费机：1核1G/15G IPv6-only循环免费（抽奖） | 白嫖福利推送 | https://t.me/baipiaofl/67763
 - 63分 | 悦阳数据日本三网直连：4核4G折后¥52.79/月（8折循环） | fwqgo_com | https://x.com/fwqgo_com/status/2129421242889581041
 - 63分 | good-mcp-server：给MCP Server做体检的开源Skill（32星，MIT） | lovethelife2333 | https://x.com/lovethelife2333/status/2129431903350522206
 - 63分 | DartNode 黑五独服：双路 E5-2680 v4，$229买断+$69/年续费（闪购，需核对） | fwqgo_com | https://x.com/fwqgo_com/status/2126940082116657326
