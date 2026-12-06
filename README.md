@@ -1,14 +1,8 @@
 # 羊毛情报收集册（只读镜像）
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
-更新时间（北京时间）：2026-12-06T21:47:36+08:00　|　条目数：1675　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
-## 本轮新增（2026-12-06 21:40）
-- 85分 ★值得马上看 | freecode免费编程Agent：免Key免绑卡，DeepSeek 4.1/Gemini 3.8 Flash全免费 | MUMUAI66 | https://x.com/MUMUAI66/status/2129566983733792859
-- 72分 | 12月6日晚间AI羊毛合集｜Exa学生$100、TinyFish学生$35、Hoplite免费档等 | MUMUAI66 | https://x.com/MUMUAI66/status/2129562709830127793
-- 72分 | TokenWatt免费额度明早降到每天100次（CodeRouter Qwen模型） | NodeSeek官方频道 | https://t.me/nodeseekc/1060902
-- 66分 | IronM开源AI健身教练：练吃睡一起看，免费可自托管 | Ylj158852 | https://x.com/Ylj158852/status/2129560028747358559
-- 66分 | SureThing免费500积分免绑卡（AI Agent平台） | 白嫖福利推送 | https://t.me/baipiaofl/67778
-- 64分 | 5个开源视频神器接Antigravity搭AI视频流水线（累计超24万星） | KOF97AI | https://x.com/KOF97AI/status/2129564118877417644
-- 60分 | VPS-Sale-Keywords-Rss开源工具：多源监控二手VPS交易帖+AI行情分析 | NodeSeek官方频道 | https://t.me/nodeseekc/1060921
+更新时间（北京时间）：2026-12-06T22:46:14+08:00　|　条目数：1676　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+## 本轮新增（2026-12-06 22:40）
+- 77分 | Ammora Season 2 测试网空投：20M $tAMM + SBT，GIWA Sepolia 免费参与 | AirdropAlert-com | https://t.me/airdrop_alert_dot_com/3705
 
 ## 全部条目（按分数从高到低）
 - 96分 ★值得马上看 | Google Cloud 免费试用：$300 额度，90 天有效 | Lovislexus | https://x.com/Lovislexus/status/2124744395819991253
@@ -637,6 +631,7 @@
 - 78分 | Nomad 免费 1GB eSIM 试用：新用户 3 天，76–80 个目的地，免绑卡 | 白嫖福利推送 | https://t.me/baipiaofl/65065
 - 78分 | Kolet 免费1GB eSIM：新用户免费试用2天，大陆可用（多地区） | 白嫖福利推送 | https://t.me/baipiaofl/64616
 - 78分 | Upstash Box 免费层：每月 5 小时 AI Agent 云端电脑，内置 Claude Code（免绑卡） | lovethelife2333 | https://x.com/lovethelife2333/status/2121106000249827689
+- 77分 | Ammora Season 2 测试网空投：20M $tAMM + SBT，GIWA Sepolia 免费参与 | AirdropAlert-com | https://t.me/airdrop_alert_dot_com/3705
 - 77分 | Landing AI 免费领1000积分（约$10，DPT-3 Pro文档解析API） | yedabinbinah | https://x.com/yedabinbinah/status/2129426921595531451
 - 77分 | 大象银行（原天星/象象银行）内地身份证可开户，须赴港提交 | OnlyJettTian | https://x.com/OnlyJettTian/status/2129395651804909704
 - 77分 | Enzonic 免费美国 Node.js 托管：512MB/免卡，每 7 天续期一次 | Lovislexus | https://x.com/Lovislexus/status/2129397413442130298
