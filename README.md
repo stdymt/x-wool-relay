@@ -1,12 +1,11 @@
 # 羊毛情报收集册（只读镜像）
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
-更新时间（北京时间）：2026-12-06T17:49:53+08:00　|　条目数：1657　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
-## 本轮新增（2026-12-06 17:40）
-- 82分 | ChatGPT Business Hub 免费开放：查网站被 ChatGPT 引用/点击数据（官方） | Lovislexus | https://x.com/Lovislexus/status/2129501264367284653
-- 72分 | vphone-windows：Windows 上免费跑完整 iOS 27（开源，0.1.1） | Lniosytest | https://x.com/Lniosytest/status/2129503263137615903
-- 70分 | 阿里云东京抢占式实例月账单＜$0.5可抹零：约等于免费小鸡 | NodeSeek官方频道 | https://t.me/nodeseekc/1060448
-- 68分 | 悦阳数据香港优化C区：8折循环后¥16/月（1核/1G/10G/1T） | fwqgo_com | https://x.com/fwqgo_com/status/2129502376155283861
-- 62分 | Claude 解封经验：按站内申诉模板提交，3小时解封组织封禁 | NodeSeek官方频道 | https://t.me/nodeseekc/1060529
+更新时间（北京时间）：2026-12-06T18:47:02+08:00　|　条目数：1661　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+## 本轮新增（2026-12-06 18:40）
+- 80分 | ProxyPin免费开源抓包工具：平替Reqable订阅 | Lniosytest | https://x.com/Lniosytest/status/2129522454603432242
+- 78分 | OpenDesign免费开源设计工作台：桌面端免费下 | MUMUAI66 | https://x.com/MUMUAI66/status/2129520036394258822
+- 62分 | 7个真正免费的名片设计网站：无需注册无水印 | Ylj158852 | https://x.com/Ylj158852/status/2129525061195575445
+- 62分 | v6vps香港原生IPv6容器$1.2/月起 | fwqgo_com | https://x.com/fwqgo_com/status/2129518950056898658
 
 ## 全部条目（按分数从高到低）
 - 96分 ★值得马上看 | Google Cloud 免费试用：$300 额度，90 天有效 | Lovislexus | https://x.com/Lovislexus/status/2124744395819991253
@@ -460,6 +459,7 @@
 - 81分 | figures4papers：给 Codex/Claude Code/Cursor 的论文绘图 Skill（12.3k Star，CC BY-NC 仅限非商业） | tantanyuli | https://x.com/tantanyuli/status/2123791474378551637
 - 81分 | LunaRoute Pro免费试用7天：$99/月档，含GLM 5.3/DeepSeek 4.1 Flash（需绑卡，到期自动扣费） | yedabinbinah | https://x.com/yedabinbinah/status/2123685996328054919
 - 81分 | OpenFilm开源AI视频剪辑：把编程智能体变成视频智能体（MIT，8.6k Stars） | KOF97AI | https://x.com/KOF97AI/status/2123581474775658977
+- 80分 | ProxyPin免费开源抓包工具：平替Reqable订阅 | Lniosytest | https://x.com/Lniosytest/status/2129522454603432242
 - 80分 | VMPal虚拟机软件永久免费（TablePlus团队出品，macOS/Windows/Linux） | 白嫖福利推送 | https://t.me/baipiaofl/67742
 - 80分 | CoArena免费调亚马逊Ergo 1.0 API（每天$1额度，100万上下文，免绑卡） | Lovislexus | https://x.com/Lovislexus/status/2129473008070791174
 - 80分 | 英国 iFAST 银行：中国护照远程开户，0 年费多币种账户 | 0xjackkk | https://x.com/0xjackkk/status/2128024202490057010
@@ -577,6 +577,7 @@
 - 79分 | HeyGen Voice Turbo 语音 API 免费到 11 月 30 日：$0/百万字符，免绑卡 | lovethelife2333 | https://x.com/lovethelife2333/status/2120743437561438572
 - 79分 | 美团LongCat 2.5在OpenCode限时免费：每天100次，零数据保留 | Lniosytest | https://x.com/Lniosytest/status/2119805912919515271
 - 79分 | Kaggle免费GPU双T4跑30B编程大模型 | Lovislexus | https://x.com/Lovislexus/status/2119595831036960924
+- 78分 | OpenDesign免费开源设计工作台：桌面端免费下 | MUMUAI66 | https://x.com/MUMUAI66/status/2129520036394258822
 - 78分 | Parallel AI搜索API：注册送最高$80额度 | MUMUAI66 | https://x.com/MUMUAI66/status/2129466509105778902
 - 78分 | 微软开源 RD-Agent：AI 自己搞研发，GitHub 约 1.6 万星 | Ylj158852 | https://x.com/Ylj158852/status/2129420565832438144
 - 78分 | 中信银行国际 Motion 卡：迎新最高 HK$1000，首年免年费（至12-31） | SecJack96 | https://x.com/SecJack96/status/2117830697142329508
@@ -1521,6 +1522,8 @@
 - 63分 | AEREDIUM 测试网积分换 $AERX：10 积分=1 枚，池子 2000 万枚（另附 Supermassive 候补） | duola_eth | https://x.com/duola_eth/status/2122881062514856106
 - 63分 | 白嫖雷达 PerkRadar：自托管优惠聚合器，64 个源、MIT 开源 | 白嫖福利推送 | https://t.me/baipiaofl/64675
 - 63分 | Red Bull eSIM 免费 1.1G 流量：下 App 填邀请码 TRAVELDEALZ（奥地利 A1 旗下） | 白嫖福利推送 | https://t.me/baipiaofl/64316
+- 62分 | v6vps香港原生IPv6容器$1.2/月起 | fwqgo_com | https://x.com/fwqgo_com/status/2129518950056898658
+- 62分 | 7个真正免费的名片设计网站：无需注册无水印 | Ylj158852 | https://x.com/Ylj158852/status/2129525061195575445
 - 62分 | Claude 解封经验：按站内申诉模板提交，3小时解封组织封禁 | NodeSeek官方频道 | https://t.me/nodeseekc/1060529
 - 62分 | 8个免费网络安全与隐私工具合集（Have I Been Pwned、VirusTotal等） | Ylj158852 | https://x.com/Ylj158852/status/2129475977797324877
 - 62分 | contributor-magnet：帮开源项目招贡献者的Skill | lovethelife2333 | https://x.com/lovethelife2333/status/2129453736720273651
