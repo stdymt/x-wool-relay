@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-06T21:01:19+08:00",
- "count": 1668,
+ "updated_at": "2026-12-06T21:47:36+08:00",
+ "count": 1675,
  "scoring": "满分100（来源30/可验证25/价值20/时效15/风险10），60+进册，85+值得马上看",
  "sync": "本仓库是收集册的公开只读镜像，由本侧每小时单向同步；只含标题、链接、分数与核实备注，不含任何凭据",
  "source": "收集册 x-yang-mao-tie-zi-shou-ji",
@@ -1709,6 +1709,17 @@
    "expiry_date": null,
    "value": "VPS 1GB $15.98/年起，黑五价终身续费同价；共享主机 $9.49/年起",
    "notes": "86分（来源28/可验证22/价值16/时效12/风险8）。官网 2026 黑五页 racknerd.com/BlackFriday 核实属实，但 $7.99/年全站找不到，与 2026 现行价及 2025 年最低档 $10.60/年均对不上，疑似旧档或误传。VPS：1GB $15.98/年（1核、20GB SSD、1GB 内存、3TB 流量）、2.5GB $27.98/年、4GB $47.98/年（主推）、6GB $74.98/年、8GB $94.98/年；共享主机最低 $9.49/年；分销主机 $29.88/年起；独立服务器 $64/月起。FAQ 称黑五价格为终身续费同价。注意：页顶倒计时为滚动式短倒计时（核查时仅约 10 分钟且在走动），官网未给出黑五固定结束日。机房为美国达拉斯，共享面板为 AdminBolt。85+ 二审：浏览器核实已重开原帖与官方来源复核一致，留待晨报头条。"
+  },
+  {
+   "id": 1782,
+   "title": "freecode免费编程Agent：免Key免绑卡，DeepSeek 4.1/Gemini 3.8 Flash全免费",
+   "url": "https://x.com/MUMUAI66/status/2129566983733792859",
+   "author": "MUMUAI66",
+   "category": "软件工具",
+   "score": 85,
+   "expiry_date": null,
+   "value": "免Key/免绑卡/免订阅，默认DeepSeek 4.1、可换Gemini 3.8 Flash，全部$0.00，赞助商出推理费；免登录试用1个浏览器项目、最多3条提示，登录后个人每日额度（UTC午夜重置）",
+   "notes": "85分。官网freecode.sh核实：no api key, subscription, or credit card；默认模型DeepSeek 4.1、可换Gemini 3.8 Flash，YOU PAY $0.00；免登录试用1个浏览器项目、最多3条提示，登录后个人每日额度UTC午夜重置；85+二审已做：重读原帖+官网复核，分数与关键事实无变。注意：条款允许把符合条件的项目快照授权给AI训练合作方，敏感代码别放；每日额度具体量未公布。"
   },
   {
    "id": 1775,
@@ -10401,6 +10412,28 @@
    "notes": "73分（来源25/可验证25/价值8/时效10/风险5）。【2026-11-18 07:40晨报复核改写】原每日 1000 credits 免费已结束：aipromonow 2026-11-13 更新核实，Simular 11 月 12 日发邮件称免费测试当天关闭、每日额度不再刷新；测试用户得一次性 $5 额度（约 5000 credits，90 天有效），之后按量付费或订订阅（simular.ai 官方比价页亦写“$5 of free credit once”）。仍有效的部分：约 4 核 8G/40GB Ubuntu 云电脑，给 AI Agent 用（MCP 接入），免绑卡，Google/GitHub 登录即可；$5 额度约合 2 核 4G 机型 50 小时。注意：无公网入口、闲置休眠，不能当 VPS/节点用；$5 额度用完须付费（约 $0.10/小时）。"
   },
   {
+   "id": 1780,
+   "title": "TokenWatt免费额度明早降到每天100次（CodeRouter Qwen模型）",
+   "url": "https://t.me/nodeseekc/1060902",
+   "author": "NodeSeek官方频道",
+   "category": "免费额度",
+   "score": 72,
+   "expiry_date": "2027-01-06",
+   "value": "12月7日08:00起，5个Qwen模型合计每天300次→100次，并发2→1；活动到1月6日08:00",
+   "notes": "72分。NodeSeek原帖核实：北京时间12月7日08:00起降额，按账号算非每模型；活动到1月6日08:00，新号免绑卡试用本身只有7天；附官方文档链接coderouter.io；Direct模式且有预充余额的注意第101次起按标价扣费、不会直接拦住。今晚可用完300次额度再睡。"
+  },
+  {
+   "id": 1778,
+   "title": "12月6日晚间AI羊毛合集｜Exa学生$100、TinyFish学生$35、Hoplite免费档等",
+   "url": "https://x.com/MUMUAI66/status/2129562709830127793",
+   "author": "MUMUAI66",
+   "category": "免费额度",
+   "score": 72,
+   "expiry_date": null,
+   "value": "Exa学生$100/教员最高$1000；TinyFish学生$35；Hoplite免费档5会话/5项目（须绑卡）；Dew、freehand已在册",
+   "notes": "72分。逐项核实：Exa教育资助官方定价页证实（学生$100、教员/研究者最高$1000，须申请审核）；TinyFish学生计划官网证实（学校邮箱注册自动到账$35，但适用邮箱列表无中国.edu.cn）；Hoplite官方定价页证实免费档5并发会话/5项目/全模型，但须绑卡（不扣费）。Dew浏览器与freehand-ai已在册（id1770、id1572）不重复计；Antigravity进Eclipse为新闻、非新优惠。"
+  },
+  {
    "id": 1774,
    "title": "NoSLA Cloud 洛杉矶冬日特惠 $26.82/年起（三网优化+原生IP）",
    "url": "https://x.com/fwqgo_com/status/2129550539562364970",
@@ -14933,6 +14966,28 @@
    "notes": "评分 67 分（来源20/可验证15/价值12/时效15/风险5）。原帖已核实存在且内容相符，但说法需打折：多方 10 月实测证实邮箱注册是主流程、部分用户确实免手机号免绑卡通过，但年龄验证（绑卡 1 美元预授权或关联 IG/FB）与美国 IP 地区风控仍在，“门槛消失”只对部分用户成立，且原帖作者自己也用“好像”表述。另：注册后 48 小时内兑换邀请码双方各得 10 亿 token；同号另一条帖子的邀请码 YXEARY（先到先得，名额无法核实）。"
   },
   {
+   "id": 1781,
+   "title": "SureThing免费500积分免绑卡（AI Agent平台）",
+   "url": "https://t.me/baipiaofl/67778",
+   "author": "白嫖福利推送",
+   "category": "免费额度",
+   "score": 66,
+   "expiry_date": null,
+   "value": "免费档$0/月，500积分起步免绑卡，每周期可刷新150积分×5天",
+   "notes": "66分。官网surething.io核实：Free $0/月，500积分起步、no card；免费档每周期可刷新150积分、最多5天。原帖（NodeLoc）标题称650积分，与官网500对不上，以官网为准；帖子所称opu5.5接入未在官网页证实。"
+  },
+  {
+   "id": 1777,
+   "title": "IronM开源AI健身教练：练吃睡一起看，免费可自托管",
+   "url": "https://x.com/Ylj158852/status/2129560028747358559",
+   "author": "Ylj158852",
+   "category": "软件工具",
+   "score": 66,
+   "expiry_date": null,
+   "value": "开源免费（Apache-2.0），在线版手机浏览器能用，中文界面，可自托管；自带LLM",
+   "notes": "66分。GitHub thetahealth/ironm核实：281星、Apache-2.0、2026-11-06新建；在线版ironm.mirobody.ai手机浏览器能用、中文界面；摄像头盯动作71个动作自动计数、拍照记餐、按睡眠/心率调当日训练量；须自带LLM。项目很新，功能以官方README为准、未独立实测。"
+  },
+  {
    "id": 1759,
    "title": "Antigravity提示需额外验证的解决办法（YouTube扫码/Cloud Shell激活）",
    "url": "https://x.com/yedabinbinah/status/2129486500563738707",
@@ -16339,6 +16394,17 @@
    "expiry_date": null,
    "value": "免费GPU云端跑模型，本地Agent调用；与本轮Kaggle双T4帖同一玩法",
    "notes": "65分（来源22/可验证10/价值10/时效15/风险8）。与本轮另一条Kaggle帖同源，属于同一玩法的概念版，无具体步骤；核心事实（T4 x2、每周约30小时）已按Kaggle官方文档核实。"
+  },
+  {
+   "id": 1776,
+   "title": "5个开源视频神器接Antigravity搭AI视频流水线（累计超24万星）",
+   "url": "https://x.com/KOF97AI/status/2129564118877417644",
+   "author": "KOF97AI",
+   "category": "软件工具",
+   "score": 64,
+   "expiry_date": null,
+   "value": "Manim/Real-ESRGAN/Faster-Whisper/Theatre.js/FFmpeg，全部开源免费",
+   "notes": "64分。所列5个项目均为知名开源项目（画质修复、自动字幕、2D/3D动画、动效、渲染全链路），与Antigravity搭配做视频流水线；星数以帖子为准、未逐一核对，项目本身真实。均为开源免费、无付费门槛。"
   },
   {
    "id": 1732,
@@ -17879,6 +17945,17 @@
    "expiry_date": null,
    "value": "作者自制免费小工具：输入 X 账号体检最近帖子（原创占比、最能打的帖子、收藏率/转帖率、上涨趋势及诊断），另有 500K 变现达标计算器；免登录、不存数据",
    "notes": "61分（来源15/可验证20/价值8/时效10/风险8）。浏览器实测打开作者评论区链接（Cloudflare Workers 临时域名 odd-tree-0c49.775501912.workers.dev）：页面标明免费、不用登录、不存数据，输入 X 账号即可体检最近 20–40 条帖子（走 FxTwitter 公开接口），另有 500K 达标计算器（填变现页合格曝光数，按 90 天内达 500K 测算、约每天 5,556）。注意：①临时域名、非独立域名/官方工具，随时可能失效；②“不存数据”仅为作者页面自述，未独立核实；③只对做 X 变现/运营的人有用，受众较窄。"
+  },
+  {
+   "id": 1779,
+   "title": "VPS-Sale-Keywords-Rss开源工具：多源监控二手VPS交易帖+AI行情分析",
+   "url": "https://t.me/nodeseekc/1060921",
+   "author": "NodeSeek官方频道",
+   "category": "软件工具",
+   "score": 60,
+   "expiry_date": null,
+   "value": "开源免费自托管，监控NodeSeek/SB.SB/V2EX/LET/NodeLoc交易区，关键词命中推TG/企微，AI给行情分析",
+   "notes": "60分。GitHub ZWQMQ/VPS-Sale-Keywords-Rss核实：公开仓库，今日新建、仅1提交1星；README与原帖功能一致（多源RSS监控交易区、关键词+黑名单、AI概况/行情分析、TG/企微推送）。须自备Telegram Bot Token与AI Key、Docker部署；项目很新、未独立实测。"
   },
   {
    "id": 1622,
