@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06 07:48:10 +08:00",
-  "count": 1597,
+  "updated_at": "2026-12-06 08:50:45 +08:00",
+  "count": 1599,
   "scoring": "满分100：来源30/可验证25/价值20/时效15/风险10；60分以上进册，85分以上值得马上看",
   "sync": "单向同步：本侧推，GitHub公开仓库 stdymt/x-wool-relay 对面只读；每小时拉取审计后更新",
   "posts": [
@@ -1499,6 +1499,17 @@
       "expiry_date": "2027-01-31",
       "value": "$1000 Grok 额度一次性，限后量子升级项目内使用，30 天有效",
       "notes": "87分（来源26/可验证24/价值16/时效13/风险8）。官方新闻页 grok.com/news/post-quantum-migration-with-grok-build 直读证实：2026-12-02 前已在用的付费 Teams/Enterprise 组织，用 Post-Quantum Upgrade Project 模板建项目即得一次性 $1000 额度，仅限该项目内 Grok 模型用量，建项目后立即到账、30 天有效，用完按原价；2027-01-31 前建项目才算，每组织一次。85+二审已做（原帖 x_thread + 官方页双核，数字与条款一致）。注意：仅限已付费团队/企业，个人领不了。"
+    },
+    {
+      "id": 1706,
+      "title": "Antigravity全员重置Gemini额度（12月6日，5M周活里程碑）",
+      "url": "https://x.com/KOF97AI/status/2129367629706195272",
+      "author": "KOF97AI",
+      "category": "免费额度",
+      "score": 87,
+      "expiry_date": null,
+      "value": "免费：跑光Gemini配额的Antigravity用户去usage页查看是否已恢复",
+      "notes": "87分（来源25/可验证24/价值15/时效15/风险8）。85+二审已做：x_thread重读原帖全文，内嵌引用的Varun Mohan原帖逐字核实——Antigravity周活500万、为所有人重置Gemini额度（原帖11,036赞）；官方changelog截至12-06 08:45仍停留在12月3日，未写入本次重置（与帖子自述一致，属X单渠道官宣）；NodeSeek两帖佐证重置已发生。注意：原帖只说重置Gemini额度，未说明是否补满到100%、覆盖哪些套餐或地区、持续多久；NodeSeek用户反馈重置后Pro额度疑似变少，请以自己账号usage页实际配额为准，不要误读成全部模型池加额或固定周期福利。原帖直读：x_thread报syndication不可用、独立浏览器x.com 403（已知云浏览器被X拦），以引文+多方佐证为准。"
     },
     {
       "id": 505,
@@ -9496,6 +9507,17 @@
       "expiry_date": null,
       "value": "免费开源工具，家庭组拼车看清每人用了多少额度，不用买服务器",
       "notes": "74分。来源MUMUAI66，链接直指GitHub仓库，已实读核实：xy-tuoren/agy-family公开仓库，MIT协议，2026-11-29创建，94次提交，15星，README与帖子说法一致——解决Antigravity家庭组6人共用额度池、官方不显示各成员用量的问题；客户端只读本机用量数字同步，Cloudflare免费层可部署，IDE内/family查看排行。注意：新项目星数低；帖子自带提醒——谷歌客服称家庭组Pro权益疑似收紧，拼车权益先以官方为准；第三方工具读本机用量数据库，隐私设计透明可审计。"
+    },
+    {
+      "id": 1705,
+      "title": "RackNerd 2GB KVM VPS $35.99/年：2核/35GB/5TB，续费同价（黑五价已结束，现行价）",
+      "url": "https://x.com/fwqgo_com/status/2129365452858278258",
+      "author": "fwqgo_com",
+      "category": "云服务器",
+      "score": 74,
+      "expiry_date": null,
+      "value": "$35.99/年（约$3/月），2核2G/35GB/5TB，终身续费同价",
+      "notes": "74分（来源20/可验证22/价值13/时效11/风险8）。核实：多家评测站12月2-3日实读RackNerd官网specials页，2GB档2核/35GB SSD/5TB月流量/1Gbps/$35.99/年与帖子一致，终身续费同价、无需优惠码；黑五价已结束（2.5GB $27.98档下线），当前2GB $35.99为现行价。注意：非托管常规线，不主打国内直连；跑本地AI模型2G内存不够；库存轮换，下单前以官网为准。"
     },
     {
       "id": 27,
