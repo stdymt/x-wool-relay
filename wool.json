@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-06T21:47:36+08:00",
- "count": 1675,
+ "updated_at": "2026-12-06T22:46:14+08:00",
+ "count": 1676,
  "scoring": "满分100（来源30/可验证25/价值20/时效15/风险10），60+进册，85+值得马上看",
  "sync": "本仓库是收集册的公开只读镜像，由本侧每小时单向同步；只含标题、链接、分数与核实备注，不含任何凭据",
  "source": "收集册 x-yang-mao-tie-zi-shou-ji",
@@ -6890,6 +6890,17 @@
    "expiry_date": "长期免费（每月 5 CPU 小时，随时可能调整）",
    "value": "每月免费 5 CPU 小时、最多 10 个并发 Box：2 vCPU/4GB/10GB，内置 Claude Code/Codex",
    "notes": "78分（来源20/可验证25/价值8/时效15/风险10；Upstash 官网 upstash.com/box 与定价页直接核实：免费档每月 5 CPU 小时、最多 10 个并发 Box，每个 Box 2 vCPU/4GB 内存/10GB 存储，内置 Claude Code、Codex、OpenCode、Cursor，文件系统持久、支持 Git 与无头浏览器，闲置 1 小时自动暂停不计费；注册免绑卡。注意：①免费的是沙箱算力、不是模型额度，模型调用须自带 Provider Key（Anthropic/OpenAI/OpenRouter 等）；②5 小时/月只够轻量任务，按量价 $0.10/活跃 CPU 小时（Small），超额自费；③目前仅 AWS us-east-1 区域；④存储 $0.10/GB/月，含快照）"
+  },
+  {
+   "id": 1783,
+   "title": "Ammora Season 2 测试网空投：20M $tAMM + SBT，GIWA Sepolia 免费参与",
+   "url": "https://t.me/airdrop_alert_dot_com/3705",
+   "author": "AirdropAlert-com",
+   "category": "免费额度",
+   "score": 77,
+   "expiry_date": null,
+   "value": "奖池 20M $tAMM + SBT；每日任务最高约 350 AP；未来计划换主网 $AMM（比例、时间未公布）",
+   "notes": "77分：来源24（AirdropAlert 频道 + airdrops.io/airdropbuzz 多方证实，官方 11-15 宣布 Season 2 上线）/可验证21（GIWA Sepolia 测试网在跑，官方 waitlist 与任务页存在；兑换比例与截止时间未公布）/价值11（奖励为测试网代币 tAMM，换主网 $AMM 比例未定，价值不确定）/时效12（进行中，无截止日）/风险9（全程免费水龙头，无真实资金风险；需连钱包与 X）。注意：只用水龙头测试币，别充真钱；官方说明积分不保证发币。"
   },
   {
    "id": 1731,
