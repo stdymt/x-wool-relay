@@ -2,7 +2,7 @@
 
 每小时拉取审计后同步。评分满分100：来源30/可验证25/价值20/时效15/风险10；60分以上进册，85分以上值得马上看。
 
-更新时间：2026-12-06 11:51:13 +08:00（北京时间）｜条目数：1620
+更新时间：2026-12-06 12:57:05 +08:00（北京时间）｜条目数：1628
 
 | 分数 | 标题 | 作者 | 分类 | 价值 |
 |---|---|---|---|---|
@@ -303,6 +303,7 @@
 | 83 | [小米 MiMo Claw 云端 Agent 每天免费 4 小时（MiMo Studio，联动金山办公）](https://x.com/MUMUAI66/status/2129147410207391925) | MUMUAI66 | 免费额度 | 每天免费 4 小时云端 Agent，不占本机 |
 | 83 | [香港手机卡保号7张对比：ClubSIM年15港币 / hahaSIM年10港币最便宜](https://x.com/OnlyJettTian/status/2129177715777454112) | OnlyJettTian | 其他 | 香港号码保号最低每年10港币起 |
 | 83 | [HopX：新号白拿 $200 AI Agent 沙箱额度，免绑卡](https://x.com/MUMUAI66/status/2129419317787898345) | MUMUAI66 | 免费额度 | 新号 $200 沙箱额度免绑卡，2核4G 约 $0.17/小时 |
+| 83 | [京东 JoyCode 团队版¥0免费领：每席1万积分（限时，随时下线）](https://x.com/MUMUAI66/status/2129425553404973172) | MUMUAI66 | 免费额度 | 团队版¥0/人/月，每席1万积分 |
 | 82 | [Google Colab 免费版可用 16GB 显存 T4（另有 TPU）](https://x.com/Lovislexus/status/2119465791674540075) | Lovislexus | 免费额度 | 免费云端 GPU/TPU 算力，按需分配不保证 |
 | 82 | [Kaggle 免费 2 张 T4 GPU（每张 16GB），每周约 30 小时](https://x.com/Lovislexus/status/2119573181153632464) | Lovislexus | 免费额度 | 每周 30 小时免费 GPU，可跑 Qwen3 等开源模型。 |
 | 82 | [UnoRouter 新增 8 个免费端点（含 GPT 5.6 Luna），免绑卡](https://x.com/BlockInsight214/status/2119560092454699231) | BlockInsight214 | 免费额度 | 免费调 GPT 5.6 Luna 等模型，每分钟 1 次，适合轻量调用。 |
@@ -749,6 +750,7 @@
 | 77 | [今日羊毛汇总·12月6日早：Crowllm送$10额度、BERO圣诞加时长、MiniMax签到送重置卡+防坑提醒](https://x.com/fanfankp/status/2129376567415517329) | fanfankp | 其他 | 汇总21条：Crowllm注册送$10额度（付费模型需Crow Pass，免费通道拥挤）、BERO老用户圣诞免费加时长1-30天、MiniMax M4周末签到送重置卡（仅限已订阅） |
 | 77 | [Enzonic 免费美国 Node.js 托管：512MB/免卡，每 7 天续期一次](https://x.com/Lovislexus/status/2129397413442130298) | Lovislexus | 云服务器 | 免费 Node.js/Python 托管，512MB 内存/100% CPU/1GB 存储，免卡 |
 | 77 | [大象银行（原天星/象象银行）内地身份证可开户，须赴港提交](https://x.com/OnlyJettTian/status/2129395651804909704) | OnlyJettTian | 金融卡券 | 香港虚拟银行开户 0 费用、0 初始存款，App 内可开投资账户 |
+| 77 | [Landing AI 免费领1000积分（约$10，DPT-3 Pro文档解析API）](https://x.com/yedabinbinah/status/2129426921595531451) | yedabinbinah | 免费额度 | 注册送1000积分≈$10，免绑卡，90天有效 |
 | 76 | [TZERO 测试网空投：$T0 的 11% 用于空投（Season 0 占 5%，需 500 积分）](https://t.me/airdrop_alert_dot_com/3653) | AirdropAlert-com | Crypto Airdrops for Everyone | 其他 | 测试网做任务攒积分，$T0 11% 空投（Season 0 5% + 未来主网季 6%）；需 500 积分才有资格，单钱包上限 0.1% |
 | 76 | [AlexHost黑五：VPS 30%循环折扣码30BF，仅英/罗/保三地，限量60台](https://t.me/nodeseekc/1021343) | NodeSeek官方频道 | 云服务器 | 黑五VPS 7折循环优惠码30BF，仅英/罗/保三地，限量60台 |
 | 76 | [免费开源可视化提示词库：AI绘画服饰/姿态/机位（Deeyu/ai-costume-gallery-zh）](https://x.com/KOF97AI/status/2123734998151008530) | KOF97AI | 软件工具 | 免费开源AI绘画提示词库：服饰/姿态/机位可视化选图 |
@@ -779,6 +781,7 @@
 | 76 | [3HK 年卡 270 港币 120G 用 365 天（100GB 本地+20GB 社交，另有 120 港币 24G 档）](https://x.com/OnlyJettTian/status/2129190550075269371) | OnlyJettTian | 其他 | 香港本地 120G/365 天 270 港币 |
 | 76 | [handraw-style：免费手绘风格 Skill，300+ 风格编号即取即用](https://x.com/Ylj158852/status/2129395409026166996) | Ylj158852 | 软件工具 | 免费开源，300+ 手绘风格、170+ 排版、36 单色，双语提示词 |
 | 76 | [Strata：免费开源本地跑 125B 大模型，游戏电脑就能用](https://x.com/Lovislexus/status/2129414910174224529) | Lovislexus | 软件工具 | 免费开源：游戏电脑本地跑 125B 大模型，不烧 API 费用 |
+| 76 | [Context.dev 网页搜索/抓取免Key试用，免费档每月1000积分](https://x.com/KOF97AI/status/2129429188172275947) | KOF97AI | 免费额度 | 免Key试用+每月1000免费积分，免绑卡 |
 | 75 | [Ondo Perps 每周 500 万积分 + USDC 池：交易量与持仓分奖励](https://x.com/AllForAirdrop/status/2080828560336679096) | AllForAirdrop | 免费额度 | 每周 500 万 Ondo 积分 + USDC 池（约 17.5–25 万美元），按交易量与持仓分配；需入金交易 |
 | 75 | [腾讯 EdgeOne Makers 免费版：每月白拿 50 万 Token 模型额度（免绑卡）](https://x.com/lovethelife2333/status/2119730548385943778) | lovethelife2333 | 免费额度 | 每月 50 万 tokens 免费调 DeepSeek V4 Pro/Kimi K2.6 等；免绑卡 |
 | 75 | [微软 AI Agents 免费开源课程：18 节课从零学做 AI 智能体（中文翻译全）](https://x.com/tantanyuli/status/2120203834370707476) | tantanyuli | 软件工具 | 免费学做 AI Agent 的完整课程（18 节课+视频+代码，中文翻译全）；跑代码示例须 Azure 账号或兼容服务 |
@@ -1049,6 +1052,7 @@
 | 72 | [中银香港奥海城分行walk-in开户攻略：半小时办完不用预约](https://x.com/OnlyJettTian/status/2129210935373869123) | OnlyJettTian | 金融卡券 | 免预约walk-in开户，省排队时间 |
 | 72 | [12 月 6 日早间 AI 羊毛合集：LangSmith 免费沙箱、Yuki 自托管 Agent 等](https://x.com/MUMUAI66/status/2129401246058791353) | MUMUAI66 | 免费额度 | 合集含 LangSmith 免费档每月 $8 沙箱用量、Yuki 开源自托管 Agent 等 |
 | 72 | [V6VPS 香港 Micro：$3/月（1核1G/5GB/2TB），原生 IPv6 回程 CMIN2](https://x.com/fwqgo_com/status/2129414497295360409) | fwqgo_com | 云服务器 | $3/月香港 KVM：1核1G/5GB/2TB，原生 IPv6，支付宝可付 |
+| 72 | [Evalship 免费档每月25万events（PR评测监控，2用户1私有仓）](https://x.com/KOF97AI/status/2129424867577786720) | KOF97AI | 免费额度 | 免费档每月25万events，$0 |
 | 71 | [搬瓦工大阪 Equinix Ultra：$49.99/月，2核2G/40G SSD/500G流量（延迟与流媒体说法未证实）](https://x.com/fwqgo_com/status/2123634943838564863) | fwqgo_com | 云服务器 | $49.99/月常规价；大阪Equinix机房，CN2 GIA回国优化 |
 | 71 | [buzzchain测试网：质押领验证者NFT分$BUZZ（发帖无奖励，BGE待定）](https://x.com/duola_eth/status/2123685840467702247) | duola_eth | 其他 | 质押领验证者NFT，按席位分$BUZZ；需0.01 Sepolia ETH领NFT，测试网代币无价值 |
 | 71 | [AWS Quick 免费档+30天Plus试用](https://x.com/fwqgo_com/status/2124179865880641740) | fwqgo_com | 免费额度 | Free档$0永久+30天Plus试用 |
@@ -1453,6 +1457,7 @@
 | 65 | [三张大厂免费 AI 证书：Anthropic、OpenAI、Higgsfield 官方课](https://x.com/MUMUAI66/status/2128868129816420715) | MUMUAI66 | 其他 | 三门免费官方课，学完拿徽章/证书 |
 | 65 | [AGY Powertools：Antigravity 免费开源插件，汉化+额度看板+会话分支](https://x.com/MUMUAI66/status/2129162205425996231) | MUMUAI66 | 软件工具 | Antigravity 免费增强插件，开源 |
 | 65 | [Leaflow Fleet兑换码领1个月Pro：FLEET-LDO-W1（首批15份，48小时有效）](https://x.com/MUMUAI66/status/2129174534196769031) | MUMUAI66 | 云服务器 | 免费领1个月Pro（Free档已免费不限台数） |
+| 65 | [悦阳数据日本优化线路上新：2核¥23.99/月起，不限流量（8折循环）](https://x.com/fwqgo_com/status/2129422449754444264) | fwqgo_com | 云服务器 | 2核折后¥23.99/月起，不限流量 |
 | 64 | [DotDotNetworks 美国 CN2 GIA：2核1G/20G NVMe 年付 $29.90](https://x.com/fwqgo_com/status/2120313054583988549) | fwqgo_com | 云服务器 | 美国 CN2 GIA 年付 $29.90（约 ¥200/年），2核1G/20G NVMe，适合轻量建站与 API 中转。 |
 | 64 | [华为云免费小鸡：每天签到做任务攒积分换代金券续费（基本无限续费）](https://t.me/baipiaofl/64679) | 白嫖福利推送 | 云服务器 | 成长中心积分 10:1 兑代金券抵服务器续费；每日签到+周体验攒分，一次性任务 3000 分可兑 300 元券 |
 | 64 | [Altare 免费云：Minecraft/应用托管 4GB 内存免费（帖子说的 6G 内存+10G 硬盘不属实）](https://t.me/baipiaofl/65436) | 白嫖福利推送 | 云服务器 | 4GB 内存免费托管（Minecraft/应用容器），免绑卡；扩容靠拉新/每日奖励或付费买 credits |
@@ -1472,6 +1477,7 @@
 | 64 | [支付宝阿宝：搜阿宝发口令领3+2元奶茶券](https://x.com/yedabinbinah/status/2127322506906525967) | yedabinbinah | 其他 | 支付宝搜阿宝发“送我3元奶茶优惠券”得3+2元券 |
 | 64 | [《豆包工作粉皮书》免费：27 课 AI 办公教程，附可复制提示词](https://x.com/Mileson07/status/2129162433889771994) | Mileson07 | 其他 | 免费 27 课 AI 办公电子书 |
 | 64 | [V5 NET洛杉矶VPS九折：原生IP三网直连，月付49.5元起](https://x.com/fwqgo_com/status/2129212535798940148) | fwqgo_com | 云服务器 | 九折后¥49.5/月起，省约¥5.5/月 |
+| 64 | [research-loop-skills：提升AI调研严谨性的开源Skill（52星，MIT）](https://x.com/lovethelife2333/status/2129431722433409169) | lovethelife2333 | 软件工具 | 开源免费，MIT |
 | 63 | [Red Bull eSIM 免费 1.1G 流量：下 App 填邀请码 TRAVELDEALZ（奥地利 A1 旗下）](https://t.me/baipiaofl/64316) | 白嫖福利推送 | 免费额度 | 免费 1.1GB 境外漫游 eSIM 流量（App 注册 + 填码 TRAVELDEALZ），适合出境备用。 |
 | 63 | [白嫖雷达 PerkRadar：自托管优惠聚合器，64 个源、MIT 开源](https://t.me/baipiaofl/64675) | 白嫖福利推送 | 软件工具 | 自托管优惠聚合器：64 个源、每 2 小时抓限免/兑换码/AI 资源；MIT 开源免费 |
 | 63 | [AEREDIUM 测试网积分换 $AERX：10 积分=1 枚，池子 2000 万枚（另附 Supermassive 候补）](https://x.com/duola_eth/status/2122881062514856106) | duola_eth | 其他 | 测试网社交任务攒积分，10 积分=1 AERX，池子 2000 万枚；TGE 仅解锁 10%，其余锁 3 个月再线性解锁 12 个月；Supermassive 仅候补登记，无明确奖励 |
@@ -1485,6 +1491,8 @@
 | 63 | [免费防失联公益订阅（Clash/v2ray/sing-box 多地节点，备用）](https://t.me/baipiaofl/66223) | 白嫖福利推送 | 订阅优惠 | 免费 Clash/v2ray/sing-box 订阅，多地节点，无注册；仅作备用，不宜传输敏感账号 |
 | 63 | [hyehost 免费 Discord 机器人托管（128MB，每30天手动续订）](https://t.me/nodeseekc/1032419) | NodeSeek官方频道 | 免费额度 | 免费机器人托管：128MB/0.05 CPU，每30天手动续订 |
 | 63 | [DartNode 黑五独服：双路 E5-2680 v4，$229买断+$69/年续费（闪购，需核对）](https://x.com/fwqgo_com/status/2126940082116657326) | fwqgo_com | 云服务器 | $229买断+$69/年续费，28核56线程 |
+| 63 | [good-mcp-server：给MCP Server做体检的开源Skill（32星，MIT）](https://x.com/lovethelife2333/status/2129431903350522206) | lovethelife2333 | 软件工具 | 开源免费，MIT |
+| 63 | [悦阳数据日本三网直连：4核4G折后¥52.79/月（8折循环）](https://x.com/fwqgo_com/status/2129421242889581041) | fwqgo_com | 云服务器 | 4核4G折后¥52.79/月，1T流量 |
 | 62 | [CrowLLM 周一福利：deepseek-v4-flash 与 glm-5.3-flash 免费调用](https://x.com/BlockInsight214/status/2119585269691412733) | BlockInsight214 | 免费额度 | 免费调 deepseek-v4-flash 与 glm-5.3-flash，条款未核实，先小量试用。 |
 | 62 | [DtcPay U卡每月白送 5G 新加坡流量（作者称连送 6 个月）](https://x.com/hejushang8/status/2119704450600460371) | hejushang8 | 金融卡券 | 每月 5G 新加坡流量（约值 8 美元/月），作者称连送 6 个月 |
 | 62 | [Loomy（科大讯飞 AI 客户端）：登录送 10000 积分，可走 API 调用](https://x.com/yedabinbinah/status/2120000504562651203) | yedabinbinah | 免费额度 | 登录送 10000 积分（帖称值 40 元），每日登录再送 5000 积分（当天有效），可 API 调用 |
