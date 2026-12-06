@@ -1,12 +1,13 @@
 # 羊毛情报收集册（只读镜像）
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
-更新时间（北京时间）：2026-12-06T13:48:45+08:00　|　条目数：1633　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
-## 本轮新增（2026-12-06 13:40）
-- 76分 | 腾达证券GigaMoney圣诞开户礼：终身免佣+最高4股Anthropic股票 | SecJack96 | https://x.com/SecJack96/status/2129440786030973067
-- 76分 | OpenCreator开源AI视频创作工作台（Codex驱动，14.8K星） | KOF97AI | https://x.com/KOF97AI/status/2129441803292315655
-- 74分 | NiiHost台湾HiNet VPS $0.99/月秒杀（今晚23:55，限10台） | NodeSeek官方频道 | https://t.me/nodeseekc/1060034
-- 70分 | 12月6日午间AI羊毛合集｜AI21 $10免绑卡试用+3个开源视频工具 | MUMUAI66 | https://x.com/MUMUAI66/status/2129446319718866975
-- 62分 | open-higgsfield-skills开源AI视频导演技能包（37个Skills） | MUMUAI66 | https://x.com/MUMUAI66/status/2129438900309651568
+更新时间（北京时间）：2026-12-06T14:47:52+08:00　|　条目数：1639　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+## 本轮新增（2026-12-06 14:40）
+- 82分 | AWS Quick免费版$0用Claude：新号送30天Plus试用 | MUMUAI66 | https://x.com/MUMUAI66/status/2129456244847235521
+- 78分 | Parallel AI搜索API：注册送最高$80额度 | MUMUAI66 | https://x.com/MUMUAI66/status/2129466509105778902
+- 70分 | silike：浏览器/安卓直接跑iOS应用 | Lniosytest | https://x.com/Lniosytest/status/2129460567710822614
+- 68分 | unslop-anything：专治AI味UI的开源Skill | lovethelife2333 | https://x.com/lovethelife2333/status/2129460878588129790
+- 68分 | TT语音电脑版：加速器免费领60天 | 白嫖福利推送 | https://t.me/baipiaofl/67731
+- 62分 | contributor-magnet：帮开源项目招贡献者的Skill | lovethelife2333 | https://x.com/lovethelife2333/status/2129453736720273651
 
 ## 全部条目（按分数从高到低）
 - 96分 ★值得马上看 | Google Cloud 免费试用：$300 额度，90 天有效 | Lovislexus | https://x.com/Lovislexus/status/2124744395819991253
@@ -307,6 +308,7 @@
 - 83分 | Oumi 免费送 $50 训练额度 + Vercel 免费 30B/501B 推理模型 | Ylj158852 | https://x.com/Ylj158852/status/2123265011111928188
 - 83分 | Coarena 每天 $5 免费调 22 个模型：含 Opus 5.5、GPT-6.1 Sol、Gemini 4 Carbon，免绑卡 | lovethelife2333 | https://x.com/lovethelife2333/status/2121106000249827689
 - 83分 | Pulsar Money 11月返现提到4%：Pro用户前$3000消费全按4%返积分（到11月30日） | SecJack96 | https://x.com/SecJack96/status/2120889366524698761
+- 82分 | AWS Quick免费版$0用Claude：新号送30天Plus试用 | MUMUAI66 | https://x.com/MUMUAI66/status/2129456244847235521
 - 82分 | MLH开源周：X Premium+Cursor Pro+Grok全家桶免费一个月（价值$30） | Lovislexus | https://x.com/Lovislexus/status/2129196686451077150
 - 82分 | Anthropic 官方：开源开发者免费领 6 个月 Claude Ultra（价值 $1200） | Lovislexus | https://x.com/Lovislexus/status/2128775062501351797
 - 82分 | Fish Audio S3 Pro 免费一个月（s3-pro-free） | 白嫖福利推送 | https://t.me/baipiaofl/67310
@@ -573,6 +575,7 @@
 - 79分 | HeyGen Voice Turbo 语音 API 免费到 11 月 30 日：$0/百万字符，免绑卡 | lovethelife2333 | https://x.com/lovethelife2333/status/2120743437561438572
 - 79分 | 美团LongCat 2.5在OpenCode限时免费：每天100次，零数据保留 | Lniosytest | https://x.com/Lniosytest/status/2119805912919515271
 - 79分 | Kaggle免费GPU双T4跑30B编程大模型 | Lovislexus | https://x.com/Lovislexus/status/2119595831036960924
+- 78分 | Parallel AI搜索API：注册送最高$80额度 | MUMUAI66 | https://x.com/MUMUAI66/status/2129466509105778902
 - 78分 | 微软开源 RD-Agent：AI 自己搞研发，GitHub 约 1.6 万星 | Ylj158852 | https://x.com/Ylj158852/status/2129420565832438144
 - 78分 | 中信银行国际 Motion 卡：迎新最高 HK$1000，首年免年费（至12-31） | SecJack96 | https://x.com/SecJack96/status/2117830697142329508
 - 78分 | 建行亚洲新客：3个月定存 5.88%，1万起存（至12-31） | SecJack96 | https://x.com/SecJack96/status/2114572665478611310
@@ -1070,6 +1073,7 @@
 - 71分 | AWS Quick 免费档+30天Plus试用 | fwqgo_com | https://x.com/fwqgo_com/status/2124179865880641740
 - 71分 | buzzchain测试网：质押领验证者NFT分$BUZZ（发帖无奖励，BGE待定） | duola_eth | https://x.com/duola_eth/status/2123685840467702247
 - 71分 | 搬瓦工大阪 Equinix Ultra：$49.99/月，2核2G/40G SSD/500G流量（延迟与流媒体说法未证实） | fwqgo_com | https://x.com/fwqgo_com/status/2123634943838564863
+- 70分 | silike：浏览器/安卓直接跑iOS应用 | Lniosytest | https://x.com/Lniosytest/status/2129460567710822614
 - 70分 | 12月6日午间AI羊毛合集｜AI21 $10免绑卡试用+3个开源视频工具 | MUMUAI66 | https://x.com/MUMUAI66/status/2129446319718866975
 - 70分 | 美卡入门四件套：ITIN、美国地址、美国手机卡、原生美国 IP | OnlyJettTian | https://x.com/OnlyJettTian/status/2129419308019114092
 - 70分 | HRouter 双 12：GPT Pro 0.28x、满充最高送 188，新用户体验码 3 元 | 白嫖福利推送 | https://t.me/baipiaofl/67702
@@ -1182,6 +1186,8 @@
 - 69分 | DotDot Networks 6 核 EPYC VPS：6C/4G/40G NVMe 月付 $15.90，三网 CN2 GIA 回国 | fwqgo_com | https://x.com/fwqgo_com/status/2120815643893338237
 - 69分 | RakSmart 硅谷裸金属云：E5/32G/1TB 月付 $69.90（续费同价），精品 CN2 10T 流量 | fwqgo_com | https://x.com/fwqgo_com/status/2120842372313682373
 - 69分 | Termini iOS 终端软件永久 Pro 限免：美区与国区 App Store 均为 0 元 | 白嫖福利推送 | https://t.me/baipiaofl/64394
+- 68分 | TT语音电脑版：加速器免费领60天 | 白嫖福利推送 | https://t.me/baipiaofl/67731
+- 68分 | unslop-anything：专治AI味UI的开源Skill | lovethelife2333 | https://x.com/lovethelife2333/status/2129460878588129790
 - 68分 | 大陆云居民破局美卡 4 种路子：押金卡、Amex GT、汇丰、副卡 | OnlyJettTian | https://x.com/OnlyJettTian/status/2129411003288883364
 - 68分 | 豆包标准套餐 1 元试用 7 天（到期按 68 元/月自动续费） | MUMUAI66 | https://x.com/MUMUAI66/status/2129411541049254186
 - 68分 | 建行亚洲0手续费汇回内地：SWIFT填PCBCCNBJ，内地建行ATM每天取2万港币等值RMB | SecJack96 | https://x.com/SecJack96/status/2129223839825752533
@@ -1500,6 +1506,7 @@
 - 63分 | AEREDIUM 测试网积分换 $AERX：10 积分=1 枚，池子 2000 万枚（另附 Supermassive 候补） | duola_eth | https://x.com/duola_eth/status/2122881062514856106
 - 63分 | 白嫖雷达 PerkRadar：自托管优惠聚合器，64 个源、MIT 开源 | 白嫖福利推送 | https://t.me/baipiaofl/64675
 - 63分 | Red Bull eSIM 免费 1.1G 流量：下 App 填邀请码 TRAVELDEALZ（奥地利 A1 旗下） | 白嫖福利推送 | https://t.me/baipiaofl/64316
+- 62分 | contributor-magnet：帮开源项目招贡献者的Skill | lovethelife2333 | https://x.com/lovethelife2333/status/2129453736720273651
 - 62分 | open-higgsfield-skills开源AI视频导演技能包（37个Skills） | MUMUAI66 | https://x.com/MUMUAI66/status/2129438900309651568
 - 62分 | BetterOPC Antigravity 额度重置监控：免费看 Gemini 额度是否全员重置 | Mileson07 | https://x.com/Mileson07/status/2129185627791106294
 - 62分 | Berget AI Trial：€5 起始 credits，OpenAI 兼容 | MUMUAI66 | https://x.com/MUMUAI66/status/2129033431409627568
