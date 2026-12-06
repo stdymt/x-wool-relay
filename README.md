@@ -1,8 +1,9 @@
 # 羊毛情报收集册（只读镜像）
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
-更新时间（北京时间）：2026-12-06T22:46:14+08:00　|　条目数：1676　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
-## 本轮新增（2026-12-06 22:40）
-- 77分 | Ammora Season 2 测试网空投：20M $tAMM + SBT，GIWA Sepolia 免费参与 | AirdropAlert-com | https://t.me/airdrop_alert_dot_com/3705
+更新时间（北京时间）：2026-12-07T00:47:50+08:00　|　条目数：1678　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+## 本轮新增（2026-12-07 00:40）
+- 72分 | 阶跃星辰 Step 5 旗舰模型限时免费：Step Code 桌面端直接跑，12 月 8 日 13:00 截止 | MUMUAI66 | https://x.com/MUMUAI66/status/2129602471064723691
+- 70分 | EUK VPS 全线抽奖 7 台：鲁贝 9700X 高性能版 + 大盘鸡/轻量版免费 1 个月，回帖参与 | 白嫖福利推送 | https://www.nodeseek.com/post-1111511-1
 
 ## 全部条目（按分数从高到低）
 - 96分 ★值得马上看 | Google Cloud 免费试用：$300 额度，90 天有效 | Lovislexus | https://x.com/Lovislexus/status/2124744395819991253
@@ -952,6 +953,7 @@
 - 73分 | Polyester 测试网：每天领测试币练单，竞赛奖品是真加密货币（空投未官宣） | Ciciyingying | https://x.com/Ciciyingying/status/2121165745115857401
 - 73分 | Claude Duet 研究预览入选送一次完整额度重置：5小时+周额度全满，11月30日前可用 | 白嫖福利推送 | https://t.me/baipiaofl/64552
 - 73分 | Simular Box 免费云电脑：一次性 $5 额度（约 5000 credits，90 天有效），每日免费已结束 | Lovislexus | https://x.com/Lovislexus/status/2119725396023545953
+- 72分 | 阶跃星辰 Step 5 旗舰模型限时免费：Step Code 桌面端直接跑，12 月 8 日 13:00 截止 | MUMUAI66 | https://x.com/MUMUAI66/status/2129602471064723691
 - 72分 | TokenWatt免费额度明早降到每天100次（CodeRouter Qwen模型） | NodeSeek官方频道 | https://t.me/nodeseekc/1060902
 - 72分 | 12月6日晚间AI羊毛合集｜Exa学生$100、TinyFish学生$35、Hoplite免费档等 | MUMUAI66 | https://x.com/MUMUAI66/status/2129562709830127793
 - 72分 | NoSLA Cloud 洛杉矶冬日特惠 $26.82/年起（三网优化+原生IP） | fwqgo_com | https://x.com/fwqgo_com/status/2129550539562364970
@@ -1089,6 +1091,7 @@
 - 71分 | AWS Quick 免费档+30天Plus试用 | fwqgo_com | https://x.com/fwqgo_com/status/2124179865880641740
 - 71分 | buzzchain测试网：质押领验证者NFT分$BUZZ（发帖无奖励，BGE待定） | duola_eth | https://x.com/duola_eth/status/2123685840467702247
 - 71分 | 搬瓦工大阪 Equinix Ultra：$49.99/月，2核2G/40G SSD/500G流量（延迟与流媒体说法未证实） | fwqgo_com | https://x.com/fwqgo_com/status/2123634943838564863
+- 70分 | EUK VPS 全线抽奖 7 台：鲁贝 9700X 高性能版 + 大盘鸡/轻量版免费 1 个月，回帖参与 | 白嫖福利推送 | https://www.nodeseek.com/post-1111511-1
 - 70分 | 阿里云东京抢占式实例月账单＜$0.5可抹零：约等于免费小鸡 | NodeSeek官方频道 | https://t.me/nodeseekc/1060448
 - 70分 | muse-skills：300条中文AI助手使用技巧（GitHub开源） | Javary324 | https://x.com/Javary324/status/2129495738128437601
 - 70分 | silike：浏览器/安卓直接跑iOS应用 | Lniosytest | https://x.com/Lniosytest/status/2129460567710822614
