@@ -1,10 +1,14 @@
 # 羊毛情报收集册（只读镜像）
 本仓库是收集册的公开只读镜像，由本侧每小时单向同步。只含标题、链接、分数与核实备注，不含任何凭据。
-更新时间（北京时间）：2026-12-06T21:01:19+08:00　|　条目数：1668　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
-## 本轮新增（2026-12-06 20:40）
-- 85分 ★值得马上看 | Recursive Flint 1.1 开源编码模型 OpenRouter 免费调用（262K上下文） | MUMUAI66 | https://x.com/MUMUAI66/status/2129549702882525191
-- 84分 | Verizon 免费领 6 个月 Google AI Pro（原价 $19.99/月，之后 $10/月） | yedabinbinah | https://x.com/yedabinbinah/status/2129554325819273525
-- 72分 | NoSLA Cloud 洛杉矶冬日特惠 $26.82/年起（三网优化+原生IP） | fwqgo_com | https://x.com/fwqgo_com/status/2129550539562364970
+更新时间（北京时间）：2026-12-06T21:47:36+08:00　|　条目数：1675　|　评分：满分 100（来源30/可验证25/价值20/时效15/风险10），60+ 进册，85+ 值得马上看。
+## 本轮新增（2026-12-06 21:40）
+- 85分 ★值得马上看 | freecode免费编程Agent：免Key免绑卡，DeepSeek 4.1/Gemini 3.8 Flash全免费 | MUMUAI66 | https://x.com/MUMUAI66/status/2129566983733792859
+- 72分 | 12月6日晚间AI羊毛合集｜Exa学生$100、TinyFish学生$35、Hoplite免费档等 | MUMUAI66 | https://x.com/MUMUAI66/status/2129562709830127793
+- 72分 | TokenWatt免费额度明早降到每天100次（CodeRouter Qwen模型） | NodeSeek官方频道 | https://t.me/nodeseekc/1060902
+- 66分 | IronM开源AI健身教练：练吃睡一起看，免费可自托管 | Ylj158852 | https://x.com/Ylj158852/status/2129560028747358559
+- 66分 | SureThing免费500积分免绑卡（AI Agent平台） | 白嫖福利推送 | https://t.me/baipiaofl/67778
+- 64分 | 5个开源视频神器接Antigravity搭AI视频流水线（累计超24万星） | KOF97AI | https://x.com/KOF97AI/status/2129564118877417644
+- 60分 | VPS-Sale-Keywords-Rss开源工具：多源监控二手VPS交易帖+AI行情分析 | NodeSeek官方频道 | https://t.me/nodeseekc/1060921
 
 ## 全部条目（按分数从高到低）
 - 96分 ★值得马上看 | Google Cloud 免费试用：$300 额度，90 天有效 | Lovislexus | https://x.com/Lovislexus/status/2124744395819991253
@@ -162,6 +166,7 @@
 - 86分 ★值得马上看 | eSIM-san 日本 eSIM 1GB/1天 0日元免费试用（LINE取码，每人一次） | 白嫖福利推送 | https://t.me/baipiaofl/65592
 - 86分 ★值得马上看 | 币安Agent ID黑客松：奖池6万USDC，20个项目+20名社区作者获奖，截止12-09 | OnlyJettTian | https://x.com/OnlyJettTian/status/2123712201823600724
 - 86分 ★值得马上看 | RackNerd 2026 黑五：VPS 最低 $15.98/年、终身续费同价（帖子说的 $7.99/年不属实） | NodeSeek官方频道 | https://t.me/nodeseekc/1019919
+- 85分 ★值得马上看 | freecode免费编程Agent：免Key免绑卡，DeepSeek 4.1/Gemini 3.8 Flash全免费 | MUMUAI66 | https://x.com/MUMUAI66/status/2129566983733792859
 - 85分 ★值得马上看 | Recursive Flint 1.1 开源编码模型 OpenRouter 免费调用（262K上下文） | MUMUAI66 | https://x.com/MUMUAI66/status/2129549702882525191
 - 85分 ★值得马上看 | Viktor AI 员工：注册送 $100 额度，免绑卡、永不过期 | MUMUAI66 | https://x.com/MUMUAI66/status/2129232400047886432
 - 85分 ★值得马上看 | Railway 免费档每月 $5 额度（12月起由$1提至$5，免绑卡） | MUMUAI66 | https://x.com/MUMUAI66/status/2129238717579866290
@@ -952,6 +957,8 @@
 - 73分 | Polyester 测试网：每天领测试币练单，竞赛奖品是真加密货币（空投未官宣） | Ciciyingying | https://x.com/Ciciyingying/status/2121165745115857401
 - 73分 | Claude Duet 研究预览入选送一次完整额度重置：5小时+周额度全满，11月30日前可用 | 白嫖福利推送 | https://t.me/baipiaofl/64552
 - 73分 | Simular Box 免费云电脑：一次性 $5 额度（约 5000 credits，90 天有效），每日免费已结束 | Lovislexus | https://x.com/Lovislexus/status/2119725396023545953
+- 72分 | TokenWatt免费额度明早降到每天100次（CodeRouter Qwen模型） | NodeSeek官方频道 | https://t.me/nodeseekc/1060902
+- 72分 | 12月6日晚间AI羊毛合集｜Exa学生$100、TinyFish学生$35、Hoplite免费档等 | MUMUAI66 | https://x.com/MUMUAI66/status/2129562709830127793
 - 72分 | NoSLA Cloud 洛杉矶冬日特惠 $26.82/年起（三网优化+原生IP） | fwqgo_com | https://x.com/fwqgo_com/status/2129550539562364970
 - 72分 | 8个免绑卡免费工具合集：Dew浏览器/9Router网关/视频剪辑等 | MUMUAI66 | https://x.com/MUMUAI66/status/2129536599012901243
 - 72分 | vphone-windows：Windows 上免费跑完整 iOS 27（开源，0.1.1） | Lniosytest | https://x.com/Lniosytest/status/2129503263137615903
@@ -1364,6 +1371,8 @@
 - 67分 | Plasma One 会员调整 11 月 11 日生效：免费 Core 11 月 16 日到期降级（返现口径待官方确认） | mjjwiki | https://x.com/mjjwiki/status/2120142277171667356
 - 67分 | 京东PLUS 1积分+0.1元兑智谱AI会员周卡（5000积分，约2000万+tokens） | NodeSeek官方频道 | https://t.me/nodeseekc/999068
 - 67分 | Muse 注册门槛放宽？邮箱注册，部分用户免绑卡 | Lovislexus | https://x.com/Lovislexus/status/2119475670468415544
+- 66分 | SureThing免费500积分免绑卡（AI Agent平台） | 白嫖福利推送 | https://t.me/baipiaofl/67778
+- 66分 | IronM开源AI健身教练：练吃睡一起看，免费可自托管 | Ylj158852 | https://x.com/Ylj158852/status/2129560028747358559
 - 66分 | Antigravity提示需额外验证的解决办法（YouTube扫码/Cloud Shell激活） | yedabinbinah | https://x.com/yedabinbinah/status/2129486500563738707
 - 66分 | FreeToken：本地跑290B+ MoE大模型推理引擎，游戏显卡可用（Apache-2.0，17891星） | tantanyuli | https://x.com/tantanyuli/status/2128716930177716698
 - 66分 | Agno：Apache-2.0开源智能体开发框架（4.3万星） | KOF97AI | https://x.com/KOF97AI/status/2128045589523034154
@@ -1492,6 +1501,7 @@
 - 65分 | BiyaPay 虚拟卡解 AI 订阅：身份证可开，平台自动匹配美国地址 | Ylj158852 | https://x.com/Ylj158852/status/2119972643462111698
 - 65分 | VPN Super Premium 送免费第二手机号 + 每周通话积分（美加限定） | Javary324 | https://x.com/Javary324/status/2119956542179197109
 - 65分 | Kaggle免费GPU云端部署模型，本地电脑指挥AI | Lovislexus | https://x.com/Lovislexus/status/2119603377524928961
+- 64分 | 5个开源视频神器接Antigravity搭AI视频流水线（累计超24万星） | KOF97AI | https://x.com/KOF97AI/status/2129564118877417644
 - 64分 | research-loop-skills：提升AI调研严谨性的开源Skill（52星，MIT） | lovethelife2333 | https://x.com/lovethelife2333/status/2129431722433409169
 - 64分 | V5 NET洛杉矶VPS九折：原生IP三网直连，月付49.5元起 | fwqgo_com | https://x.com/fwqgo_com/status/2129212535798940148
 - 64分 | 《豆包工作粉皮书》免费：27 课 AI 办公教程，附可复制提示词 | Mileson07 | https://x.com/Mileson07/status/2129162433889771994
@@ -1632,6 +1642,7 @@
 - 61分 | DotDotNetworks 美西三网精品网 $15.9/月 | fwqgo_com | https://x.com/fwqgo_com/status/2124042629503435166
 - 61分 | ChatGPT Plus 菲区：App Store 内购 ₱999/月（约 $15.7），官网网页版 $20/月 | Lovislexus | https://x.com/Lovislexus/status/2123604744799432805
 - 61分 | 免费 X 账号体检小工具：查原创占比/最能打的帖子/500K 变现达标测算（免登录） | OnlyJettTian | https://x.com/OnlyJettTian/status/2122977708162375817
+- 60分 | VPS-Sale-Keywords-Rss开源工具：多源监控二手VPS交易帖+AI行情分析 | NodeSeek官方频道 | https://t.me/nodeseekc/1060921
 - 60分 | TRAE Kuka-T模型限时免费到12月17日 | yedabinbinah | https://x.com/yedabinbinah/status/2128800969765122382
 - 60分 | Salesforce开源端到端语音大模型SOV-Omni-1-Mini：语音直出工具调用（Apache-2.0） | KOF97AI | https://x.com/KOF97AI/status/2128792128574926977
 - 60分 | OmniPush v2.0.2 开源：自托管全渠道推送与多密码 SMTP 中继，给 Claude Code 加手机防删库锁 | 白嫖福利推送 | https://t.me/baipiaofl/67509
